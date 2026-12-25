@@ -10,7 +10,7 @@
 
 > **Đường dẫn:** Menu bên trái > **Hệ thống** > **Người dùng**
 
-> **Con số màu vàng bên cạnh chữ "Người dùng" là gì?** Đó **không phải** tổng số người dùng. Đó là **số yêu cầu xác minh đang chờ bạn duyệt** — tức là số việc đang chờ bạn xử lý. Số này về 0 nghĩa là bạn đã duyệt hết. Xem mục [Yêu cầu xác minh](#yeu-cau-xac-minh) ở cuối bài.
+> **Con số màu vàng bên cạnh chữ "Người dùng" là gì?** Đó **không phải** tổng số người dùng. Đó là **số yêu cầu đang chờ bạn duyệt**, gồm cả yêu cầu nâng cấp và yêu cầu xác minh. Số này về 0 nghĩa là bạn đã duyệt hết. Xem mục [Yêu cầu nâng cấp](#yeu-cau-nang-cap) và [Yêu cầu xác minh](#yeu-cau-xac-minh) ở cuối bài.
 
 ## Trong mục này có gì?
 
@@ -20,6 +20,7 @@ Nhấn vào **Người dùng** ở menu bên trái, danh sách sẽ xổ xuống
 - **Nhóm khách hàng** — gom khách thành từng nhóm để dễ quản lý (ví dụ: Khách VIP, Khách đoàn, Đối tác).
 - **Quản lý vai trò** — nơi quyết định **ai được làm gì**. Quan trọng nhất và cũng dễ gây rắc rối nhất. Đọc kỹ phần này.
 - **Người đăng ký** — danh sách email khách để lại để nhận tin khuyến mãi.
+- **Yêu cầu nâng cấp** — hàng chờ các tài khoản xin trở thành **nhà cung cấp** hoặc **đại lý**.
 - **Yêu cầu xác minh** — hàng chờ các tài khoản gửi giấy tờ lên xin được xác minh, chờ bạn duyệt. *(Mục này chỉ hiện khi tính năng xác minh đang được bật.)*
 
 ---
@@ -295,11 +296,45 @@ Dùng khi bạn muốn mang danh sách này sang một công cụ gửi email h�
 
 ---
 
+## Yêu cầu nâng cấp
+
+Một khách đã có tài khoản muốn **bán dịch vụ** trên website của bạn, hoặc muốn làm **đại lý** để đặt với giá riêng. Họ gửi yêu cầu, và mục này là nơi bạn quyết định có đồng ý hay không. Trước khi bạn duyệt, họ vẫn chỉ là khách bình thường.
+
+> **Đường dẫn:** Menu bên trái > **Hệ thống** > **Người dùng** > **Yêu cầu nâng cấp**
+
+> **Khác gì với "Yêu cầu xác minh"?** *Nâng cấp* là xin **đổi loại tài khoản**. *Xác minh* là nộp giấy tờ để **chứng minh** mình là đơn vị có thật.
+
+Phía trên có ba tab: **Tất cả**, **Nhà cung cấp** và **Đại lý**. Bạn cũng có thể lọc theo trạng thái (**Chờ duyệt**, **Đã duyệt**, **Đã từ chối**) hoặc gõ tên, email, số điện thoại rồi nhấn **"Tìm"**. Cột **Hồ sơ kèm theo** cho bạn xem thông tin họ đã khai.
+
+> 📷 _\[Cần chụp màn hình: trang Yêu cầu nâng cấp tài khoản, có cả yêu cầu nhà cung cấp và đại lý]_
+
+**Duyệt nhà cung cấp:** đọc kỹ hồ sơ rồi nhấn **"Duyệt"**.
+
+**Duyệt đại lý:**
+
+1. Chọn **Hạng** cho họ. Bước này **bắt buộc**, vì hạng quyết định họ được giá bao nhiêu.
+2. Chọn **Sales phụ trách** nếu website của bạn có phân công.
+3. Nhấn **"Duyệt"**.
+
+Nếu dòng đó có nhãn **"Nâng cấp từ CTV"**, người này đang là cộng tác viên. Khi bạn duyệt, họ chuyển hẳn sang đại lý và ngừng làm cộng tác viên. Số dư hoa hồng cộng tác viên được giữ riêng, **không** cộng vào ví đại lý.
+
+Nếu họ đăng ký bằng mã giới thiệu của một đại lý khác, bạn sẽ có thêm lựa chọn: xếp họ làm **cấp dưới** của đại lý đó, hoặc làm **Đại lý cấp 1** với hạng do bạn chọn.
+
+**Từ chối:** nhấn nút đỏ có dấu **×** và nhập lý do (không bắt buộc). Với yêu cầu làm **đại lý**, họ sẽ nhận email báo. Với yêu cầu làm **nhà cung cấp**, hệ thống **không gửi email**, nên bạn hãy tự báo cho họ.
+
+**Xử lý nhiều yêu cầu cùng lúc:** tích chọn các dòng, chọn **Duyệt**, **Từ chối** hoặc **Xoá**, rồi nhấn **"Áp dụng"**.
+
+> **Lưu ý:** Duyệt hàng loạt **bỏ qua** các yêu cầu làm đại lý, vì mỗi đại lý cần được chọn hạng riêng. Bạn phải duyệt từng người.
+
+> **Một tài khoản chỉ giữ một vai trò kinh doanh:** nhà cung cấp, đại lý, hoặc cộng tác viên. Nếu hệ thống báo tài khoản đã thuộc loại khác, hãy hướng dẫn họ đăng ký bằng một tài khoản mới với email khác.
+
+---
+
 ## Yêu cầu xác minh
 
 **Xác minh** ở đây nghĩa là: một người dùng (thường là **Vendor** — nhà cung cấp muốn bán dịch vụ trên website của bạn) gửi giấy tờ chứng minh họ là đơn vị có thật, và **chờ bạn duyệt**.
 
-Đây chính là nơi tạo ra **con số màu vàng** bên cạnh chữ "Người dùng" trong menu. Con số đó = **số yêu cầu đang chờ bạn xử lý**. Thấy số đó khác 0 nghĩa là có người đang chờ bạn, nên vào xem.
+Các yêu cầu đang chờ ở đây, cộng với [Yêu cầu nâng cấp](#yeu-cau-nang-cap), tạo ra **con số màu vàng** bên cạnh chữ "Người dùng" trong menu. Thấy số đó khác 0 nghĩa là có người đang chờ bạn, nên vào xem.
 
 Hệ thống cho phép bạn lọc nhanh danh sách yêu cầu theo trạng thái:
 
@@ -340,10 +375,14 @@ Kiểm tra theo thứ tự này:
 Hệ thống ghi nhớ quyền của một người từ lúc họ đăng nhập. Sửa quyền xong, họ phải **đăng xuất rồi đăng nhập lại** thì quyền mới có hiệu lực. Bảo họ làm vậy trước khi bạn nghĩ hệ thống bị lỗi.
 
 **Con số vàng cạnh chữ "Người dùng" không giảm dù tôi đã duyệt.**
-Hãy tải lại trang bằng **Ctrl + F5**. Con số này chỉ cập nhật lại khi trang được nạp mới.
+Hãy tải lại trang bằng **Ctrl + F5**. Con số này chỉ cập nhật lại khi trang được nạp mới. Nếu vẫn còn, hãy xem cả hai mục **Yêu cầu nâng cấp** và **Yêu cầu xác minh**, vì con số này cộng cả hai.
+
+**Nút "Duyệt" của một yêu cầu đại lý bị mờ.**
+Website chưa có hạng đại lý nào đang hoạt động. Hãy tạo hạng trước ở phần [Quản lý đại lý](../bang-dieu-khien/quan-ly-dai-ly.md), rồi quay lại duyệt.
 
 ## Xem thêm
 
 - [4. Khối HỆ THỐNG](README.md)
 - [4.3. Quản lý Vendor](quan-ly-vendor.md)
+- [1.2. Quản lý đại lý](../bang-dieu-khien/quan-ly-dai-ly.md)
 - [Hướng dẫn đăng nhập tài khoản](../huong-dan-dang-nhap-tai-khoan.md)

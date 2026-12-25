@@ -38,8 +38,13 @@ Khi nhấn vào **Tích hợp**, danh sách các kết nối sẽ xổ ra ở c�
 | [Thông báo Telegram / Discord](tich-hop/thong-bao-telegram-discord.md) | Nhận tin nhắn báo có khách đặt tour |
 | [Affiliate với đối tác](tich-hop/affiliate-accesstrade.md) | Ghi nhận đơn hàng do đối tác giới thiệu (Accesstrade) |
 | [Hoá đơn điện tử MISA](tich-hop/hoa-don-dien-tu-misa.md) | Tự phát hành hoá đơn điện tử và gửi cho khách |
+| [Zalo ZNS](tich-hop/zalo-zns.md) | Gửi tin xác nhận đơn vào Zalo của khách. Cấu hình nằm ở **Cài đặt**, không nằm ở đây |
+| [OpenAI](tich-hop/openai.md) | AI viết nội dung giúp bạn, và khung chat "Trợ lý tư vấn" cho khách |
+| [TourKit – Đơn hàng](tich-hop/tourkit-don-hang.md) | Tự chuyển đơn **đã thanh toán** sang TourKit kèm phiếu thu |
 
 > **Lưu ý:** Danh sách trên website của bạn có thể **ít hơn** bảng này. Mỗi tích hợp chỉ hiện ra khi tính năng tương ứng đã được bật cho website của bạn. Nếu bạn cần một kết nối mà không thấy trong menu, hãy liên hệ đơn vị triển khai.
+
+> **"Tourkit CRM" và "TourKit – Đơn hàng" khác nhau thế nào?** **Tourkit CRM** gửi yêu cầu, đơn đặt sang CRM và kéo tour về website. **TourKit – Đơn hàng** chỉ gửi đơn **khách đã trả đủ tiền**, kèm phiếu thu. Hãy hỏi đơn vị triển khai xem bên bạn dùng cái nào, tránh bật cả hai rồi một đơn bị ghi hai nơi.
 
 ## Cách làm việc chung với mọi tích hợp
 
@@ -48,7 +53,7 @@ Dù là kết nối nào, quy trình cũng chỉ có 4 bước giống nhau:
 1. **Xin mã từ bên đối tác.** Đây là việc bên ngoài website — bạn liên hệ nhà cung cấp dịch vụ để họ cấp cho bạn API Key / Access Key / Token.
 2. **Bật công tắc** — tích vào ô **"Enable"** hoặc ô "Bật…" ở đầu trang.
 3. **Dán mã vào các ô tương ứng.**
-4. **Nhấn nút \[Lưu cài đặt]** màu xanh lá ở **góc trên cùng bên phải**.
+4. **Nhấn nút lưu** màu xanh lá ở **góc trên cùng bên phải**. Ở mục Tích hợp, nút này có thể ghi là **"Save integrations"**.
 
 > **Cẩn thận với các mã khóa (API Key):** Chúng giống như **chìa khóa nhà**. Ai có mã đó có thể truy cập dữ liệu của bạn. Vì vậy:
 >
@@ -63,11 +68,13 @@ Dù là kết nối nào, quy trình cũng chỉ có 4 bước giống nhau:
 **Bật xong nhưng "không thấy gì xảy ra".** Với hầu hết tích hợp, đây là thứ tự kiểm tra:
 
 1. Ô **Enable / Bật…** còn tích không?
-2. Đã bấm **\[Lưu cài đặt]** chưa, có thấy thông báo thành công không?
+2. Đã bấm nút lưu màu xanh lá chưa, có thấy thông báo thành công không?
 3. Các mã có dính **khoảng trắng thừa** không?
 4. Với Telegram/Discord: đã tích **thời điểm nhận thông báo** chưa?
 5. Với Tingee/Accesstrade: đã khai báo **phía bên kia** chưa? (kết nối 2 chiều)
 6. Với Hoá đơn điện tử MISA: đã **chọn mẫu hoá đơn** chưa, và đơn đã tới trạng thái bạn cấu hình chưa?
+7. Với TourKit – Đơn hàng: đơn đã được khách **trả đủ tiền** chưa? Đơn đặt cọc chưa được gửi.
+8. Với khung chat Trợ lý tư vấn: ô **API cho chatbot** đã bật và có khoá chưa?
 
 **Báo lỗi xác thực / sai key.** Gần như luôn là do mã dán sai, thiếu ký tự, hoặc mã đã bị bên kia hủy. Hãy xin lại mã mới từ nhà cung cấp.
 

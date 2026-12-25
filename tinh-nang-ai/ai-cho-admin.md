@@ -2,6 +2,102 @@
 
 Trang này dành cho **bạn — người quản trị website**. Đây là nơi bạn dạy cho trợ lý ảo biết mình đang bán gì, chỉnh khung chat cho hợp màu thương hiệu, quy định cách nó nói chuyện với khách, và theo dõi xem còn bao nhiêu lượt chat.
 
+## Website bạn đang dùng bản nào?
+
+Có hai bản, cách quản lý **khác hẳn nhau**. Hãy xác định trước để không làm nhầm:
+
+| | **Bản mới** | **Bản cũ** |
+| --- | --- | --- |
+| Chỉnh ở đâu | Ngay trong website: **Tích hợp** > **OpenAI** | Trang quản lý chatbot riêng |
+| Có phải nạp dữ liệu không | **Không.** Trợ lý đọc thẳng dữ liệu đang bán | **Có.** Sửa giá xong phải nạp lại |
+| Đọc phần nào | Hai phần ngay dưới đây | Các mục **a** đến **i** |
+
+> **Cách nhận biết:** vào **Tích hợp** > **OpenAI**. Nếu có dòng báo _"Website đang nhúng chatbot CŨ"_ thì bạn đang dùng bản cũ, và khung chat mới tự ẩn cho tới khi dòng cũ được gỡ. Muốn chuyển sang bản mới, hãy nhờ đơn vị triển khai.
+
+## Trợ lý tư vấn trên website (bản mới)
+
+> **Đường dẫn:** Menu bên trái > **Tích hợp** > **OpenAI** > khung **"Trợ lý tư vấn trên website"**
+
+Trước tiên hãy bật **API cho chatbot** và điền khoá theo bài [4.10.8. OpenAI](../khoi-he-thong/tich-hop/openai.md). Thiếu bước này trợ lý không đọc được sản phẩm.
+
+| Ô | Điền gì |
+| --- | --- |
+| **Hiện khung chat** | Tích để nút chat hiện ở góc mọi trang |
+| **Hiện trợ lý trong khu đại lý** | Mặc định tắt. Bật thì đại lý đã đăng nhập được báo giá theo hạng của họ. Khách chưa đăng nhập không thấy |
+| **Tên hiện ở đầu khung chat** | Tên trợ lý. Để trống là tên website |
+| **Lời chào** | Câu đầu tiên khách thấy |
+| **Chữ gợi ý trong ô nhập** | Dòng chữ mờ trong ô gõ |
+| **Nút chọn nhanh** | Mỗi dòng một nút, tối đa 6 nút, dạng `Chữ trên nút = Câu gửi đi` |
+| **Màu khung chat** | Bấm để chọn màu. Khối Lên lịch trình AI cũng dùng màu này |
+| **Vị trí nút chat** | Chọn **Góc trái** nếu góc phải đã có nút Zalo, gọi điện |
+| **Chọn ngôn ngữ** | Cho khách chọn tiếng trò chuyện: Việt, Anh, Nhật, Hàn, Trung |
+| **Thông tin thêm cho trợ lý** | Chính sách của công ty bạn, tối đa 3.000 ký tự |
+
+Ví dụ **Nút chọn nhanh**:
+
+```
+Tour biển = Tìm tour biển hè
+Khách sạn = Tìm khách sạn
+```
+
+> 📷 _\[Cần chụp màn hình: khung "Trợ lý tư vấn trên website" đã điền mẫu]_
+
+**Ô đáng đầu tư nhất là "Thông tin thêm cho trợ lý".** Trợ lý biết tour và giá, nhưng không biết quy định của công ty bạn. Hãy ghi những câu khách hay hỏi:
+
+```
+- Thanh toán: chuyển khoản hoặc thẻ, đặt cọc 30% khi đặt tour.
+- Huỷ tour trước 7 ngày hoàn 100%, trước 3 ngày hoàn 50%.
+- Có xuất hoá đơn VAT.
+```
+
+Đây chỉ là ví dụ, bạn thay bằng chính sách thật của mình.
+
+> **Trợ lý sẽ nói lại với khách đúng những gì bạn ghi.** Ghi sai chính sách hoàn tiền là khách có cớ đòi theo. Đổi chính sách thì nhớ sửa ở đây.
+
+## Khối "Lên lịch trình AI" (bản mới)
+
+Khối này đặt được vào bất kỳ trang nào. Khách nhìn thấy gì, xem ở bài [Tính năng AI cho Enduser](ai-cho-enduser.md).
+
+**Cần có trước:** website đã được nối với dịch vụ trợ lý, và **API cho chatbot** đang bật, có khoá. Khối **không** đòi hỏi phải bật khung chat.
+
+### Thêm khối vào trang
+
+1. Vào **Trang**, tạo trang mới (ví dụ "Lên lịch trình") hoặc chọn trang có sẵn.
+2. Mở **Trình tạo mẫu** của trang đó.
+3. Ở danh sách khối, tìm nhóm **Chatbot API**, kéo khối **Lên lịch trình AI** vào trang.
+4. Điền các ô bên dưới nếu muốn, rồi lưu. Ô nào cũng có thể để trống.
+
+| Ô | Ý nghĩa |
+| --- | --- |
+| **Tiêu đề** | Để trống là "Lên lịch trình du lịch cùng AI" |
+| **Mô tả ngắn dưới tiêu đề** | Để trống là câu giới thiệu có sẵn |
+| **Ảnh nền** | Không bắt buộc |
+| **Điểm đến gợi ý** | Gõ tên nơi đến và chọn **Khu vực**. Để trống là 12 điểm trong nước và 12 điểm nước ngoài có sẵn |
+| **Tab "Nước ngoài"** | Chỉ bán tour trong nước thì chọn **Ẩn** |
+| **Ô ngân sách** | Hiện hoặc ẩn câu hỏi ngân sách |
+
+> **Gõ tên điểm đến đúng như tên địa điểm trên website**, trợ lý mới tìm ra tour và khách sạn ở đó.
+
+> 📷 _\[Cần chụp màn hình: ô cấu hình khối Lên lịch trình AI trong Trình tạo mẫu]_
+
+> Trong nhóm Chatbot API còn khối **Trip Planner** cũ, phải dán mã. Nó được giữ cho các trang đang dùng; trang mới hãy dùng **Lên lịch trình AI**.
+
+### Để lịch trình và chi phí chính xác hơn
+
+* Nhập đủ tour, vé tham quan, khách sạn cho các điểm đến chính, và gắn đúng địa điểm.
+* Nhập **giá trẻ em** cho tour và vé. Tour chưa có giá trẻ em thì tạm tính bằng giá người lớn.
+* Bật **chính sách trẻ em** cho khách sạn. Hệ thống tính theo mức phí cao nhất trong chính sách đó.
+
+### Nhận yêu cầu của khách
+
+Khách gửi form dưới lịch trình hoặc trong khung chat thì yêu cầu vào mục **Gửi liên hệ** ở menu bên trái, đồng thời báo tới email quản trị. Yêu cầu từ khối lịch trình đã kèm tóm tắt chuyến đi: nơi đến, ngày, số người, chi phí ước tính, dịch vụ khách chọn. Nhân viên đọc là gọi lại được ngay.
+
+---
+
+## Bản cũ: trang quản lý chatbot riêng
+
+Từ đây tới mục **i** chỉ dành cho website còn dùng chatbot bản cũ.
+
 **Điều quan trọng nhất cần nhớ:** AI **không tự biết** bạn bán gì. Nó chỉ biết những gì bạn **nạp** vào cho nó. Nếu chưa nạp dữ liệu, khách vào hỏi sẽ nhận được câu trả lời trống rỗng hoặc chung chung.
 
 {% embed url="https://youtu.be/mXP-PSp0TOs?si=kGT8M3cdpbuBomVA" %}
@@ -227,6 +323,14 @@ Bạn hãy xem ô này như phần "ruột máy" — cứ để nguyên, đừng
 
 ## Lưu ý và xử lý sự cố
 
+**Khung chat bản mới không hiện.** Vào **Tích hợp** > **OpenAI** đọc dòng nhắc trên trang. Thường do chưa bật API cho chatbot, chưa có khoá, hoặc website còn gắn chatbot cũ.
+
+**Trợ lý bản mới báo giá khác trang sản phẩm.** Trợ lý thường nói giá "từ", còn trang sản phẩm tính theo ngày khách chọn. Hãy lấy giá ở trang sản phẩm làm chuẩn.
+
+**Trợ lý bản mới trả lời sai chính sách công ty.** Bổ sung hoặc sửa ô **"Thông tin thêm cho trợ lý"**.
+
+_Các tình huống dưới đây dành cho **bản cũ**:_
+
 **Bot không trả lời khách gì cả.** Có 2 nguyên nhân phổ biến:
 
 * **Hết quota** — vào mục **d, Quản lý Quota** xem con số "Còn lại". Nếu về 0, hãy liên hệ quản trị viên để nạp thêm lượt.
@@ -247,4 +351,5 @@ Bạn hãy xem ô này như phần "ruột máy" — cứ để nguyên, đừng
 ## Xem thêm
 
 * [Hướng dẫn sử dụng tính năng AI](./) — giới thiệu chung và thứ tự nên làm khi mới bắt đầu
+* [4.10.8. OpenAI](../khoi-he-thong/tich-hop/openai.md) — bật API và khoá cho trợ lý
 * [Tính năng AI cho Enduser](ai-cho-enduser.md) — những gì khách hàng của bạn nhìn thấy

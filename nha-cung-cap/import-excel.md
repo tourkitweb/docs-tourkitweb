@@ -118,6 +118,7 @@ Bên dưới là chi tiết:
 * **Ảnh** — import không tải ảnh. Sau khi import, vào **"Chỉnh sửa"** từng sản phẩm để thêm ảnh đại diện, thư viện ảnh. (Khách sạn/tour không có ảnh vẫn hiển thị nhưng kém hấp dẫn.)
 * **Địa điểm / danh mục mới** — import không tạo địa điểm hay danh mục mới. Tên bạn điền phải **đã có sẵn** trong hệ thống (xem sheet DANH MỤC). Cần thêm địa điểm mới thì liên hệ quản trị viên.
 * **Giá theo loại khách của khách sạn** — phần này của tour làm được qua file; còn khách sạn nhập giá ở cấp phòng.
+* **Giá theo ngày / theo mùa của phòng** — dùng file mẫu riêng ở bài [Nhập bảng giá phòng từ Excel](nhap-bang-gia-excel.md).
 
 ## Lưu ý & xử lý sự cố
 
@@ -139,4 +140,5 @@ Bên dưới là chi tiết:
 
 * [Nhập & quản lý khách sạn](khach-san.md)
 * [Nhập & quản lý phòng](phong.md)
+* [Nhập bảng giá phòng từ Excel](nhap-bang-gia-excel.md)
 * [Nhập & quản lý tour](tour.md)

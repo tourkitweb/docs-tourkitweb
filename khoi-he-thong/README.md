@@ -17,7 +17,7 @@ Bạn không cần vào đây mỗi ngày. Thường bạn chỉ vào khối nà
 
 ## Trong khối này có gì?
 
-Khối Hệ thống gồm 17 mục:
+Khối Hệ thống gồm 18 mục:
 
 | | Mục | | Mục |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Khối Hệ thống gồm 17 mục:
 | 🔧 | [4.11. Công cụ](cong-cu.md) | 🔒 | [4.12. Bảo mật 2 lớp](bao-mat-2-lop.md) |
 | 📈 | [4.13. Báo cáo](bao-cao.md) | 🗃 | [4.14. Kho ứng dụng](kho-ung-dung.md) |
 | 🧑‍🤝‍🧑 | [4.15. Đội ngũ](doi-ngu.md) | 🖼 | [4.16. Slide item](slide-item.md) |
-| 🔍 | [4.17. SEO](seo.md) | | |
+| 🔍 | [4.17. SEO](seo.md) | ✅ | [4.18. Hướng dẫn cài đặt](huong-dan-cai-dat.md) |
 
 ## Giải thích nhanh từng mục
 
@@ -66,6 +66,8 @@ Khối Hệ thống gồm 17 mục:
 **[4.16. Slide item](slide-item.md)** — Các ảnh nhỏ chạy ngang trên trang chủ, ví dụ dải logo đối tác.
 
 **[4.17. SEO](seo.md)** — Công cụ SEO miễn phí cho cả website: chặn Google khi đang lên bài, Sitemap, xác minh Google Search Console, chuyển hướng link cũ.
+
+**[4.18. Hướng dẫn cài đặt](huong-dan-cai-dat.md)** — Màn kiểm tra website đã cấu hình đủ chưa: việc nào xong, việc nào còn thiếu.
 
 ## Nếu bạn mới bắt đầu, nên làm theo thứ tự này
 

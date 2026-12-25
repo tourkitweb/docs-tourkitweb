@@ -10,14 +10,17 @@
 
 Nhấn vào **Du thuyền** ở menu bên trái, danh sách sẽ xổ xuống 7 mục con:
 
-* **Tất cả Du thuyền** — danh sách toàn bộ du thuyền bạn đã tạo. Vào đây để xem, sửa hoặc tạm ẩn một du thuyền.
-* **Thêm du thuyền mới** — mở trang trống để khai báo một du thuyền mới từ đầu.
+* **Tất cả du thuyền** — danh sách toàn bộ du thuyền bạn đã tạo. Vào đây để xem, sửa hoặc tạm ẩn một du thuyền.
+* **Thêm du thuyền** — mở trang trống để khai báo một du thuyền mới từ đầu.
 * **Danh mục** — các nhóm phân loại du thuyền, ví dụ: "Du thuyền 5 sao", "Vịnh Lan Hạ", "Nghỉ 2 ngày 1 đêm". Phân loại giúp khách lọc nhanh thay vì phải cuộn qua toàn bộ danh sách.
 * **Thuộc tính tàu** — các tiêu chí lọc **cho cả con tàu**, ví dụ: "có bể bơi", "có phòng gym", "tàu vỏ kim loại".
 * **Thuộc tính cabin** — các tiêu chí lọc **cho từng phòng trên tàu**, ví dụ: "có ban công", "hướng biển", "bồn tắm".
-* **Khôi phục** — thùng rác: nơi chứa du thuyền đã xóa. Xóa nhầm vẫn lấy lại được ở đây.
+* **Thùng rác** — nơi chứa du thuyền đã xóa. Xóa nhầm vẫn lấy lại được ở đây.
+* **Cài đặt du thuyền** — thiết lập chung cho mọi du thuyền: chế độ đặt, phí, đặt cọc, đánh giá.
 
-> **Vì sao có tới hai loại "thuộc tính"?** Vì khách tìm du thuyền theo hai tầng suy nghĩ khác nhau. Đầu tiên họ chọn **con tàu** ("tôi muốn tàu có bể bơi") — đó là **Thuộc tính**. Sau đó, trên con tàu đã chọn, họ chọn **phòng** ("tôi muốn phòng có ban công") — đó là **Thuộc Tính Phòng**. Khai báo đúng chỗ thì bộ lọc trên website mới chạy đúng.
+> **Khác tên với tài liệu cũ?** Website dùng phiên bản trước có thể ghi **"Thêm du thuyền mới"** và **"Khôi phục"** thay cho **"Thêm du thuyền"** và **"Thùng rác"**. Công dụng như nhau.
+
+> **Vì sao có tới hai loại "thuộc tính"?** Vì khách tìm du thuyền theo hai tầng suy nghĩ khác nhau. Đầu tiên họ chọn **con tàu** ("tôi muốn tàu có bể bơi") — đó là **Thuộc tính tàu**. Sau đó, trên con tàu đã chọn, họ chọn **phòng** ("tôi muốn phòng có ban công") — đó là **Thuộc tính cabin**. Khai báo đúng chỗ thì bộ lọc trên website mới chạy đúng.
 
 ## Tất cả du thuyền
 
@@ -31,9 +34,34 @@ Tại đây, bạn có thể thực hiện các thao tác như tìm kiếm, ch�
 
 ### Bước 1: Mở trang tạo mới
 
-Vào **Du thuyền** > **Thêm du thuyền mới**.
+Vào **Du thuyền** > **Thêm du thuyền**.
 
 <figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+
+Điền **Tên du thuyền**, chọn **Loại phương tiện** (**Du thuyền có cabin** hoặc **Cano / tàu nhỏ**), **Địa điểm**, ảnh và phần giới thiệu, rồi bấm **"Lưu & tiếp: Thêm cabin →"**.
+
+> **"Giá hiển thị" không phải giá tính tiền.** Đây chỉ là con số "giá từ…" ở trang danh sách. Tiền khách trả lấy từ tab **Bảng giá**.
+
+### Bước 2: Khai lần lượt các tab
+
+Một con tàu chỉ bán được khi đã có gói dịch vụ và giá. Sau khi lưu, đầu trang có các tab, hãy làm từ trái sang phải:
+
+| Tab | Việc cần làm |
+| --- | --- |
+| **Thông tin** | Tên, thông số, ảnh, chính sách, trạng thái, chế độ đặt |
+| **Loại cabin** | Từng hạng phòng: số phòng, tầng, sức chứa, tiện nghi. Cano / tàu nhỏ bỏ qua bước này |
+| **Gói dịch vụ** | Các cách bán con tàu: ngủ đêm, đi trong ngày, thuê nguyên chiếc |
+| **Bảng giá** | Ngủ đêm tính theo **cabin**, đi trong ngày tính theo **khách**, thuê nguyên chiếc tính cho **cả tàu**. Ô bỏ trống = gói đó không bán mục đó |
+| **Dịch vụ đi kèm** | Dịch vụ bán rời: xe đưa đón, kayak… |
+| **Lịch & giá theo ngày** | Giá riêng cho lễ Tết, cuối tuần; đóng ngày không chạy |
+
+Ở mỗi gói dịch vụ, chọn **"Luôn có lịch"** (ngày nào cũng bán, trừ ngày bạn đóng) hoặc **"Chỉ ngày tôi khai"** (mặc định đóng hết, bạn tự mở từng ngày ở tab lịch).
+
+### Bước 3: Mở bán
+
+Quay lại tab **Thông tin**, khung **"Xuất bản"** chọn **"Đang bán"** rồi bấm **"Lưu thay đổi"**.
+
+> 📷 *[Cần chụp màn hình: màn sửa một du thuyền, thấy hàng tab Thông tin – Loại cabin – Gói dịch vụ – Bảng giá – Dịch vụ đi kèm – Lịch & giá theo ngày]*
 
 ## Danh mục du thuyền
 
@@ -48,8 +76,8 @@ Cốt lõi
 
 #### Thao tác
 
-* Mở Du thuyền → Danh mục. Cần quyền `voyage_manage_others`.
-* Tạo mới ở khung trên trang danh sách, hoặc bấm vào tên để sửa.
+* Mở Du thuyền → Danh mục. Không thấy mục này nghĩa là tài khoản chưa được cấp quyền.
+* Tạo mới ở khung **"Thêm danh mục"** bên phải trang danh sách, hoặc bấm vào tên để sửa.
 * Gán tàu vào danh mục ở form tàu → khối 🗂 Danh mục (không gán từ phía danh mục).
 
 | Ô nhập          | Ý nghĩa                                                                                |
@@ -117,11 +145,11 @@ Nhóm thuộc tính tàu nào có nhãn cũng đồng thời trở thành bộ l
 
 ### Cài đặt du thuyền
 
-Những thiết lập áp cho toàn bộ du thuyền, ở Quản trị → Cài đặt → Cài đặt du thuyền. Cần quyền `voyage_update`. Trang chia thành tám khối theo thứ tự dưới đây.
+Những thiết lập áp cho toàn bộ du thuyền, ở Du thuyền → Cài đặt du thuyền. Không mở được nghĩa là tài khoản chưa được cấp quyền. Các khối chính trên trang:
 
 Cốt lõi
 
-* Đường vào: Hệ thống → Cài đặt → Cài đặt du thuyền (không nằm trong menu Du thuyền).
+* Đường vào: menu Du thuyền → Cài đặt du thuyền, hoặc Cài đặt → Dịch vụ & nội dung → Cài đặt du thuyền.
 * Chế độ đặt mặc định toàn site đặt ở đây; từng tàu ghi đè được.
 * Phí người mua, đặt cọc, đánh giá, thông tin khách, trường tìm kiếm — tất cả ở trang này.
 * Đoạn URL `/voyage` đổi ở Cài đặt → SEO Settings; đặt trùng module khác là 404 không báo lỗi.
@@ -130,10 +158,10 @@ Cốt lõi
 
 | Thiết lập                                             | Tác dụng                                                                                                                       |
 | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| Tiêu đề trangvoyage\_page\_search\_title              | Dòng chữ lớn trên banner trang danh sách. Nhập được theo từng ngôn ngữ. Ví dụ: _Du thuyền Hạ Long & vịnh biển_.                |
-| Ảnh banner trang tìm kiếmvoyage\_page\_search\_banner | Ảnh nền phía sau tiêu đề. Bỏ trống thì hệ thống dùng tạm banner của module khác — nên đặt riêng.                               |
-| Số mục trên mỗi trangvoyage\_page\_limit\_item        | Mặc định 12. Đặt 9 hoặc 12 cho bố cục lưới ba cột.                                                                             |
-| Bố cục danh sách mặc địnhvoyage\_layout\_item\_search | Dạng lưới (thẻ, mặc định) hoặc Dạng danh sách (một tàu một hàng ngang, nhiều thông tin hơn). Khách vẫn tự đổi được trên trang. |
+| Tiêu đề trang              | Dòng chữ lớn trên banner trang danh sách. Nhập được theo từng ngôn ngữ. Ví dụ: _Du thuyền Hạ Long & vịnh biển_.                |
+| Ảnh banner trang tìm kiếm | Ảnh nền phía sau tiêu đề. Bỏ trống thì hệ thống dùng tạm banner của module khác — nên đặt riêng.                               |
+| Số mục trên mỗi trang        | Mặc định 12. Đặt 9 hoặc 12 cho bố cục lưới ba cột.                                                                             |
+| Bố cục danh sách mặc định | Dạng lưới (thẻ, mặc định) hoặc Dạng danh sách (một tàu một hàng ngang, nhiều thông tin hơn). Khách vẫn tự đổi được trên trang. |
 
 #### 2 · SEO trang danh sách
 
@@ -146,7 +174,9 @@ Tiêu đề SEO (thẻ title trên tab trình duyệt, bỏ trống thì lấy T
 | Chỉ gửi yêu cầu báo giá _(mặc định)_ | Khách không thanh toán online. Mọi nút đặt trở thành form gửi yêu cầu, nhân viên nhận rồi báo giá lại. An toàn nhất khi giá còn thay đổi theo mùa.                                  |
 | Cho mua thẳng + thanh toán           | Khách chọn cabin (ngủ đêm) hoặc số khách (tour ngày) rồi thanh toán online. Gói chưa có giá, giá 0, giá bị ẩn thành “Liên hệ”, và gói Thuê nguyên tàu vẫn tự chuyển về gửi yêu cầu. |
 
-Từng con tàu có thể ghi đè thiết lập này ở form tàu → Chế độ đặt (chương 04).
+Từng con tàu có thể ghi đè thiết lập này ở form tàu → **Chế độ đặt**.
+
+**Nội dung phụ thu (chung):** đoạn chữ về phụ thu lễ Tết, cuối tuần, phòng đơn… áp cho mọi tàu. Tàu nào điền ô **"Phụ thu"** riêng thì hiện nội dung riêng của tàu đó.
 
 #### 4 · Phí người mua
 
@@ -205,3 +235,24 @@ Một ô tick duy nhất: Cho phép thêm phí dịch vụ theo tàu. Bật thì
 * [3.2. Khách sạn](khach-san.md) — cách quản lý theo phòng rất giống, có hướng dẫn chi tiết hơn.
 * [3.1. Địa điểm](dia-diem.md) — nơi khai báo các vịnh/khu vực trước khi gắn vào du thuyền.
 * [3.8. Booking](booking.md) — nơi xem các đơn khách đã đặt du thuyền.
+
+## Lưu ý & xử lý sự cố
+
+**Tàu ghi "Nháp — chưa bán được":** nhìn các tab ở đầu trang xem còn thiếu loại cabin, gói dịch vụ hay bảng giá. Làm đủ rồi chuyển trạng thái sang **"Đang bán"**.
+
+**Khách chỉ thấy nút gửi yêu cầu, không thanh toán được:** chế độ đặt đang là **"Chỉ gửi yêu cầu báo giá"**, hoặc gói đó chưa có giá. Gói **thuê nguyên tàu** luôn là gửi yêu cầu.
+
+**Hai khách cùng mua cabin cuối cùng:** du thuyền bán theo kiểu **mua thẳng** **không tự trừ** số cabin hay số chỗ đã bán, nên cả hai đều trả tiền được. Với mỗi đơn mua thẳng, nhân viên phải kiểm tra còn chỗ với tàu rồi mới xác nhận; hết chỗ thì báo khách và hoàn tiền. Chưa có người trực đơn thì nên để chế độ **"Chỉ gửi yêu cầu báo giá"**.
+
+**Sửa "Giá hiển thị" mà số tiền khách trả không đổi:** giá tính tiền nằm ở tab **Bảng giá** và **Lịch & giá theo ngày**.
+
+**Mất tiện nghi ở nhiều tàu cùng lúc:** có người đã xoá một nhãn trong Thuộc tính tàu hoặc Thuộc tính cabin. Hãy tạo lại nhãn rồi tích lại ở từng tàu.
+
+**Xoá nhầm du thuyền:** vào **Du thuyền** > **Thùng rác**, tích tàu cần lấy lại, chọn **"Khôi phục"** rồi bấm **"Áp dụng"**.
+
+## Xem thêm
+
+* [3. Khối SẢN PHẨM](./)
+* [3.2. Khách sạn](khach-san.md)
+* [3.3. Tour](tour.md)
+* [3.8. Booking](booking.md) — nơi xem các đơn khách đã đặt

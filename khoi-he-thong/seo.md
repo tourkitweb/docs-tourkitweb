@@ -7,7 +7,7 @@
 
 Các tính năng trong SEO Pro **dùng hay không là do bạn chọn**: bật cái nào thì cái đó chạy, tắt thì hệ thống không làm gì với nó.
 
-> **Đường dẫn:** Menu bên trái > **SEO** > **SEO Settings** (Cài đặt SEO) hoặc **Redirects** (Chuyển hướng)
+> **Đường dẫn:** Menu bên trái > **SEO** > **Cài đặt SEO** hoặc **Chuyển hướng**
 
 > **Không thấy mục "SEO" trong menu?** Tài khoản của bạn chưa được cấp quyền quản lý SEO. Hãy nhờ quản trị viên cấp quyền, hoặc nhờ họ làm giúp.
 
@@ -76,7 +76,37 @@ Bật sitemap xong, nên báo cho Google biết địa chỉ của nó (chỉ l�
   * **Google Search Console Verification** — xem mục ngay trên.
 * Khung **"JSON-LD Structured Data"** (dữ liệu có cấu trúc — giúp Google hiểu trang này là tour, khách sạn hay bài viết):
   * **Enable JSON-LD** — để **"Có"**.
-  * **Site Type (Schema.org)** — loại hình doanh nghiệp. Công ty du lịch để **Travel Agency**.
+  * **Loại hình doanh nghiệp** — công ty du lịch để **Travel Agency**.
+  * **Thông tin doanh nghiệp (trang chủ)** — tên, mô tả, ảnh, số điện thoại, email, khoảng giá, địa chỉ, giờ mở cửa, trang mạng xã hội. Ô nào để trống thì không đưa vào; riêng tên, mô tả, ảnh để trống thì lấy của website. Nên điền ít nhất **số điện thoại và địa chỉ**, vì Google và các công cụ AI đều đọc phần này.
+  * **Xem trước JSON trang chủ** — phần dành cho kỹ thuật, bạn bỏ qua được.
+
+### Tệp robots.txt
+
+**robots.txt là gì:** tờ giấy dán trước cửa, dặn Google và các robot khác trang nào **không được đọc**. Ô **"Nội dung robots.txt"** để trống nghĩa là cho đọc hết — hầu hết website nên để trống.
+
+> **Đừng tự ghi `Disallow: /` vào ô này.** Một dòng đó làm cả website biến khỏi Google. Muốn chặn Google lúc đang nhập nội dung, hãy dùng [chế độ đang lên bài](#chan-google-khi-dang-len-bai) ở trên.
+
+### Tệp llms.txt (giới thiệu website cho AI)
+
+**Vì sao có phần này:** ngày càng nhiều khách hỏi ChatGPT, Gemini, Claude "nên đặt tour Đà Nẵng ở đâu" thay vì tìm trên Google. **llms.txt** là trang giới thiệu ngắn gọn dành riêng cho các công cụ AI đó, nằm ở địa chỉ `tenmien.com/llms.txt`.
+
+Bạn **không phải tự soạn**. Hệ thống lập sẵn từ tên và mô tả website, thông tin doanh nghiệp, menu chính, menu chân trang, các dịch vụ đang bán và 10 tin tức mới nhất. Bạn chỉ cần bổ sung nếu muốn:
+
+* **Bật llms.txt** — mặc định đang **Bật**.
+* **Giới thiệu thêm** — vài câu nói rõ thế mạnh của bạn. Viết như đoạn văn bình thường, ví dụ: _"Chuyên tour Đà Nẵng – Hội An, có hướng dẫn viên tiếng Anh, nhận tour riêng cho gia đình."_
+* **Link thêm** — trang quan trọng mà không có trên menu, như bảng giá hay tour bán chạy. Bấm **"Thêm link"**, điền tên trang và đường dẫn (`https://…` hoặc `/lien-he`), ghi chú nếu cần. Dòng thiếu tên hoặc đường dẫn sai sẽ bị bỏ qua khi lưu.
+
+Sửa xong bấm **"Lưu cài đặt"**, rồi bấm **"Xem llms.txt"** để kiểm tra.
+
+> **Có llms.txt thì AI chắc chắn giới thiệu mình không?** Không. Nó chỉ giúp AI hiểu đúng về bạn; dùng hay không là do từng công cụ. Nội dung website tốt vẫn là thứ quyết định.
+
+> **Chỉ ghi điều đúng sự thật và công khai được.** Ai cũng mở xem được trang này. Đừng ghi giá nội bộ hay số điện thoại cá nhân.
+
+> 📷 *[Cần chụp màn hình: trang Cài đặt SEO — khung "Tệp llms.txt" với ô Giới thiệu thêm và Link thêm]*
+
+### URL tiền tố
+
+Khung **URL tiền tố** quyết định phần đầu đường dẫn của từng dịch vụ, ví dụ `/tour/ten-tour`. Hãy chốt **trước khi ra mắt**. Đổi khi website đang chạy thì các link cũ trên Google và mạng xã hội không mở được nữa.
 
 ***
 
@@ -113,6 +143,10 @@ Màn hình danh sách cho bạn **tìm theo địa chỉ** (ô **"Search URL..."
 **Đã tắt chế độ chặn Google mà vẫn chưa thấy website trên Google.** Google cần thời gian ghé lại, thường vài ngày tới vài tuần. Gửi sitemap qua Google Search Console (mục [Gửi sitemap cho Google](#gui-sitemap-cho-google)) để Google biết sớm hơn.
 
 **Đã tạo chuyển hướng mà vào link cũ vẫn ra trang lỗi.** Kiểm tra: **From URL** có bắt đầu bằng dấu `/` và gõ đúng từng ký tự không; **Status** có đang là **"Kích hoạt"** không. Trình duyệt cũng hay nhớ trang cũ — nhấn **Ctrl + F5** hoặc thử bằng cửa sổ ẩn danh.
+
+**Mở `tenmien.com/llms.txt` báo không tồn tại.** Hoặc ô **"Bật llms.txt"** đang **Tắt**, hoặc chế độ **"đang lên bài"** đang bật — khi đó llms.txt cũng tạm ẩn theo.
+
+**Đã sửa phần llms.txt mà mở ra vẫn thấy nội dung cũ.** Kiểm tra bạn đã bấm **"Lưu cài đặt"** chưa, rồi nhấn **Ctrl + F5**. Trình duyệt có thể giữ bản cũ tới một giờ.
 
 **Xác minh Google Search Console báo thất bại.** Thường do dán cả dòng `<meta …>` thay vì chỉ phần mã, hoặc quên bấm **"Lưu cài đặt"** trước khi bấm Xác minh.
 

@@ -16,9 +16,11 @@ Khi nhấn vào **Tour** ở menu bên trái, bạn sẽ thấy các mục con s
 * **Thêm Tour** — màn hình tạo một hành trình mới từ đầu.
 * **Danh mục** — nhóm phân loại tour để khách dễ tìm (ví dụ: Tour nội địa, Tour quốc tế, Tour du thuyền, Tour trekking).
 * **Thuộc tính** — các tiêu chí lọc chi tiết (ví dụ: Thời gian tour, Chủ đề tour, Phương tiện di chuyển).
+* **Mẫu nội dung** — soạn sẵn phần Bao gồm, Không bao gồm, Chính sách hủy để dùng lại cho nhiều tour.
 * **Cập nhật giá** — lịch mở bán: tour chạy ngày nào, giá bao nhiêu, nhận tối đa bao nhiêu khách.
 * **Lịch đặt** — bảng lịch tổng quan cho biết trong tháng này tour nào khởi hành ngày nào.
 * **Khôi phục** — thùng rác: nơi chứa dữ liệu đã xóa, vẫn lấy lại được.
+* **Cài đặt tour** và **Cài đặt tour đơn** — xem [phần giải thích](#cai-dat-tour-va-cai-dat-tour-don) bên dưới.
 
 > **Về tên gọi "Cập nhật giá":** đừng để cái tên làm bạn hiểu nhầm là nó chỉ sửa giá. Thực chất mục này quản lý **lịch mở bán**: ngày nào tour khởi hành, ngày nào đóng, giá của riêng ngày đó là bao nhiêu, và nhận tối đa bao nhiêu khách. Đây là mục quyết định khách có đặt được tour hay không.
 
@@ -32,8 +34,11 @@ Khi nhấn vào **Tour** ở menu bên trái, bạn sẽ thấy các mục con s
 
 **Tìm kiếm nâng cao:** nhấn nút **"Nâng cao"** để mở thêm bộ lọc, cho phép bạn lọc theo:
 
-* **Địa điểm** (Trung Quốc, Việt Nam…)
-* **Nhà cung cấp** (đối tác bán tour trên website của bạn)
+* **Điểm đến** (Trung Quốc, Việt Nam…) — gồm cả điểm đến phụ và nơi con. Có sẵn lựa chọn **"Chưa có điểm đến"**.
+* **Danh mục** — có sẵn lựa chọn **"Chưa gắn danh mục"**, tiện để tìm tour còn nhập dở.
+* **Nguồn** — tour tự nhập hay lấy từ hệ thống khác.
+
+Bấm **"Xoá lọc"** để bỏ hết bộ lọc.
 
 > **Nếu tìm không ra tour bạn chắc chắn là có:** thử gõ ngắn hơn, chỉ vài chữ thay vì cả tên dài. Cũng nên kiểm tra ô tìm kiếm có bị dính dấu cách thừa ở đầu không — chuyện này hay xảy ra khi bạn copy tên từ file Word hay Zalo dán vào.
 
@@ -42,7 +47,7 @@ Khi nhấn vào **Tour** ở menu bên trái, bạn sẽ thấy các mục con s
 Dùng khi cần xử lý nhiều tour cùng lúc:
 
 1. Tích vào các **ô vuông ở cột đầu tiên** bên trái của các tour cần xử lý.
-2. Mở thực đơn thả xuống **"Hành động hàng loạt"** và chọn lệnh (thường là **"Xóa"**).
+2. Mở thực đơn thả xuống **"Hành động hàng loạt"** và chọn lệnh (**"Xuất bản"**, **"Chuyển đến bản nháp"**, **"Nhân bản"**, **"Gán mẫu nội dung"**, **"Xóa"**…).
 3. Nhấn nút **"Áp dụng"**.
 
 > **Đừng quên bước 3.** Chọn lệnh xong mà không nhấn **"Áp dụng"** thì hệ thống không làm gì cả. Đây là lỗi phổ biến nhất khi dùng hành động hàng loạt.
@@ -85,43 +90,54 @@ Nhấn nút **"Lưu thay đổi"**.
 
 Màn hình thêm tour nhìn qua thì nhiều thứ, nhưng cấu trúc rất rõ ràng. Bạn hãy để ý **cột hẹp bên trái** — đó là danh sách các tab, mỗi tab là một nhóm thông tin. Bạn bấm vào tab nào thì nội dung tab đó hiện ra ở khoảng rộng bên phải.
 
-Các tab bạn sẽ thấy ở cột trái, dưới tiêu đề **"Tour Information"** (Thông tin tour):
+Các tab bạn sẽ thấy ở cột trái:
 
-* **General** (Chung) — thông tin cơ bản, lịch trình, chính sách.
-* **Location** (Địa điểm) — nơi tour diễn ra.
-* **Pricing** (Giá cả) — thiết lập giá.
-* **Availability** (Cập nhật giá) — lịch mở bán theo ngày.
-* **Danh mục** — chọn nhóm cho tour.
-* **Status** (Trạng thái) — cho khách xem được hay chưa.
+* **Chung** — mã tour, tiêu đề, mô tả ngắn, nội dung, video, thông số tour, thông tin nổi bật.
+* **Lịch trình** — chương trình từng ngày.
+* **Chính sách & lưu ý** — bao gồm, không bao gồm, chính sách hủy, câu hỏi thường gặp.
+* **Hình ảnh** — ảnh đại diện, ảnh bìa, bộ sưu tập ảnh, ảnh lịch trình.
+* **Địa điểm** — nơi tour diễn ra, khu vực xung quanh.
+* **Giá cả** — giá, loại khách, giá theo nhóm, phụ thu.
+* **Cập nhật giá** — số chỗ và lịch khởi hành theo ngày.
+* **Danh mục** — chọn nhóm cho tour, tour tương tự.
+* **Trạng thái** — cho khách xem được hay chưa, kênh bán, tác giả, nổi bật.
 * **SEO** — cách tour của bạn hiện ra khi khách tìm trên Google.
 
-> **Rất quan trọng — vì sao có tab bị mờ và có ổ khóa?** Khi bạn tạo tour lần đầu, hai tab **Pricing** (Giá cả) và **Availability** (Cập nhật giá) sẽ bị **mờ đi và có hình ổ khóa**, bấm không vào được. Đây **không phải lỗi**. Hệ thống cần biết tour này là tour nào trước đã, rồi mới cho bạn gán giá cho nó.
->
-> **Cách xử lý rất đơn giản:** điền thông tin cơ bản → nhấn **"Save changes"** (Lưu thay đổi) một lần → hai tab kia sẽ mở khóa ngay. Sau đó bạn quay lại nhập giá bình thường.
+> **Hệ thống tạo sẵn bản nháp:** bấm **"Thêm Tour"** là có ngay một bản nháp, nên bạn vào được mọi tab từ đầu, kể cả **Giá cả** và **Cập nhật giá**. Khách chưa thấy tour cho tới khi bạn chọn **"Xuất bản"** và bấm **"Lưu thay đổi"**.
+
+> **Thiếu tab Giá cả hoặc Cập nhật giá?** Website của bạn có thể đang ở chế độ không hiện giá hoặc không bán trực tuyến. Hãy hỏi đơn vị triển khai.
+
+> 📷 *[Cần chụp màn hình: màn sửa tour — cột tab bên trái đủ các tab Chung, Lịch trình, Chính sách & lưu ý, Hình ảnh…]*
 
 Dưới đây là quy trình đầy đủ:
 
-### Bước 1: Điền thông tin chung (tab "General")
+### Bước 1: Điền thông tin chung (tab "Chung")
 
 Điền đầy đủ các thông tin bắt buộc:
 
 * **Tiêu đề tour** — tên tour, thứ khách nhìn thấy đầu tiên. Ví dụ: `Tour Hà Nội – Sapa 3 ngày 2 đêm`.
 * **Nội dung mô tả** — giới thiệu tổng quan về hành trình.
 * **Video giới thiệu** — nếu bạn có, không bắt buộc.
-* **Các thông số** — thời lượng tour, số lượng khách.
+* **Mô tả ngắn** — vài câu tóm tắt, hiện ở thẻ tour ngoài danh sách.
+* **Mã Tour** — để trống thì hệ thống tự đặt. Mỗi tour một mã, không trùng nhau.
+* **Thời gian tour** — nhập dạng `3N2Đ` hoặc `Trong ngày`. Nhập kiểu khác thì tour **không hiện ra khi khách lọc theo thời lượng**.
+* **Phương tiện di chuyển**, **Đặt trước tối thiểu** (số ngày) — không bắt buộc.
+* **Thông tin nổi bật** — các điểm hấp dẫn nhất của tour.
 
-### Bước 2: Thiết lập các mục chi tiết
+### Bước 2: Thiết lập các mục chi tiết (tab "Chính sách & lưu ý")
 
-Cuộn xuống dưới trong cùng tab, bạn sẽ thấy các khung:
+Mở tab **"Chính sách & lưu ý"**, bạn sẽ thấy các khung:
 
 * **Bao gồm** — những gì đã tính trong giá tour (xe, khách sạn, ăn uống, vé tham quan).
 * **Không bao gồm** — những gì khách phải trả thêm (đồ uống, chi tiêu cá nhân, tiền tip).
-* **Thông tin nổi bật** — các điểm hấp dẫn nhất của tour.
 * **Chính sách hủy** — quy định khi khách hủy tour.
+* **Câu hỏi thường gặp** — các thắc mắc khách hay hỏi, kèm câu trả lời.
+
+Nhiều tour dùng chung nội dung này? Hãy dùng [Mẫu nội dung](#mau-noi-dung) để khỏi gõ lại.
 
 > **Hai mục "Bao gồm" và "Không bao gồm" là nơi phát sinh khiếu nại nhiều nhất.** Hãy viết thật rõ ràng, đừng bỏ trống. Khách hiểu nhầm rằng bữa tối đã bao gồm trong khi thực tế không, là bạn mất công giải thích và có khi mất cả khách.
 
-### Bước 3: Xây dựng lịch trình tour
+### Bước 3: Xây dựng lịch trình tour (tab "Lịch trình")
 
 Đây là phần khách đọc kỹ nhất trước khi quyết định đặt.
 
@@ -137,24 +153,82 @@ Mỗi ngày bạn có thể thêm hình ảnh minh họa kèm theo phần mô t�
 
 ### Bước 4: Kiểm tra các tab còn lại
 
-Sau khi lưu lần đầu, hãy quay lại các tab ở cột trái để hoàn thiện:
+Hoàn thiện nốt các tab ở cột trái:
 
-* **Location** (Địa điểm) — chọn nơi tour diễn ra. Nếu không thấy địa điểm cần chọn, nghĩa là nó chưa được tạo — xem bài [3.1. Địa điểm](dia-diem.md).
+* **Hình ảnh** — **Ảnh đại diện** (hiện trên thẻ tour), **Ảnh bìa** (đầu trang chi tiết, tuỳ giao diện), **Bộ sưu tập ảnh**, **Ảnh lịch trình** (sơ đồ hành trình).
+* **Địa điểm** — chọn nơi tour diễn ra. Nếu không thấy địa điểm cần chọn, nghĩa là nó chưa được tạo — xem bài [3.1. Địa điểm](dia-diem.md).
   * Ô **"Điểm đến"** — nơi chính của tour. Dùng cho đường dẫn, dòng "Trang chủ > …" phía trên tour và đồng bộ CRM.
   * Ô **"Các điểm đến khác"** — tour đi nhiều nơi (_"Đà Nẵng – Huế"_, _"Đức – Ý – Thuỵ Sĩ – Pháp"_) thì chọn thêm ở đây. Khách tìm theo nơi nào trong số đó cũng ra tour, và tour có mặt ở **trang tour của từng nơi** (xem [Trang tour theo địa điểm](#trang-tour-theo-dia-diem)).
-* **Pricing** (Giá cả) — thiết lập mức giá cho tour.
-* **Availability** (Cập nhật giá) — đảm bảo tour có ít nhất một ngày khởi hành được mở bán. **Bỏ qua bước này thì khách nhìn thấy tour nhưng không đặt được.**
+* **Giá cả** — thiết lập mức giá cho tour. Xem [Giá tour](#gia-tour-loai-khach-gia-theo-nhom-phu-thu).
+* **Trạng thái** — ngoài ô Xuất bản / Bản nháp còn có:
+  * Khung **"Kênh bán"** — nơi được bán tour này:
+    * **Bán ở cả hai nơi** (mặc định) — khách lẻ và đại lý đều đặt được.
+    * **Chỉ bán trên web (khách lẻ)** — đại lý không thấy tour trong khu đại lý.
+    * **Chỉ bán trong khu đại lý** — khách vào web **không thấy tour ở bất cứ đâu**, mở đúng link cũng không vào được.
+* **Cập nhật giá** — đảm bảo tour có ít nhất một ngày khởi hành được mở bán. **Bỏ qua bước này thì khách nhìn thấy tour nhưng không đặt được.**
 
 ### Bước 5: Xuất bản và lưu
 
-* Tại tab **Status** (Trạng thái) hoặc khung **"Publish"**, chọn **"Publish"** (Xuất bản).
-* Nhấn nút **"Save changes"** / **"Lưu thay đổi"** — nút màu xanh lá ở **góc dưới cùng bên phải**.
+* Tại tab **Trạng thái**, khung **"Xuất bản"**, chọn **"Xuất bản"**.
+* Nhấn nút **"Lưu thay đổi"** — nút màu xanh lá ở **góc dưới cùng bên phải**.
 
-> **Đây là lỗi số một của người mới:** nhập cả tiếng đồng hồ, bấm Lưu, rồi ra website tìm mãi không thấy tour đâu. Nguyên nhân gần như luôn là trạng thái vẫn đang để **"Draft"** (Bản nháp) — nghĩa là chỉ lưu cho bạn xem, khách chưa nhìn thấy. Hãy vào sửa lại, chọn **"Publish"** rồi lưu thêm lần nữa.
+> **Đây là lỗi số một của người mới:** nhập cả tiếng đồng hồ, bấm Lưu, rồi ra website tìm mãi không thấy tour đâu. Nguyên nhân gần như luôn là trạng thái vẫn đang để **"Bản nháp"** — nghĩa là chỉ lưu cho bạn xem, khách chưa nhìn thấy. Hãy vào sửa lại, chọn **"Xuất bản"** rồi lưu thêm lần nữa.
 
 ![](../.gitbook/assets/pg087-0.png)
 
-> **Ảnh tour:** ảnh đại diện nên là **1200 × 800 px, dưới 300 KB**; ảnh bộ sưu tập và ảnh lịch trình **rộng 1920 px, dưới 500 KB**. Hệ thống không tự thu nhỏ ảnh nên ảnh nặng bao nhiêu khách tải bấy nhiêu — xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
+> **Ảnh tour:** ảnh đại diện nên là **1200 × 800 px** (ngang 3:2, chủ thể ở giữa); ảnh bộ sưu tập và ảnh lịch trình **rộng 1920 px**. Không cần tự nén — hệ thống tự thu nhỏ và nén ảnh khi tải lên. Xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
+
+## Giá tour: loại khách, giá theo nhóm, phụ thu
+
+Tất cả nằm ở tab **"Giá cả"** của màn sửa tour. Nhập giá ở đây một lần, ngày nào không có giá riêng trên lịch sẽ dùng giá này.
+
+### Giá gốc và giá khuyến mãi
+
+* **Giá** — giá bán bình thường. **Giá khuyến mãi** — giá thực thu khi đang giảm. Giá khuyến mãi phải **thấp hơn** giá gốc.
+* **Bắt đầu / Kết thúc Flash Sale** — khoảng thời gian giảm giá chớp nhoáng.
+* **Loại khách** — giá riêng cho người lớn, trẻ em, em bé…
+
+### Giá theo nhóm (giảm giá theo số người)
+
+Đoàn càng đông thì chi phí mỗi người càng thấp, nên nhiều công ty giảm giá cho đoàn. Khung **"Giảm giá theo số người"** làm việc này tự động. Bấm **"Thêm mục"**, nhập số người **Từ – Đến**, số tiền, rồi chọn loại:
+
+| Loại | Cách tính |
+| --- | --- |
+| **Cố định** | Trừ **một lần cho cả đơn** |
+| **Phần trăm (%)** | Trừ theo % tổng tiền |
+| **Giá bán mỗi khách** | Nhập thẳng **giá bán** cho mỗi khách của nhóm, không phải số tiền giảm |
+
+**Ví dụ giá theo nhóm:** người lớn 1.690.000đ. Muốn nhóm 13–22 khách còn 1.500.000đ mỗi khách thì nhập Từ `13`, Đến `22`, số tiền `1500000`, loại **"Giá bán mỗi khách"**.
+
+Ba điều cần nhớ với loại **"Giá bán mỗi khách"**:
+
+* Vé vốn đã rẻ hơn giá nhóm (trẻ em, ngày khuyến mãi) **giữ nguyên giá** và **không được đếm** vào số khách của nhóm. Đoàn 10 người lớn và 3 em bé vé rẻ thì chưa đủ 13 khách để có giá nhóm.
+* Đã được giá nhóm thì **không cộng thêm** mức giảm khác trong bảng này.
+* Để trống ô **Đến** nghĩa là không giới hạn trên.
+
+> **Nhầm lẫn hay gặp:** nhập `1500000` nhưng chọn loại **"Cố định"** thì hệ thống hiểu là **trừ 1.500.000đ** cho đơn. Sau khi lưu, hãy đặt thử với đúng số khách để kiểm tra.
+
+### Phụ thu và phí dịch vụ
+
+* **Giá phụ thu** — tích **"Bật giá phụ thu"** rồi bấm **"Thêm mục"**: nhập tên, giá, và cách tính **Một lần**, **Mỗi giờ** hoặc **Mỗi ngày**. Tích **"Giá mỗi người"** nếu khoản này nhân theo số khách. Dùng cho phòng đơn, xe đưa đón riêng, bữa ăn thêm…
+* **Phí dịch vụ** — tích **"Bật phí dịch vụ"**. Khoản này cộng vào đơn của khách.
+
+> 📷 *[Cần chụp màn hình: tab "Giá cả" của màn sửa tour, khung "Giảm giá theo số người" có một dòng loại "Giá bán mỗi khách"]*
+
+## Số chỗ của tour
+
+Đặt giới hạn số chỗ để website không nhận quá số khách bạn phục vụ được. Các ô này nằm ở tab **"Cập nhật giá"** của màn sửa tour:
+
+* **Tổng số chỗ** — sức chứa của mỗi ngày khởi hành. Hệ thống tự trừ chỗ đã đặt và đang giữ.
+* **Số chỗ đã bán** — chỗ bạn bán **ngoài web** (tại văn phòng, qua điện thoại), áp cho mọi ngày chưa nhập số riêng ở lịch. Ô này có thể chưa có trên website của bạn.
+* **Số người tối thiểu** — ít nhất bao nhiêu khách mới đặt được.
+* **Không giới hạn khách** — tích vào thì tour nhận bao nhiêu khách cũng được, và **không áp dụng giữ chỗ**.
+
+**Công thức:** Còn lại = Tổng số chỗ − Số chỗ đã bán − khách và đại lý đã đặt trên web.
+
+> **Đừng tự trừ tay vào "Tổng số chỗ" khi có khách đặt trên web.** Hệ thống đã trừ rồi, trừ thêm là bị trừ hai lần. Khách mua ngoài web thì ghi vào **"Số chỗ đã bán"**.
+
+Ngày nào có sức chứa khác thì sửa riêng ngày đó trên lịch, trong hộp **"Thông tin ngày"**.
 
 ## Trang tour theo địa điểm
 
@@ -168,7 +242,7 @@ Trang gom cả tour của **địa điểm con**: trang `/tour/viet-nam` có m�
 
 ### Việc của bạn để trang này mạnh lên
 
-1. **Chọn đúng "Điểm đến" và "Các điểm đến khác"** cho từng tour (tab **Location**). Tour Đà Nẵng – Huế phải chọn **cả hai**, không thì tour chỉ hiện ở một trang.
+1. **Chọn đúng "Điểm đến" và "Các điểm đến khác"** cho từng tour (tab **Địa điểm**). Tour Đà Nẵng – Huế phải chọn **cả hai**, không thì tour chỉ hiện ở một trang.
 2. **Tour để "Publish"** — bản nháp không được liệt kê.
 3. **(Không bắt buộc) Viết tiêu đề Google riêng**: trang tour theo địa điểm lấy **Tiêu đề SEO** và **Mô tả** từ khung SEO ở màn sửa **địa điểm** (không phải của tour nào cả). Để trống thì hệ thống tự đặt _"Tour Đà Nẵng"_ và mô tả _"Danh sách 24 tour Đà Nẵng: lịch trình, giá tour, ngày khởi hành và đặt tour trực tuyến."_ — đã dùng được. Muốn hấp dẫn hơn thì điền, ví dụ _"Tour Đà Nẵng trọn gói, khởi hành hằng ngày"_; lưu ý tiêu đề đó cũng dùng cho trang tổng hợp `/location/…`. Xem [3.1. Địa điểm](dia-diem.md#man-sua-dia-diem-co-gi-de-lam-seo).
 4. **Đưa trang lên menu**: thêm địa điểm vào menu — mặc định bấm vào là mở đúng trang tour theo địa điểm. Xem [4.6. Menu](../khoi-he-thong/menu.md#muc-menu-la-dia-diem-khi-bam-mo-trang-nao).
@@ -176,7 +250,7 @@ Trang gom cả tour của **địa điểm con**: trang `/tour/viet-nam` có m�
 
 > **Đừng tạo danh mục tour trùng tên địa điểm.** Đường dẫn `/tour/da-nang` được tìm theo thứ tự **tour → danh mục tour → địa điểm**. Có một **danh mục** "Đà Nẵng" mang đường dẫn `da-nang` thì `/tour/da-nang` mở **trang danh mục**, không phải trang địa điểm — menu sẽ tự chuyển sang trang tìm kiếm cho khỏi lỗi, nhưng trang SEO coi như mất. Danh mục dùng để chia **kiểu tour** (Tour trong nước, Tour nước ngoài, Tour MICE, Combo…); **nơi đến** thì để địa điểm lo.
 
-> 📷 *[Cần chụp màn hình: tab Location của màn sửa tour — ô "Điểm đến" và ô "Các điểm đến khác" đã chọn 2 nơi]*
+> 📷 *[Cần chụp màn hình: tab Địa điểm của màn sửa tour — ô "Điểm đến" và ô "Các điểm đến khác" đã chọn 2 nơi]*
 
 ## Danh mục
 
@@ -223,6 +297,38 @@ Cấu trúc gồm hai tầng:
 Cách thao tác **hoàn toàn giống bên Khách sạn**: bạn tạo nhóm bằng nút **"Thêm mới"**, đặt **Thứ tự vị trí** (số càng nhỏ càng hiện lên đầu bộ lọc), rồi nhấn nút **"Quản lý điều khoản"** màu xanh để vào bên trong thêm các lựa chọn cụ thể.
 
 Nếu bạn cần xem chi tiết từng bước, hãy đọc phần **Thuộc tính** trong bài [3.2. Khách sạn](khach-san.md) — nội dung áp dụng y hệt cho Tour.
+
+## Mẫu nội dung
+
+Nhiều tour có phần **Bao gồm**, **Không bao gồm** hay **Chính sách hủy** giống hệt nhau. Chép tay từng tour vừa mất công, vừa phải sửa lại hàng chục tour khi quy định thay đổi. **Mẫu nội dung** cho bạn soạn một lần rồi dùng cho nhiều tour.
+
+> **Đường dẫn:** Menu bên trái > **Tour** > **Mẫu nội dung**
+
+### Tạo mẫu
+
+1. Bấm **"Thêm mẫu"**.
+2. Nhập **Tên mẫu**, ví dụ _Bao gồm – tour Trung Quốc visa đoàn_. Tên này chỉ quản trị viên thấy.
+3. Chọn mục ở ô **"Dùng cho mục"**: **Bao gồm**, **Không bao gồm**, **Chính sách hủy** (một số giao diện có thêm mục khác).
+4. Ở **"Các dòng của mẫu"**, bấm **"Thêm mục"** và nhập mỗi dòng một ý.
+5. Bấm **"Lưu thay đổi"**.
+
+> **Cách nhanh nhất:** đang sửa một tour có nội dung ưng ý, vào tab **"Chính sách & lưu ý"** và bấm **"Lưu thành mẫu mới"**. Hệ thống lấy luôn các dòng đang có làm mẫu.
+
+### Dùng mẫu cho tour
+
+* **Từng tour:** mở tour > tab **"Chính sách & lưu ý"** > khung **"Dùng mẫu có sẵn"**, tích mẫu cần dùng. Nội dung tự điền vào các ô bên dưới để bạn sửa tiếp. Nhớ bấm **"Lưu thay đổi"**.
+* **Nhiều tour một lúc:** ở **Tất cả các tour**, tích các tour > **Hành động hàng loạt** > **"Gán mẫu nội dung"** > chọn mẫu > **"Áp dụng"**. Muốn gỡ thì chọn **"Bỏ mẫu nội dung"**.
+
+### Sửa mẫu thì tour nào đổi theo?
+
+* Tour **đang giữ đúng nội dung mẫu** — tự cập nhật theo.
+* Tour **đã sửa khác mẫu** — giữ nội dung riêng, không đổi. Trong trang sửa mẫu, tour này có nhãn **"Đã sửa riêng"**.
+
+> **Xoá mẫu không làm mất nội dung tour.** Các dòng của mẫu vẫn ở lại tour, chỉ là từ đó không tự cập nhật nữa.
+
+> 📷 *[Cần chụp màn hình: trang sửa một mẫu nội dung, có các dòng của mẫu và danh sách "Tour đang dùng mẫu này"]*
+
+> 📷 *[Cần chụp màn hình: tab "Chính sách & lưu ý" của màn sửa tour, khung "Dùng mẫu có sẵn" đang tích một mẫu]*
 
 ## Cập nhật giá
 
@@ -279,6 +385,27 @@ Bạn không cần đụng vào lịch của chúng. Hai điều nên biết:
 
 ![](../.gitbook/assets/pg091-0.png)
 
+## d, Xem dạng bảng
+
+Muốn nhìn và sửa **nhiều tour cạnh nhau**, bấm **"Xem dạng bảng"** ở đầu màn. Mỗi cột là một ngày, mỗi tour là một khối gồm các hàng **Tình trạng**, **Số chỗ**, **Còn lại**, **Đã bán** và giá.
+
+* Bấm một ô để sửa, hoặc kéo qua nhiều ô cùng hàng để điền một lần rồi bấm **"Áp dụng"**.
+* Bấm thanh màu để mở hoặc đóng bán ngày đó.
+* Tour chạy theo ngày cố định: gõ **Số chỗ** vào ngày đang ghi **"Không khởi hành"** là mở thêm ngày khởi hành.
+* Bấm **"Lưu thay đổi"** để ghi lên web. Ô tô vàng là ô **chưa lưu**.
+
+> 📷 *[Cần chụp màn hình: màn Cập nhật giá của tour ở chế độ "Xem dạng bảng"]*
+
+## e, Lịch khởi hành ngay trong màn sửa tour
+
+Không cần rời màn sửa tour để mở lịch. Tab **"Cập nhật giá"** có khung **"Lịch khởi hành & giá"**:
+
+1. Chọn **"Trạng thái mặc định"**: **"Luôn có sẵn"** (ngày nào cũng đặt được, theo giá ở tab Giá cả) hoặc **"Chỉ có sẵn vào những ngày cụ thể"** (chỉ ngày đã tạo lịch mới đặt được — dùng cho tour khởi hành cố định). Ô này lưu khi bấm **"Lưu thay đổi"** của tour.
+2. Bấm **"Thêm lịch khởi hành"** để tạo nhiều ngày một lần: chọn khoảng ngày, tích thứ trong tuần. Không tích thứ nào là áp cho mọi ngày trong khoảng.
+3. Bấm **"Lưu thay đổi"** trong hộp thoại. Lịch được lưu ngay.
+
+> 📷 *[Cần chụp màn hình: khung "Lịch khởi hành & giá" trong tab Cập nhật giá của màn sửa tour]*
+
 ## Lịch đặt
 
 Nếu **"Cập nhật giá"** là nơi bạn chỉnh sửa từng tour một, thì **"Lịch đặt"** là nơi bạn nhìn **toàn cảnh**: trong tháng này, tất cả các tour của bạn khởi hành vào những ngày nào.
@@ -313,6 +440,15 @@ Nếu **"Cập nhật giá"** là nơi bạn chỉnh sửa từng tour một, th
 * Nhìn vào các ô đã đánh dấu để biết chính xác ngày nào tour còn chỗ, phục vụ việc tư vấn cho khách.
 
 > **Lưu ý:** Màn hình này chủ yếu để **xem**. Nếu muốn sửa giá hay đóng/mở một ngày cụ thể, bạn hãy vào mục **"Cập nhật giá"**.
+
+## Cài đặt tour và Cài đặt tour đơn
+
+Hai mục cuối trong menu **Tour** có tên gần giống nhau nhưng khác hẳn công dụng:
+
+* **Cài đặt tour** — thiết lập chung cho **mọi tour**: trang tìm kiếm, đánh giá, phí người mua, đặt cọc, thông tin từng khách khi thanh toán, ẩn giá và chỉ hiện form liên hệ, nút "Đặt ngay" tạo đơn hay mở Zalo. **Đây là mục bạn cần dùng.**
+* **Cài đặt tour đơn** — logo, chữ trên thanh đầu trang và nội dung chân trang cho **kiểu giao diện website chỉ bán một tour duy nhất**. Website bán nhiều tour không dùng tới, điền vào cũng **không thấy gì thay đổi**. Cứ để trống.
+
+> **Cẩn thận với ô "Vô hiệu hóa mô-đun tour"** ở cuối trang Cài đặt tour. Bật ô này là **toàn bộ phần tour ngừng hoạt động** trên website.
 
 ## Khôi phục
 
@@ -365,15 +501,19 @@ Dữ liệu sẽ trở lại danh sách hoạt động như chưa hề bị xóa
 
 **Khách xem được tour nhưng không bấm đặt được:** gần như chắc chắn là do chưa mở bán ngày nào trong **"Cập nhật giá"**, hoặc số khách tối đa của ngày đó đang là 0.
 
-**Tab "Pricing" và "Availability" bị mờ, có ổ khóa, bấm không vào được:** đây là tour mới, chưa được lưu lần nào. Hãy điền thông tin cơ bản rồi nhấn **"Save changes"** (Lưu thay đổi). Hai tab sẽ mở khóa ngay sau đó.
+**Khách không thấy tour dù đã "Xuất bản":** mở tab **Trạng thái**, xem khung **"Kênh bán"** có đang là **"Chỉ bán trong khu đại lý"** không.
 
-**Sửa giá một ngày nhưng cả tháng bị đổi theo:** bạn đã sửa nhầm vào giá gốc của tour ở tab **Pricing** thay vì sửa từng ngày trong **"Cập nhật giá"**. Giá gốc áp cho mọi ngày; giá trong lịch chỉ áp cho ngày đó.
+**Đoàn đủ người mà không được giá nhóm:** chỉ những khách có vé đắt hơn giá nhóm mới được đếm. Trẻ em vé rẻ không tính. Xem [Giá theo nhóm](#gia-theo-nhom-giam-gia-theo-so-nguoi).
+
+**Sửa mẫu nội dung nhưng một tour không đổi theo:** tour đó đã được sửa riêng nên giữ nội dung của nó. Hãy sửa trực tiếp trong tour.
+
+**Sửa giá một ngày nhưng cả tháng bị đổi theo:** bạn đã sửa nhầm vào giá gốc của tour ở tab **Giá cả** thay vì sửa từng ngày trong **"Cập nhật giá"**. Giá gốc áp cho mọi ngày; giá trong lịch chỉ áp cho ngày đó.
 
 **Chọn Xóa hàng loạt mà không thấy gì xảy ra:** bạn quên nhấn nút **"Áp dụng"**.
 
 **Lỡ xóa nhầm tour:** vào mục **"Khôi phục"**, tìm và bấm **"Khôi phục"**. Đừng hoảng, dữ liệu vẫn còn.
 
-**Ảnh lịch trình tải mãi không lên:** ảnh quá nặng. Ảnh chụp từ điện thoại thường 5–10 MB. Hãy đổi cỡ và nén theo [Kích thước ảnh chuẩn](../kich-thuoc-anh.md) (dưới 500 KB) rồi tải lại.
+**Ảnh lịch trình tải mãi không lên:** ảnh gốc quá nặng (trên 20 MB) hoặc quá lớn (trên 6000 × 6000 px), hoặc mạng yếu. Thu nhỏ ảnh trước rồi tải lại — cách làm xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md#khi-nao-van-nen-tu-xu-ly-anh-truoc-khi-tai-len).
 
 **Trang `/tour/<địa điểm>` không có tour mình vừa thêm.** Kiểm tra tour đã chọn **"Điểm đến"** (hoặc có nơi đó trong **"Các điểm đến khác"**) và đang **"Publish"** chưa.
 

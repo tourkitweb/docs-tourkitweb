@@ -48,7 +48,7 @@ Dấu ⭐ là mục **bắt buộc** để đăng bán được.
 - ⭐ **Ảnh đại diện**.
 - **Ảnh bìa (banner)**, **Thư viện ảnh**, và **Ảnh sơ đồ lịch trình** (nếu có).
 
-> Ảnh nên khoảng 1–2 MB. Ảnh quá nặng (5–10 MB từ điện thoại) tải rất lâu và làm web chậm.
+> Cứ tải ảnh gốc lên — hệ thống tự thu nhỏ và nén ảnh khi tải lên. Chỉ lưu ý ảnh tối đa 20 MB; mạng yếu thì ảnh nặng tải lên sẽ lâu. Kích thước nên dùng xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
 
 **Bước 4 — Lịch trình & Bao gồm**
 

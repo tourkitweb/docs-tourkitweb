@@ -2,7 +2,7 @@
 
 ### 1. Chương trình hoạt động thế nào
 
-Đại lý là một loại tài khoản riêng trên website. Bạn bán dịch vụ của sàn (tour, khách sạn, du thuyền, sự kiện, vé máy bay…) cho khách của mình và được sàn trả lại một phần tiền. Có hai chế độ vận hành, sàn chọn một, và hai chế độ trả tiền theo hai cách khác hẳn nhau.
+Đại lý là một loại tài khoản riêng trên website. Bạn bán dịch vụ của sàn (tour, khách sạn, du thuyền, vé vui chơi, vé máy bay, eSIM…) cho khách của mình và được sàn trả lại một phần tiền. Có hai chế độ vận hành, sàn chọn một, và hai chế độ trả tiền theo hai cách khác hẳn nhau.
 
 **Chế độ ĐƠN CẤP**
 
@@ -26,7 +26,7 @@ Sàn bật hay tắt phân cấp là quyết định của sàn, không phải c
 #### Bốn bước từ lúc bắt đầu tới lúc có tiền
 
 1. **Có tài khoản đại lý.** Tự đăng ký hoặc được quản trị viên gán.
-2. **Đưa khách vào tuyến của bạn.** Bằng link giới thiệu, hoặc để khách gõ số điện thoại của bạn vào ô "Mã giới thiệu" ở bước thanh toán.
+2. **Đưa khách vào tuyến của bạn.** Bằng link giới thiệu, hoặc để khách gõ số điện thoại của bạn vào ô "Mã giới thiệu" ở bước thanh toán. Bạn cũng có thể tự đặt hộ khách trong khu đại lý.
 3. **Khách đặt và thanh toán.** Đơn chuyển sang trạng thái đã thanh toán / đã xác nhận / đã hoàn tất thì hệ thống tự ghi sổ hoa hồng.
 4. **Tiền vào ví.** Sàn giữ 5 ngày kể từ ngày kết thúc dịch vụ, sau đó tự cộng vào ví.
 
@@ -61,26 +61,50 @@ _<mark style="color:$danger;">**Một tài khoản chỉ mang MỘT vai:**</mark
 
 ### 3. Khu đại lý gồm những gì
 
-Sau khi đăng nhập, bấm vào tên tài khoản ở đầu trang (hoặc mở thẳng `/dai-ly/tong-quan`). Khu đại lý có thanh menu riêng nằm ngang ở đầu trang — chỉ tài khoản đại lý mới vào được. Số dư ví hiện ngay trên thanh menu; bấm vào tên của bạn ở góc phải để xem hạng, hồ sơ, tài khoản ngân hàng và trang hướng dẫn.
+Sau khi đăng nhập, bạn vào khu đại lý (hoặc mở thẳng `/dai-ly/tong-quan`). Chỉ tài khoản đại lý mới vào được. Khu này chia làm hai chỗ:
 
-| Mục menu                              | Đường dẫn                                                      | Dùng để làm gì                                                                                   |
-| ------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Tổng quan                             | <mark style="background-color:$info;">`/dai-ly/tong-quan`</mark> | Mở mỗi sáng: việc sắp mất chỗ hoặc mất tiền, doanh số và lãi kỳ này, chỗ đang giữ, ví, mạng lưới. |
-| Tìm và nhận chỗ                       | <mark style="background-color:$info;">`/dai-ly/tim-cho`</mark> | Tìm chuyến tour / phòng khách sạn còn trống, xem giá của bạn và lãi, giữ chỗ hoặc đặt ngay.      |
-| Chỗ đang giữ                          | `/dai-ly/cho-dang-giu`                                         | Các lượt giữ còn hạn: điền thông tin khách, thanh toán hoặc trả chỗ.                             |
-| Đơn hàng                              | `/dai-ly/don-hang`                                             | Đơn chính bạn đặt: xem chi tiết, in hoá đơn, thanh toán tiếp.                                    |
-| Ví                                    | `/dai-ly/nap-tien`                                             | Nạp tiền và xem lịch sử giao dịch ví.                                                            |
-| Hoa hồng                              | `/dai-ly/hoa-hong`                                             | Từng dòng tiền: đơn nào, cấp mấy, bao nhiêu, đã vào ví chưa.                                     |
-| Mạng lưới → Khách hàng của tôi        | `/dai-ly/khach-hang`                                           | Danh sách khách bạn đã giới thiệu và đơn của họ.                                                 |
-| Mạng lưới → Tuyến dưới                | `/dai-ly/tuyen-duoi`                                           | Cây tuyến, đặt tỉ lệ chia cho cấp dưới.                                                          |
-| Mạng lưới → Link giới thiệu           | `/dai-ly/lien-ket`                                             | Tạo và quản lý link chia sẻ.                                                                     |
-| Hạng và quyền lợi (menu tài khoản)    | `/dai-ly/hang`                                                 | Hạng, doanh số, quyền lợi từng dịch vụ.                                                          |
-| Hồ sơ đại lý (menu tài khoản)         | `/dai-ly/ho-so`                                                | Sửa thông tin, tài khoản ngân hàng nhận hoa hồng, đổi mật khẩu.                                  |
+* **Thanh menu ngang trên cùng** — nơi **bán hàng**: Tổng quan và các dịch vụ bạn được bán.
+* **Menu tài khoản** (bấm vào tên của bạn ở góc phải) — nơi quản lý **việc của bạn**: chỗ đang giữ, đơn hàng, ví, hoa hồng, mạng lưới, hồ sơ.
+
+Trên điện thoại, thanh menu chuyển xuống **đáy màn hình**; các mục còn lại nằm trong nút **Thêm**.
+
+> 📷 _\[Cần chụp màn hình: khu đại lý trên máy tính, thấy thanh menu dịch vụ và menu tài khoản đang mở]_
+
+**Thanh menu dịch vụ**
+
+| Mục | Đường dẫn | Dùng để làm gì |
+| --- | --- | --- |
+| Tổng quan | `/dai-ly/tong-quan` | Mở mỗi sáng: việc sắp mất chỗ, số đơn đã bán, chỗ đang giữ, ví, mạng lưới. |
+| Tour | `/dai-ly/tour` | Tìm tour, xem giá của bạn, giữ chỗ hoặc đặt ngay. |
+| Khách sạn | `/dai-ly/khach-san` | Tìm phòng và đặt, hoặc gửi yêu cầu nếu phòng chưa mở bán trực tuyến. |
+| Vé máy bay | `/dai-ly/ve-may-bay` | Tìm chuyến, giữ chỗ theo hạn của hãng, xuất vé. |
+| Vé vui chơi | `/dai-ly/ve-vui-choi` | Vé khu vui chơi, tham quan. Xem [cách bán](#ban-ve-vui-choi). |
+| eSIM | `/dai-ly/esim` | SIM điện tử cho khách đi nước ngoài. Xem [cách bán](#ban-esim). |
+| Du thuyền | `/dai-ly/du-thuyen` | Đặt cabin. |
+| Dịch vụ sân bay | `/dai-ly/dich-vu-san-bay` | Đón tiễn, làm thủ tục nhanh tại sân bay. |
+| Xe đưa đón | `/dai-ly/xe-dua-don` | Xe riêng giữa sân bay và khách sạn. |
+
+**Menu tài khoản**
+
+| Mục | Đường dẫn | Dùng để làm gì |
+| --- | --- | --- |
+| Chỗ đang giữ | `/dai-ly/cho-dang-giu` | Lượt giữ còn hạn, đơn chờ thanh toán, yêu cầu đặt phòng. Số bên cạnh là số lượt đang giữ. |
+| Đơn hàng | `/dai-ly/don-hang` | Đơn bạn đặt: xem chi tiết, hoá đơn, thanh toán tiếp, yêu cầu huỷ. |
+| Ví & nạp tiền | `/dai-ly/nap-tien` | Nạp tiền và xem lịch sử giao dịch ví. |
+| Hoa hồng | `/dai-ly/hoa-hong` | Từng dòng tiền: đơn nào, cấp mấy, bao nhiêu, đã vào ví chưa. |
+| Khách hàng của tôi | `/dai-ly/khach-hang` | Danh sách khách bạn đã giới thiệu và đơn của họ. |
+| Tuyến dưới | `/dai-ly/tuyen-duoi` | Cây tuyến, đặt tỉ lệ chia cho cấp dưới. |
+| Link giới thiệu | `/dai-ly/lien-ket` | Tạo và quản lý link chia sẻ. |
+| Nhân viên, Báo cáo công ty, Ví nhân viên | `/dai-ly/cong-ty/nhan-vien` | Dành cho đại lý là công ty. Xem [mục 12](#id-12.-cong-ty-tai-khoan-cho-nhan-vien). |
+| Hạng và quyền lợi | `/dai-ly/hang` | Hạng, doanh số, quyền lợi từng dịch vụ. |
+| Hồ sơ đại lý | `/dai-ly/ho-so` | Sửa thông tin, thông tin xuất hoá đơn, tài khoản ngân hàng nhận hoa hồng, đổi mật khẩu. |
+
+Trang **Hướng dẫn sử dụng** nằm ở **chân trang** khu đại lý.
 
 {% hint style="info" %}
 _<mark style="color:blue;">**Menu thiếu mục nào đó?:**</mark>_&#x20;
 
-"Tuyến dưới" chỉ hiện khi sàn bật chế độ phân cấp. Nếu bạn không thấy mục này, sàn đang chạy đơn cấp — không phải tài khoản bạn bị lỗi.
+Sàn không bán dịch vụ nào thì mục đó không hiện. "Tuyến dưới" chỉ hiện khi sàn bật chế độ phân cấp. Nếu bạn không thấy mục này, sàn đang chạy đơn cấp — không phải tài khoản bạn bị lỗi. Nhóm "Công ty" chỉ hiện với đại lý Cấp 1 đang mang hạng.
 {% endhint %}
 
 #### Màn Tổng quan — mở mỗi sáng
@@ -88,41 +112,122 @@ _<mark style="color:blue;">**Menu thiếu mục nào đó?:**</mark>_&#x20;
 Màn này trả lời ba câu, theo đúng thứ tự:
 
 1. **Việc cần xử lý** — hôm nay có gì sắp mất chỗ hoặc mất tiền nếu quên. Mỗi dòng có một nút đi thẳng tới chỗ xử lý: chấm đỏ là quá hạn hoặc còn dưới 3 giờ, chấm cam là trong vòng 48 giờ. Không có việc nào thì khối này báo rõ "Không có việc nào cần xử lý hôm nay".
-2. **Bán được bao nhiêu** — bốn thẻ chỉ số theo kỳ đang chọn (Tháng này / Tháng trước / 30 ngày): doanh số khách trả, lãi bán trực tiếp, tiền nhận từ cấp dưới, số đơn đã xác nhận. Biểu đồ bên dưới tách tour và khách sạn theo từng ngày; bấm nút **Lãi** để xem lãi thay vì doanh số, rê chuột vào một cột để xem ngày đó.
-3. **Mạng lưới chạy thế nào** — bảng cấp dưới trực tiếp: doanh số kỳ này của nhánh họ và số tiền bạn nhận được từ họ.
+2. **Bán được bao nhiêu** — chọn kỳ (ví dụ Tháng này, 30 ngày) để xem số **Đơn đã bán** và số đơn từng loại: Tour, Khách sạn, Vé máy bay, Dịch vụ khác (vé vui chơi, eSIM…), kèm mức tăng giảm so với kỳ trước. Biểu đồ bên dưới tách các dịch vụ theo từng ngày.
+3. **Mạng lưới chạy thế nào** — bảng cấp dưới: số đơn đã bán, số khách và tình trạng trong kỳ này.
 
-Bên phải còn hai thẻ: **Ví và hoa hồng** (số dư, số tiền cần để chốt hết chỗ đang giữ, hoa hồng đã vào ví và đang chờ) và **Điểm bán hàng**.
+Ngoài ra còn hai thẻ: **Ví** (số dư và số tiền **Cần để chốt hết chỗ đang giữ**) và **Điểm bán hàng**.
 
 {% hint style="info" %}
 _<mark style="color:blue;">**Điểm bán hàng là gì:**</mark>_&#x20;
 
-Điểm trên thang 100, chấm trên chính lượt giữ chỗ của bạn trong 90 ngày gần nhất: 70% là tỉ lệ chỗ đã nhận rồi bán được, 30% là tỉ lệ lượt bạn **tự bấm trả** thay vì để hết hạn. Giữ nhiều rồi bỏ đó làm tụt điểm; trả sớm những chỗ không bán được thì điểm tăng. Điểm càng cao càng dễ được sàn xét nâng hạn mức giữ chỗ.
+Điểm trên thang 100, chấm trên chính lượt giữ chỗ của bạn trong 90 ngày gần nhất: 70% là tỉ lệ chỗ đã nhận rồi bán được, 30% là tỉ lệ lượt bạn **tự bấm trả** thay vì để hết hạn. Giữ nhiều rồi bỏ đó làm tụt điểm; trả sớm những chỗ không bán được thì điểm tăng. Điểm càng cao càng dễ được sàn xét nâng hạn mức giữ chỗ. Cần có ít nhất 5 lượt đã chốt hoặc đã trả thì hệ thống mới chấm điểm.
 {% endhint %}
 
-Đơn chưa xác nhận (mới giữ chỗ) **không** được tính vào doanh số. Doanh số tính theo giá bán bạn đã soạn trong báo giá; chưa soạn thì lấy giá niêm yết.
+Đơn mới giữ chỗ **không** được tính vào số đơn đã bán.
 
-Trên điện thoại, màn này chỉ hiện việc cần xử lý, bốn thẻ chỉ số, chỗ đang giữ và ví — biểu đồ và bảng mạng lưới xem trên máy tính.
+Trên điện thoại, màn này được rút gọn; muốn xem đầy đủ biểu đồ và bảng mạng lưới, hãy mở trên máy tính.
 
-#### Giữ chỗ cho khách
+#### Đặt dịch vụ cho khách — các bước chung
 
-Ở màn **Tìm và nhận chỗ**, chọn một chuyến tour hoặc một loại phòng rồi chọn hình thức ở khung bên phải:
+Mọi dịch vụ đều đi cùng một đường, nên học một lần là dùng được cho tất cả:
 
-* **Giữ chỗ** — chưa trừ tiền. Tour giữ tối đa 24 giờ nhưng không quá hạn trả chỗ (mặc định 7 ngày trước ngày khởi hành); phòng khách sạn giữ 2 giờ. Các con số này do quản trị viên đặt trong Cài đặt → Đại lý.
-* **Đặt & thanh toán** — chuyển thẳng sang bước điền thông tin khách và thanh toán (chọn trả bằng ví đại lý).
+1. **Chọn dịch vụ** trên thanh menu, lọc và mở sản phẩm. Giá in ra là **giá của bạn**; số gạch ngang là giá khách lẻ đang thấy.
+2. **Chọn ngày, số khách, loại phòng / loại vé** ở khung đặt. Giá được tính lại mỗi lần bạn đổi.
+3. **Báo giá cho khách** nếu cần: đầu trang có thanh **Báo giá cho khách** để chọn giá niêm yết hoặc cộng thêm một khoản, rồi bấm **Sao chép báo giá**. Khi đó giá vốn và hoa hồng của bạn được ẩn đi, chụp màn hình gửi khách được. Việc này chỉ để báo giá, bạn vẫn trả đúng giá của mình.
+4. **Thông tin đặt chỗ** — ghi thông tin khách rồi bấm **Tiếp tục thanh toán**.
+5. **Thanh toán** — chọn **Trừ ví** hoặc **Cổng thanh toán khác** (chuyển khoản quét mã, thẻ…).
+6. **Đặt chỗ thành công** — nhận mã đơn, phiếu xác nhận hoặc mã QR để gửi khách.
 
-Tour có nhiều loại giá (người lớn, trẻ em, người già…) thì khung *Nhận chỗ nhanh* cho nhập **số khách từng loại**; tiền và số chỗ tính theo đúng cơ cấu đó, giống form đặt tour ngoài website. Tour có nhiều điểm khởi hành thì chọn điểm trước vì mỗi điểm một bảng giá.
+> 📷 _\[Cần chụp màn hình: trang chốt đơn ở bước Thanh toán, thấy hai lựa chọn Trừ ví và Cổng thanh toán khác]_
 
-Tour chỉ chạy vài ngày trong tháng thì mỗi ngày khởi hành là một dòng riêng (không có nhãn *Hằng ngày*). Chuyến gần nhất nằm ngoài khoảng ngày đang tìm vẫn được hiện kèm nhãn **Ngoài khoảng tìm**, để bạn không tưởng tour đã ngừng bán.
+{% hint style="info" %}
+**Thấy báo "Giá đã đổi"?** Hệ thống luôn kiểm lại giá ngay trước khi thu tiền. Giá lệch thì **không trừ đồng nào**. Bấm **Đặt lại với giá mới** và ghi lại tên khách.
+{% endhint %}
 
-Mỗi dòng tour và mỗi khách sạn có **ảnh nhỏ ở đầu dòng**, góc ảnh ghi số ảnh. Bấm vào ảnh — hoặc nút **Chi tiết** — để mở **ngăn kéo xem nhanh** trượt ra từ bên phải: danh sách vẫn nhìn thấy phía sau, bấm dòng khác là nội dung đổi ngay chứ không phải đóng rồi mở lại.
+#### Giữ chỗ tour khi khách còn phân vân
 
-Trong ngăn kéo, với tour có **Ảnh**, **Lịch trình** từng ngày kèm ảnh, **Thông tin chung** (giá bao gồm / không bao gồm, điều kiện hoàn huỷ) và **Vị trí & đánh giá**; với khách sạn có **Ảnh**, **Phòng** (ảnh từng loại phòng, diện tích, giường, tiện ích, giá và nút giữ phòng), **Chính sách**, **Tiện nghi**, **Vị trí & đánh giá**. Khung *Nhận chỗ nhanh* nằm ở đáy ngăn kéo nên xem xong là giữ chỗ được luôn tại đó.
+Nếu sàn bật tính năng này, ở trang tour bạn chọn được một trong hai hình thức:
 
-Trong lúc giữ, chỗ đã bị trừ khỏi số chỗ còn — người khác không đặt được. Vào **Chỗ đang giữ** để điền thông tin khách và thanh toán trước khi hết giờ; hết giờ mà chưa thanh toán thì chỗ tự trả lại. Không cần nữa thì bấm **Trả chỗ** để nhả sớm.
+* **Giữ chỗ** — chưa trừ tiền. Mặc định giữ tối đa 24 giờ và không quá hạn trả chỗ (mặc định 7 ngày trước ngày khởi hành). Sàn có thể đặt con số khác; giờ hết hạn ghi rõ ngay ở nút.
+* **Đặt & thanh toán ngay** — chuyển thẳng sang bước điền thông tin khách và trả tiền.
+
+Trong lúc giữ, chỗ đã bị trừ khỏi số chỗ còn, người khác không đặt được. Vào **Chỗ đang giữ**, bấm **Chốt đơn** để điền tên khách và thanh toán trước khi hết giờ. Hết giờ mà chưa trả thì chỗ tự huỷ; nếu chuyến còn chỗ, bạn bấm **Giữ chỗ lại** được, giá tính lại theo ngày hôm đó. Không cần nữa thì bấm **Hủy chỗ** để nhả sớm.
 
 {% hint style="warning" %}
-**Hai điều cần biết:** khách sạn đối tác (nhãn "Khách sạn đối tác · đặt ngay") không giữ được phòng — đối tác không có chức năng giữ, chỉ đặt ngay; giá và phòng được kiểm lại lúc đặt. Mỗi đại lý chỉ được giữ một số chỗ nhất định cùng lúc (mặc định 20, tính chung khách tour và phòng khách sạn).
+**Ba điều cần biết về giữ chỗ:**
+
+* **Chỉ tour giữ chỗ kiểu này được.** Vé máy bay và vé vui chơi đối tác giữ theo hạn của hãng. Khách sạn, du thuyền, eSIM, vé vui chơi của sàn thì đặt xong phải trả ngay: đơn chưa trả nằm ở nhóm **Chờ thanh toán**, nhưng phòng hay vé **chưa phải của bạn**, người khác vẫn đặt được.
+* **Những phút cuối chỉ trả được bằng ví** (mặc định 15 phút), vì chuyển khoản có thể về sau giờ huỷ.
+* **Đừng giữ rồi bỏ nhiều lần.** Giữ lại cùng một tour, cùng ngày mà không trả tiền (mặc định từ 3 lần) sẽ bị cảnh báo SPAM, và sàn có thể cấm bạn giữ chỗ tour đó. Mỗi đại lý cũng chỉ giữ được một số chỗ nhất định cùng lúc (mặc định 20).
 {% endhint %}
+
+#### Phòng khách sạn phải gửi yêu cầu
+
+Có phòng chưa mở bán trực tuyến cho ngày bạn chọn. Khi đó, thay cho nút đặt là nút gửi yêu cầu:
+
+1. Bấm gửi yêu cầu. Yêu cầu nằm ở **Chỗ đang giữ**, khối **Yêu cầu đặt phòng**, trạng thái **Chờ Sales xác nhận**.
+2. Người của sàn gọi khách sạn, thường trả lời trong vòng 60 phút.
+3. Còn phòng thì bạn thấy giá và hạn giữ giá. Bấm **Đặt đơn hàng** trước hạn đó, điền tên khách rồi thanh toán.
+
+#### Bán vé vui chơi
+
+Vé khu vui chơi là món dễ bán kèm nhất: khách đã đặt tour hay phòng thường vẫn cần vé. Trong cùng một danh sách có hai loại vé:
+
+| | Vé của sàn | Vé đối tác (có nhãn "Vé đối tác") |
+| --- | --- | --- |
+| Giữ vé | Không giữ, đặt là trả ngay | Giữ được tới hạn của nhà cung cấp |
+| Sửa số vé | Chọn lại trước khi trả | Không sửa được sau khi giữ |
+| Khách nhận gì | Thư xác nhận đơn gửi về email của bạn | Vé điện tử gửi về email của bạn, bạn chuyển cho khách |
+| Huỷ sau khi trả | Gửi yêu cầu huỷ, trong hạn | **Không huỷ, không đổi được** |
+
+**Các bước:**
+
+1. Vào **Vé vui chơi**, gõ tên khu hoặc chọn tỉnh / thành và **Ngày sử dụng**, bấm **Tìm vé**.
+2. Mở khu cần đặt, chọn loại vé và số vé từng nhóm khách (người lớn, trẻ em…).
+3. Kiểm tra **Giá của bạn**, rồi bấm nút đặt vé (vé của sàn) hoặc nút **Giữ … vé** (vé đối tác).
+4. Điền tên khách và thanh toán.
+5. Vé đối tác thường được xuất trong vòng 1–5 phút sau khi trả tiền. Trang tự cập nhật, không cần đặt lại.
+
+{% hint style="warning" %}
+**Kiểm kỹ ngày sử dụng và số vé trước khi trả tiền.** Vé đối tác đã xuất là không huỷ, không đổi.
+{% endhint %}
+
+Một số website để vé đối tác ở chế độ **chỉ nhận yêu cầu**: trang in giá niêm yết và có nút **Gửi yêu cầu**. Bạn gửi ngày và số khách, sàn sẽ liên hệ báo giá.
+
+> 📷 _\[Cần chụp màn hình: trang chi tiết một khu vui chơi trong khu đại lý, thấy loại vé, số vé và Giá của bạn]_
+
+#### Bán eSIM
+
+eSIM là SIM điện tử: khách quét mã QR là có mạng ở nước ngoài, không cần thay SIM. Không có tồn kho và không phải giao hàng, rất hợp để bán kèm tour nước ngoài.
+
+1. **Hỏi khách trước: máy có dùng được eSIM không?** Khách bấm `*#06#` ở ứng dụng Gọi điện, thấy dòng **EID** là được. Máy mua theo hợp đồng nhà mạng nước ngoài phải được mở khoá mạng.
+2. Vào **eSIM**, chọn điểm đến rồi bấm **Xem gói**. Khách đi nhiều nước thì xem mục **eSIM theo khu vực**.
+3. Mở gói, đọc **Thông tin gói**: số ngày, dung lượng, có nạp thêm được không, hạn cài.
+4. Chọn **Số eSIM**. Mỗi eSIM dùng cho **một máy**.
+5. Chọn **Gửi mã QR cho**: **Tôi** (về email của bạn) hoặc **Khách** (gửi thẳng tới email khách). Website chỉ bán cho đại lý thì mã luôn gửi về bạn.
+6. Tạo đơn, kiểm lại giá rồi thanh toán. Mã QR được giao ngay sau khi trả tiền.
+
+{% hint style="warning" %}
+**eSIM không huỷ, không hoàn sau khi đã giao mã QR.** Hãy hỏi kỹ máy của khách, nước đến và số ngày. Cũng nhắc khách cài đúng hạn: một số gói quá hạn cài là mất hiệu lực.
+{% endhint %}
+
+> 📷 _\[Cần chụp màn hình: trang chi tiết một gói eSIM trong khu đại lý, thấy số eSIM, Giá của bạn và ô Gửi mã QR cho]_
+
+#### Để khách tự trả tiền bằng link
+
+Nếu hạng của bạn được bật, ở bước Thanh toán có nút **Tạo link thanh toán**. Gửi link đó, khách tự trả online và đơn tự xác nhận. Khách không thấy giá vốn hay hoa hồng của bạn.
+
+Hạng được phép tự đặt giá thì sửa ở ô **Giá bán của bạn**, trong khung giá ghi ngay dưới ô.
+
+{% hint style="warning" %}
+Đã gửi link cho khách thì **đừng tự trả đơn đó bằng ví nữa**, kẻo đơn bị trả hai lần.
+{% endhint %}
+
+#### Huỷ đơn đã thanh toán
+
+Áp dụng cho khách sạn, tour, du thuyền và vé do sàn quản lý. Mở đơn ở **Đơn hàng**, bấm **Yêu cầu huỷ**, ghi lý do rồi gửi. Màn hình cho biết trước hạn gửi, phí huỷ và số tiền dự kiến hoàn. Được chấp nhận thì đơn huỷ và tiền về ví sau khi trừ phí; bị từ chối thì đơn giữ nguyên kèm lý do.
+
+Vé máy bay, eSIM, vé và khách sạn của đối tác **không huỷ trực tuyến được**.
 
 {% hint style="success" %}
 _<mark style="color:green;">**Nếu sàn bật "trừ hoa hồng vào giá":**</mark>_&#x20;
@@ -151,6 +256,8 @@ Chỉ đại lý Cấp 1 (người đứng đầu nhánh) mới mang hạng. Ng�
 
 #### Mức áp dụng cho một đơn được chọn thế nào
 
+Nếu sản phẩm có **mức riêng của chính nó**, mức đó được dùng luôn. Nếu không, hệ thống tìm tiếp theo thứ tự:
+
 1. Tìm mức khai riêng cho DANH MỤC của sản phẩm trước.
 2. Sản phẩm thuộc nhiều danh mục cùng lúc → lấy mức TRẢ NHIỀU TIỀN NHẤT trên chính đơn đó (so bằng tiền, không so con số thô — 5% của đơn 10 triệu lớn hơn mức cố định 100.000đ).
 3. Không có mức riêng theo danh mục → dùng mức mặc định của dịch vụ.
@@ -168,6 +275,10 @@ Quản trị viên có thể khai mức 0 cho một danh mục để loại hẳ
 _<mark style="color:red;">**Bạn KHÔNG tự thêm được ai vào tuyến:**</mark>_&#x20;
 
 Không thêm được khách, cũng không thêm được đại lý cấp dưới. Đây là luật cố định của hệ thống: người mới phải TỰ hành động — tự bấm link của bạn, tự đăng ký, tự gõ mã của bạn. Không có màn hình nào cho phép bạn tạo tài khoản hộ người khá<mark style="color:red;">c.</mark>
+{% endhint %}
+
+{% hint style="warning" %}
+**Khách đã thuộc tuyến của bạn chưa chắc mọi đơn đều có hoa hồng.** Theo cài đặt mặc định, hoa hồng tính **theo từng đơn**: mỗi lần mua, khách phải đi qua link của bạn (trong vòng 30 ngày kể từ lúc bấm) hoặc gõ số điện thoại của bạn ở bước thanh toán. Khách cũ tự vào website mua thì đơn đó không tính. Sàn có thể chọn kiểu khác là tính mọi đơn của khách; hãy hỏi sàn nếu bạn không chắc.
 {% endhint %}
 
 Chỉ có đúng hai đường, cả hai đều cần chính khách hàng hành động:
@@ -217,7 +328,7 @@ Khách đã được gắn vào tuyến trước đó VẪN LÀ của bạn — 
 
 **Mã KHÔNG áp dụng được trong các trường hợp sau**
 
-<table><thead><tr><th width="320.4000244140625">Tình huống</th><th>Hệ thống báo gì</th></tr></thead><tbody><tr><td>Khách đã có người giới thiệu từ trước</td><td>"Bạn đã có người giới thiệu nên mã này không được áp dụng." — luật ai-đến-trước, người gắn đầu tiên giữ vĩnh viễn.</td></tr><tr><td>Khách gõ chính số của mình</td><td>"Không thể tự giới thiệu chính mình."</td></tr><tr><td>Người mua là cộng tác viên affiliate</td><td>"Đã là Affiliate. Mã áp dụng không hợp lệ."</td></tr><tr><td>Người mua là nhà cung cấp hoặc đại lý</td><td>Ô nhập bị ẩn hẳn, không hiện ra.</td></tr><tr><td>Đại lý được gõ mã đang bị khoá</td><td>"Mã giới thiệu không hợp lệ." — giống hệt như gõ sai số.</td></tr></tbody></table>
+<table><thead><tr><th width="320.4000244140625">Tình huống</th><th>Hệ thống báo gì</th></tr></thead><tbody><tr><td>Khách đã có người giới thiệu từ trước</td><td>"Bạn đã có người giới thiệu nên mã này không được áp dụng." — luật ai-đến-trước, người gắn đầu tiên giữ vĩnh viễn. Khách gõ lại số của chính đại lý mình thì vẫn được nhận.</td></tr><tr><td>Khách gõ chính số của mình</td><td>"Không thể tự giới thiệu chính mình."</td></tr><tr><td>Người mua là cộng tác viên affiliate</td><td>"Đã là Affiliate. Mã áp dụng không hợp lệ."</td></tr><tr><td>Người mua là nhà cung cấp hoặc đại lý</td><td>Ô nhập bị ẩn hẳn, không hiện ra.</td></tr><tr><td>Đại lý được gõ mã đang bị khoá</td><td>"Mã giới thiệu không hợp lệ." — giống hệt như gõ sai số.</td></tr></tbody></table>
 
 ### 6. Tuyến dưới & tỉ lệ chia
 
@@ -253,8 +364,8 @@ Node của họ vẫn nằm nguyên trong cây, cấu trúc không đổi. Phầ
 
 #### Bước 1 — Ai là "người bán" của đơn
 
-1. Nếu người đặt đơn CHÍNH LÀ một tài khoản đại lý → người đó là người bán. Đại lý đặt hộ khách bằng tài khoản của mình là nghiệp vụ bình thường, không phải gian lận.
-2. Ngược lại → lấy người đã giới thiệu khách đó (quan hệ gắn bằng link hoặc bằng mã ở checkout).
+1. Nếu người đặt đơn CHÍNH LÀ một tài khoản đại lý → người đó là người bán. Đại lý đặt hộ khách bằng tài khoản của mình là nghiệp vụ bình thường, không phải gian lận. Theo cài đặt mặc định, chỉ đơn đặt **trong khu đại lý** mới tính; mua ngoài website như khách thường là mua lẻ, không có hoa hồng.
+2. Ngược lại → lấy người đã giới thiệu khách đó (bằng link hoặc bằng mã ở bước thanh toán). Theo cài đặt mặc định, link hoặc mã phải được dùng cho chính đơn này.
 3. Không ra ai → đơn không phát sinh hoa hồng.
 
 #### Bước 2 — Ngân sách của đơn
@@ -270,7 +381,7 @@ Ngân sách chảy từ Cấp 1 xuống tới người bán. Mỗi cấp đẩy 
 
 <table><thead><tr><th width="151.4000244140625" align="center">Người bán ở cấp</th><th width="149" align="center">Cấp 1 nhận</th><th align="center">Cấp 2 nhận</th><th align="center">Cấp 3 nhận</th><th align="center">Tổng chi</th></tr></thead><tbody><tr><td align="center">Cấp 1</td><td align="center">100.000</td><td align="center">0</td><td align="center">0</td><td align="center"><strong>100.000</strong></td></tr><tr><td align="center">Cấp 2</td><td align="center">40.000</td><td align="center">60.000</td><td align="center">0</td><td align="center"><strong>100.000</strong></td></tr><tr><td align="center">Cấp 3</td><td align="center">40.000</td><td align="center">30.000</td><td align="center">30.000</td><td align="center"><strong>100.000</strong></td></tr></tbody></table>
 
-(Ví dụ với ngân sách 100.000đ, mỗi cấp chia 60% xuống dưới.) Dù chuỗi dài bao nhiêu, tổng chi không bao giờ vượt ngân sách của đơn.
+(Ví dụ với ngân sách 100.000đ, Cấp 1 chia xuống 60%, Cấp 2 chia xuống 50%.) Dù chuỗi dài bao nhiêu, tổng chi không bao giờ vượt ngân sách của đơn.
 
 {% hint style="info" %}
 _<mark style="color:blue;">**Đồng lẻ ở lại người chia:**</mark>_ Mọi con số đều làm tròn XUỐNG về đồng nguyên. Phần lẻ nằm lại ở cấp trên gần nhất — người đẩy tiền xuống. Vì vậy con số bạn nhận đôi khi lẻ hơn cấp dưới một đồng, đó là đúng quy tắc chứ không phải sai sót.
@@ -331,7 +442,7 @@ Mỗi tài khoản đại lý có một ví. Ví nhận hoa hồng, nhận tiề
 
 #### Nạp tiền
 
-1. **Tạo yêu cầu.** Vào "Ví" → nhập số tiền (tối thiểu 1.000đ).
+1. **Tạo yêu cầu.** Vào **Ví & nạp tiền** → **Nạp tiền** → nhập số tiền (tối thiểu 1.000đ) → **Tiếp tục**.
 2. **Chuyển khoản.** Màn hình hiện thông tin ngân hàng của sàn, mã QR VietQR và MỘT MÃ CHUYỂN KHOẢN riêng cho yêu cầu này.
 3. **Ghi đúng mã vào nội dung chuyển khoản.** Quét QR thì nội dung đã điền sẵn. Chuyển tay mà ghi sai nội dung thì kế toán không đối chiếu được, tiền vào chậm.
 4. **Bấm "Tôi đã chuyển khoản".** Việc này chỉ báo cho sàn biết để kiểm tra — chưa cộng tiền.
@@ -339,15 +450,24 @@ Mỗi tài khoản đại lý có một ví. Ví nhận hoa hồng, nhận tiề
 
 | Trạng thái giao dịch                             | Nghĩa là                                                                         |
 | ------------------------------------------------ | -------------------------------------------------------------------------------- |
-| <mark style="color:$primary;">Chờ xử lý</mark>   | Đã tạo yêu cầu, sàn chưa xác nhận. Tiền CHƯA vào ví.                             |
-| <mark style="color:$success;">Đã xác nhận</mark> | Tiền đã cộng vào số dư.                                                          |
-| <mark style="color:$danger;">Đã huỷ</mark>       | Sàn từ chối yêu cầu (thường do không tìm thấy giao dịch chuyển khoản tương ứng). |
+| <mark style="color:$primary;">Chờ tiền về</mark>   | Đã tạo yêu cầu, sàn chưa xác nhận. Tiền CHƯA vào ví.                             |
+| <mark style="color:$success;">Đã cộng ví</mark>  | Tiền đã cộng vào số dư.                                                          |
+| <mark style="color:$danger;">Không thành công</mark> | Sàn từ chối yêu cầu (thường do không tìm thấy giao dịch chuyển khoản tương ứng). |
+
+{% hint style="info" %}
+Bạn chuyển thiếu hoặc thừa thì sàn cộng theo **số thực nhận** và ghi lý do vào giao dịch. Sàn cũng có thể cộng hoặc trừ ví bằng tay; bạn luôn đọc được lý do trong lịch sử.
+{% endhint %}
 
 #### Thanh toán bằng ví
 
 * Ở bước chọn phương thức thanh toán sẽ có "Ví đại lý", kèm số dư hiện tại. Phương thức này chỉ hiện với tài khoản đại lý và chỉ khi sàn đã bật nó.
 * Số dư không đủ → hệ thống báo và không trừ gì cả. Nạp thêm rồi thanh toán lại.
+* Vé máy bay, eSIM, phòng của đối tác: ví bị trừ **trước**, rồi hệ thống mới đặt với hãng. Hãng từ chối thì tiền tự hoàn về ví.
 * Trả một phần thì đơn ở trạng thái thanh toán một phần, phần còn lại trả sau.
+
+{% hint style="warning" %}
+**Thấy câu "KHÔNG thanh toán lại" thì đừng bấm lại.** Hãng chưa trả lời kịp, có thể vé đã xuất. Tiền của bạn đang được giữ và sàn sẽ kiểm tra. Hãy liên hệ sàn kèm số đơn.
+{% endhint %}
 
 {% hint style="info" %}
 _<mark style="color:$warning;">**Lịch sử giao dịch ví ≠ sổ hoa hồng:**</mark>_ Ví còn nhận tiền nạp, tiền hoàn, tiền quản trị viên cộng tay. Muốn đối chiếu riêng phần hoa hồng thì xem trang "Sổ hoa hồng"; số dư ví không bao giờ bằng đúng tổng hoa hồng.
@@ -374,7 +494,35 @@ Doanh số nhánh rơi xuống dưới ngưỡng của hạng hiện tại thì 
 Chỉ đại lý Cấp 1 mới được xét hạng. Cấp 2 trở xuống không có hạng nên lệnh này bỏ qua họ — điều đó không có nghĩa họ bị bỏ quên: doanh số của họ vẫn được cộng vào nhánh và vẫn kéo hạng của Cấp 1 lên.
 {% endhint %}
 
-### 12. Tình huống thường gặp
+### 12. Công ty: tài khoản cho nhân viên
+
+Nếu bạn là đại lý Cấp 1 đang mang hạng, bạn tạo được tài khoản riêng cho từng nhân viên. Đừng dùng chung một tài khoản: tài khoản riêng cho bạn biết ai bán đơn nào, và khi có người nghỉ thì chỉ khoá đúng người đó.
+
+#### Tạo nhân viên
+
+1. Bấm tên của bạn ở góc phải → **Nhân viên** → **Tạo tài khoản nhân viên**.
+2. Điền họ tên, email, số điện thoại. Email và số điện thoại phải **chưa từng có tài khoản** trên website.
+3. Đặt mật khẩu ban đầu và **tự đưa cho nhân viên**; hệ thống không gửi mật khẩu qua email. Lần đăng nhập đầu tiên họ phải đổi mật khẩu.
+4. Chọn có cho dùng ví của công ty không.
+5. Nhập tỷ lệ nhân viên được hưởng cho từng dịch vụ. **Để trống là 100%**, tức được giảm bằng công ty.
+
+**Ví dụ:** hạng của công ty giảm 10%, tour giá 10.000.000đ. Bạn đặt tỷ lệ 60% thì nhân viên trả 9.400.000đ, còn 400.000đ về ví công ty. Tỷ lệ này có tác dụng khi sàn chạy chế độ đơn cấp; ở chế độ phân cấp nhân viên không được giảm giá trực tiếp.
+
+#### Ví chung hay ví riêng?
+
+* **Ví chung** — nhân viên được phép sẽ trả đơn của chính họ bằng ví công ty. Họ chỉ thấy "đủ / không đủ", không thấy số dư.
+* **Ví riêng** — bạn chuyển tiền cho từng người ở mục **Ví nhân viên** và thu về bất cứ lúc nào.
+
+#### Khi nhân viên nghỉ
+
+* **Khoá tạm thời** — họ vẫn đăng nhập được nhưng mất giá đại lý và không dùng được ví. Mở lại được.
+* **Cho nghỉ việc** — vĩnh viễn, không hoàn tác được. Khách họ mang về vẫn là khách của công ty.
+
+Mọi hoa hồng từ khách của nhân viên đều vào ví công ty. Xem ai bán được bao nhiêu ở **Báo cáo công ty**.
+
+> 📷 _\[Cần chụp màn hình: form Tạo tài khoản nhân viên, thấy phần tỷ lệ theo dịch vụ]_
+
+### 13. Lưu ý & xử lý sự cố
 
 <details>
 
@@ -383,12 +531,12 @@ Chỉ đại lý Cấp 1 mới được xét hạng. Cấp 2 trở xuống khôn
 Kiểm tra lần lượt, gần như luôn rơi vào một trong các mục sau:
 
 1. Khách có trong trang "Khách hàng của tôi" không? Không có nghĩa là họ chưa từng được gắn vào tuyến của bạn.
-2. Đơn đã ở trạng thái đã thanh toán / đã xác nhận / hoàn tất chưa? Đơn còn chờ thanh toán thì chưa sinh gì.
+2. Đơn đã ở trạng thái đã thanh toán / đã xác nhận / hoàn tất chưa? Đơn còn chờ thanh toán thì chưa sinh gì. Lần mua đó khách có đi qua link hoặc gõ số của bạn không? Nếu sàn tính theo từng đơn thì thiếu bước này là không có hoa hồng.
 3. Mở "Sổ hoa hồng" — có dòng nào cho đơn đó không? Có dòng "Không được tính" thì đọc cột lý do.
 4. Có dòng "Đang giữ"? Vậy là đã tính đúng, chỉ chưa tới hạn vào ví.
 5. Hạng của bạn có khai mức cho DỊCH VỤ đó không (tour khác khách sạn khác vé máy bay)? Có mức riêng cho danh mục của sản phẩm và mức đó bằng 0 không?
 6. Đơn có được giảm giá sâu bằng mã khuyến mãi không? Ngân sách tính trên giá sau giảm.
-7. Không mục nào đúng → liên hệ quản trị viên kèm MÃ ĐƠN. Họ có lệnh đối soát tra ra ngay đơn đó rơi vào đâu.
+7. Không mục nào đúng → liên hệ quản trị viên kèm MÃ ĐƠN. Họ tra được đơn đó rơi vào đâu.
 
 </details>
 
@@ -404,7 +552,7 @@ Người gắn ĐẦU TIÊN thắng và giữ vĩnh viễn. Khách bấm link c�
 
 <summary>Khách mua xong rồi tôi mới gửi link — có tính được không?</summary>
 
-Không. Quan hệ giới thiệu chỉ áp cho đơn phát sinh TỪ SAU khi gắn. Đơn đã đặt trước đó không được tính lại. Từ đơn thứ hai trở đi thì tính bình thường, không cần khách gõ lại mã.
+Không. Quan hệ giới thiệu chỉ áp cho đơn phát sinh TỪ SAU khi gắn. Đơn đã đặt trước đó không được tính lại. Với các đơn sau, hãy gửi link hoặc nhắc khách gõ lại số điện thoại của bạn **mỗi lần mua**, vì mặc định hoa hồng tính theo từng đơn.
 
 </details>
 
@@ -430,7 +578,7 @@ Có — mã chính là số điện thoại trên tài khoản, đổi số là 
 
 <summary>Cấp dưới của tôi tự mua hàng cho chính họ — tôi có được chia không?</summary>
 
-Có. Đơn do một đại lý đặt bằng tài khoản của chính họ được coi là đơn họ bán, nên cả tuyến trên vẫn được chia đúng theo công thức.
+Có. Đơn do một đại lý đặt bằng tài khoản của chính họ được coi là đơn họ bán, nên cả tuyến trên vẫn được chia đúng theo công thức. Theo cài đặt mặc định, đơn đó phải được đặt **trong khu đại lý**; mua ngoài website như khách thường thì không ai được chia.
 
 </details>
 
@@ -491,6 +639,8 @@ Số âm là khoản nợ, phát sinh khi đơn bị huỷ sau lúc bạn đã d
 
 Không được — ba loại tài khoản (đại lý, nhà cung cấp, cộng tác viên) loại trừ nhau, mỗi tài khoản chỉ mang một loại. Đây là ràng buộc cố ý: hai chương trình có hai cách tính tiền riêng, nếu để chồng nhau thì một đơn sẽ trả tiền hai lần từ hai ngân sách khác nhau.
 
+Đang là cộng tác viên mà muốn chuyển hẳn sang đại lý: nếu khu cộng tác viên có nút **Nâng cấp lên tài khoản đại lý**, hãy gửi yêu cầu và chờ quản trị viên duyệt. Đã chuyển thì không quay lại cộng tác viên được.
+
 </details>
 
 <details>
@@ -500,3 +650,25 @@ Không được — ba loại tài khoản (đại lý, nhà cung cấp, cộng 
 Tài khoản đang không được nhận diện là đại lý. Thường là do hồ sơ chưa được duyệt, hoặc bạn vừa bị gỡ khỏi danh sách đại lý. Liên hệ quản trị viên để kiểm tra.
 
 </details>
+
+<details>
+
+<summary>Khách nói không nhận được mã QR eSIM hoặc vé điện tử</summary>
+
+Mở lại đơn ở mục **Đơn hàng**. Vé đối tác thường mất 1–5 phút để xuất. Nếu trang báo hệ thống đang lấy mã, hãy tải lại sau ít phút. **Đừng đặt lại đơn mới**, vì cả hai loại đều không huỷ được sau khi đã giao. Quá lâu vẫn chưa có thì liên hệ sàn kèm mã đơn.
+
+</details>
+
+<details>
+
+<summary>Đơn chuyển khoản rồi mà vẫn báo chờ xác nhận</summary>
+
+Kiểm tra bạn đã chuyển đúng số tiền và đúng nội dung chưa. Với lượt đang giữ chỗ, quá hạn mà tiền chưa về thì chỗ vẫn tự huỷ. Ví còn tiền thì bấm **Trả bằng ví thay thế** cho chắc, nhưng chỉ khi bạn **chưa** chuyển khoản.
+
+</details>
+
+### Xem thêm
+
+* [Hướng dẫn đăng nhập tài khoản](huong-dan-dang-nhap-tai-khoan.md) — khi quên mật khẩu hoặc không vào được.
+* [1.2. Quản lý đại lý](bang-dieu-khien/quan-ly-dai-ly.md) — trang dành cho quản trị viên của sàn.
+* [1.3. Quản lý Affiliate](bang-dieu-khien/quan-ly-affiliate.md) — chương trình cộng tác viên, nhẹ nhàng hơn đại lý.

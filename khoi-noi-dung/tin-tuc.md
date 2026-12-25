@@ -59,6 +59,7 @@ Khi bạn đã có vài chục bài, việc cuộn tay tìm bài sẽ rất mấ
 
 * **Ô "Tìm kiếm theo tên"** — gõ một vài chữ có trong tiêu đề bài viết. Bạn **không cần gõ đủ và đúng cả tiêu đề**, chỉ cần một đoạn là được. Ví dụ gõ `Đà Nẵng` sẽ ra mọi bài có chữ "Đà Nẵng" trong tiêu đề.
 * **Ô chọn danh mục** — bấm vào để xổ danh sách các nhóm chủ đề. Chọn một nhóm thì bảng chỉ hiện bài thuộc nhóm đó. Muốn xem lại tất cả thì chọn dòng **"Tất cả danh mục"**.
+* **Ô chọn trạng thái** — chỉ xem bài đã xuất bản, bản nháp, chờ duyệt hoặc hẹn giờ. Chọn **"Mọi trạng thái"** để bỏ lọc.
 * Sau khi điền/chọn xong, **bắt buộc nhấn nút "Tìm kiếm tin tức"** thì bảng mới cập nhật. Chỉ gõ chữ vào ô mà không bấm nút thì không có gì xảy ra.
 
 ![](../.gitbook/assets/pg040-0.png)
@@ -122,13 +123,14 @@ Nhấn nút **"Xem bài viết"** ở góc trên bên phải. Hệ thống sẽ 
 
 ### f, Trạng thái bài viết
 
-Cột **"Trạng thái"** trong bảng cho biết bài viết của bạn đang ở tình trạng nào. Có 3 trạng thái:
+Cột **"Trạng thái"** trong bảng cho biết bài viết của bạn đang ở tình trạng nào. Có các trạng thái sau:
 
 | Trạng thái                | Nghĩa là gì                                                                                                                                                        |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **"Publish"** (Xuất bản)  | Bài đã đăng, khách vào website xem được bình thường.                                                                                                               |
 | **"Draft"** (Bản nháp)    | Bài mới lưu tạm, **khách không thấy**. Bạn viết dở, để mai viết tiếp thì để trạng thái này.                                                                        |
 | **"Pending"** (Chờ duyệt) | Bài đã soạn xong nhưng **chưa được đăng**, đang chờ người có thẩm quyền xem lại và cho phép. Đây chính là con số hiện trong **huy hiệu vàng** cạnh menu "Tin tức". |
+| **"Hẹn giờ"**             | Bài đang ẩn, chờ tới giờ sẽ tự đăng. Giờ hẹn ghi ngay dưới nhãn. Xem [Hẹn giờ đăng bài](#hen-gio-dang-bai).                                                        |
 
 ![](../.gitbook/assets/pg042-0.png)
 
@@ -164,7 +166,7 @@ Cột **"Trạng thái"** trong bảng cho biết bài viết của bạn đang 
 
 Cửa sổ hiện ra chính là **kho ảnh** của website (xem bài [2.3. Phương tiện](phuong-tien.md)). Bạn có thể chọn ảnh đã có sẵn trong kho, hoặc tải ảnh mới từ máy tính lên.
 
-> **Ảnh nên chuẩn bị thế nào:** Định dạng `.jpg` hoặc `.png`, hệ thống nhận tối đa 20 MB mỗi ảnh — nhưng **hệ thống không tự thu nhỏ ảnh**, ảnh nặng bao nhiêu khách tải bấy nhiêu. Ảnh trong bài nên **rộng 1200 px, dưới 300 KB**; ảnh đại diện bài **1200 × 630 px, dưới 200 KB**. Bảng đầy đủ và cách nén ảnh xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
+> **Ảnh nên chuẩn bị thế nào:** Định dạng `.jpg` hoặc `.png`, tối đa 20 MB mỗi ảnh. Bạn **không cần tự nén**: hệ thống tự xoay đúng chiều, thu về cạnh dài tối đa 1920 px và nén nhẹ ảnh ngay khi tải lên. Việc của bạn là chọn ảnh **đúng tỉ lệ khung**: ảnh trong bài nên **rộng 1200 px trở lên**; ảnh đại diện bài **1200 × 630 px**. Bảng đầy đủ xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
 
 ### Bước 3: Phân loại danh mục và từ khóa
 
@@ -189,6 +191,7 @@ Cửa sổ hiện ra chính là **kho ảnh** của website (xem bài [2.3. Phư
 
 * **Cài đặt tác giả** — bấm vào ô và chọn tên người đăng bài. Bạn có thể gõ vài chữ để tìm nhanh trong danh sách người dùng.
 * **Ngày khởi hành** — chỉ dùng khi bài viết gắn với một mốc thời gian cụ thể (ví dụ bài giới thiệu một tour có ngày đi cố định). **Nếu không cần, cứ để trống** — hệ thống ghi rõ _"Để trống nếu không áp dụng"_.
+* **Ngày đăng bài** — ngày hiện trên bài viết cho khách xem. Ô này **chỉ để hiển thị, không hẹn giờ đăng**. Website chưa cập nhật tính năng này thì không có ô.
 
 ![](../.gitbook/assets/pg045-1.png)
 
@@ -196,7 +199,7 @@ Cửa sổ hiện ra chính là **kho ảnh** của website (xem bài [2.3. Phư
 
 *   **Ảnh đại diện** — tải lên một hình ảnh tại khung cuối cùng bên phải. Đây là **ảnh đầu tiên khách nhìn thấy** trong danh sách bài viết, trước khi họ bấm vào đọc. Cũng chính là ảnh hiện ra khi ai đó chia sẻ link bài này lên Facebook/Zalo.
 
-    > **Đừng bỏ qua ảnh đại diện.** Bài không có ảnh đại diện sẽ hiện một ô trắng trơn hoặc ảnh mặc định trong danh sách — trông rất thiếu chuyên nghiệp và gần như không ai bấm vào. Nên chọn ảnh ngang **1200 × 630 px, dưới 200 KB** — đúng khung ảnh khi chia sẻ lên Facebook/Zalo nên không bị cắt mất phần nào. Xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
+    > **Đừng bỏ qua ảnh đại diện.** Bài không có ảnh đại diện sẽ hiện một ô trắng trơn hoặc ảnh mặc định trong danh sách — trông rất thiếu chuyên nghiệp và gần như không ai bấm vào. Nên chọn ảnh ngang **1200 × 630 px** — đúng khung ảnh khi chia sẻ lên Facebook/Zalo nên không bị cắt mất phần nào. Xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
 *   **Khung SEO** — nằm **ngay dưới khung "Nội dung tin tức"** (cột rộng bên trái). Khung này quyết định **bài viết của bạn hiện ra thế nào khi khách tìm trên Google**. Nhấn nút **"Chỉnh sửa"** ở góc phải khung để mở cửa sổ cài đặt, ở đó bạn có thể sửa:
 
     * **SEO Title** (Tiêu đề SEO) — dòng chữ xanh khách thấy trên Google. Nên để **50–60 ký tự**, dài hơn sẽ bị Google cắt cụt.
@@ -209,7 +212,7 @@ Cửa sổ hiện ra chính là **kho ảnh** của website (xem bài [2.3. Phư
 
 ### Bước 6: Lựa chọn trạng thái và Hoàn tất
 
-* **Lựa chọn trạng thái** — tại khung **Xuất bản** ở đầu cột bên phải, chọn **Xuất bản** nếu muốn đăng ngay, hoặc **Bản nháp** nếu muốn lưu lại để hôm khác viết tiếp.
+* **Lựa chọn trạng thái** — tại khung **Xuất bản** ở đầu cột bên phải, chọn **Xuất bản** nếu muốn đăng ngay, hoặc **Bản nháp** nếu muốn lưu lại để hôm khác viết tiếp. Muốn bài tự lên vào một giờ định trước, chọn **Hẹn giờ đăng** — xem [ngay bên dưới](#hen-gio-dang-bai).
 * **Hoàn tất** — nhấn nút **Lưu thay đổi** màu xanh để hệ thống lưu lại toàn bộ dữ liệu bài viết.
 
 ![](../.gitbook/assets/pg046-1.png)
@@ -219,6 +222,43 @@ Sau khi lưu thành công, hệ thống sẽ hiện thông báo và bài viết 
 > **Mẹo cho bài dài:** Đừng viết liền một mạch 2 tiếng rồi mới bấm lưu. Hãy chọn **"Bản nháp"** và bấm **"Lưu thay đổi"** sau mỗi 10–15 phút. Nếu chẳng may mất mạng, máy sập nguồn hay lỡ tay đóng tab, bạn vẫn còn bản đã lưu. Khi viết xong hẳn thì mới chuyển sang **"Xuất bản"** và lưu lần cuối.
 
 {% embed url="https://youtu.be/OLBcSKiYKfE?si=eMytarOSsyJFJT_4" %}
+
+***
+
+## Hẹn giờ đăng bài
+
+Bạn viết xong lúc nửa đêm nhưng muốn bài lên lúc 8 giờ sáng, khi khách bắt đầu online? Hoặc viết một lượt 5 bài rồi cho lên dần mỗi ngày một bài? **Hẹn giờ đăng** làm việc đó thay bạn.
+
+> **Không thấy lựa chọn "Hẹn giờ đăng"?** Website của bạn chưa được cập nhật tính năng này. Hãy liên hệ đơn vị triển khai.
+
+### Trước khi dùng lần đầu
+
+* **Kiểm tra múi giờ.** Giờ hẹn tính theo **"Múi giờ"** ở **Cài đặt chung**. Nếu dưới ô chọn giờ có dòng chữ đỏ báo site đang dùng giờ UTC thì phải sửa múi giờ trước, nếu không bài sẽ lên **chậm 7 tiếng**.
+* **Hỏi đơn vị triển khai xem máy chủ đã bật lịch chạy tự động chưa.** Chưa bật thì tới giờ bài vẫn không lên.
+* **Hẹn thử một bài** sau 5–10 phút và mở website xem bài có lên không, rồi hãy dùng cho bài quan trọng.
+
+### Cách hẹn giờ
+
+1. Viết bài đầy đủ như bình thường. Bài hẹn giờ **bắt buộc phải có tiêu đề**.
+2. Ở khung **Xuất bản** bên phải, chọn **"Hẹn giờ đăng"**.
+3. Chọn ngày và giờ ở ô vừa hiện ra.
+4. Bấm **"Lưu thay đổi"**. Hệ thống báo _"Bài sẽ tự đăng lúc…"_ kèm giờ bạn đã chọn.
+
+Từ lúc đó tới giờ hẹn, khách **không thấy** bài. Khi lên trang, bài đứng **trên cùng** như một bài mới.
+
+> 📷 *[Cần chụp màn hình: khung Xuất bản của màn sửa bài viết, đang chọn "Hẹn giờ đăng" và có ô ngày giờ]*
+
+### Đổi ý thì làm thế nào?
+
+| Bạn muốn | Cách làm |
+| --- | --- |
+| Đổi giờ | Mở bài, chọn giờ khác rồi lưu |
+| Đăng ngay | Chọn **"Xuất bản"** rồi lưu |
+| Không đăng nữa | Chọn **"Bản nháp"** rồi lưu — giờ hẹn bị bỏ |
+
+> **Chọn nhầm giờ đã qua?** Bài được **đăng ngay lập tức** khi bạn bấm lưu. Hãy nhìn kỹ ngày, tháng trước khi bấm.
+
+> **Đừng nhầm với "Ngày đăng bài".** Ô đó chỉ đổi ngày hiện trên bài, không làm bài lên muộn hơn.
 
 ***
 
@@ -351,7 +391,7 @@ Google không "nhìn" được ảnh. Nó chỉ đọc **chữ mô tả đi kèm
   * Bấm **"Save"** để chèn ảnh vào bài.
 * Ít nhất **một ảnh** trong bài nên có mô tả chứa từ khóa chính. Nhưng đừng chép y nguyên từ khóa vào mọi ảnh — mô tả đúng từng ảnh mới có ích.
 * **Đặt tên tệp ảnh có nghĩa trước khi tải lên:** đổi `IMG_20260815_0921.jpg` thành `cau-vang-ba-na-hills.jpg`. Tên có dấu cũng được, hệ thống tự chuyển thành không dấu khi tải lên.
-* **Ảnh đúng cỡ, càng nhẹ càng tốt:** ảnh chèn trong bài nên **rộng 1200 px, dưới 300 KB**. Hệ thống nhận tệp tới 20 MB nhưng **không tự thu nhỏ ảnh** — ảnh nặng làm trang mở chậm, khách bỏ đi, và Google cũng xếp trang chậm thấp hơn trang nhanh. Ảnh chụp từ điện thoại thường nặng 3–8 MB — hãy đổi cỡ và nén trước khi tải lên, cách làm xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
+* **Ảnh nhẹ thì trang nhanh:** ảnh nặng làm trang mở chậm, khách bỏ đi, và Google cũng xếp trang chậm thấp hơn trang nhanh. Tin vui là **hệ thống tự nén ảnh khi tải lên** (thu về cạnh dài tối đa 1920 px, nén nhẹ) — ảnh điện thoại 3–8 MB thường chỉ còn vài trăm KB, bạn không phải làm gì. Chỉ cần chọn ảnh **rộng từ 1200 px trở lên** để khỏi bị mờ. Xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
 
 > 📷 *[Cần chụp màn hình: cửa sổ "Insert/Edit Image" với ô Source đã có ảnh và ô Image description đã điền mô tả]*
 
@@ -428,7 +468,7 @@ Góc trên khung hiện nhãn tổng: **"Tốt"** (từ 11/13 tiêu chí trở l
 * [ ] Ô "Cho phép search engine index?" đang là **"Có"**
 * [ ] Đã chọn Danh mục và **Địa điểm liên quan** cho bài
 * [ ] Có link tới trang `/tour/<địa điểm>` hoặc `/khach-san/<địa điểm>` liên quan
-* [ ] Ảnh đại diện 1200 × 630 px, ảnh trong bài rộng 1200 px, mỗi ảnh vài trăm KB
+* [ ] Ảnh đại diện 1200 × 630 px, ảnh trong bài rộng từ 1200 px (hệ thống tự nén, không cần tự nén)
 * [ ] Đã bấm **"Lưu thay đổi"**
 
 ### Lỗi hay gặp khi làm SEO
@@ -535,6 +575,8 @@ Khác biệt duy nhất: thẻ **không có danh mục cha** — mọi thẻ đ�
 1. Mở lại bài đó, nhìn khung **"Xuất bản"** bên phải xem có đang chọn đúng **"Xuất bản"** không (không phải "Bản nháp").
 2. Nhấn **Ctrl + F5** trên trang web để buộc trình duyệt tải lại bản mới nhất.
 3. Kiểm tra bài đã được chọn **danh mục** chưa — bài không có danh mục sẽ không hiện trong các danh sách trên web.
+
+**Bài hẹn giờ đã quá giờ mà chưa lên.** Danh sách sẽ ghi chữ đỏ **"Quá giờ chưa đăng"**. Nguyên nhân thường là lịch chạy tự động của máy chủ đang tắt — hãy báo đơn vị triển khai. Cần gấp thì mở bài, chọn **"Xuất bản"** rồi lưu để đăng ngay.
 
 **Ảnh tải lên bị báo lỗi hoặc quay mãi không xong.** Ảnh của bạn có thể quá nặng (giới hạn khoảng **20 MB** mỗi tệp) hoặc sai định dạng. Hệ thống chỉ nhận các loại ảnh thông dụng: `.jpg`, `.jpeg`, `.png`, `.gif`, `.bmp`, `.webp`. Nếu ảnh là `.heic` (ảnh chụp từ iPhone) hoặc `.tif`, bạn cần đổi sang `.jpg` trước.
 

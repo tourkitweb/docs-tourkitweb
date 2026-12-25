@@ -1,28 +1,38 @@
 # Kích thước ảnh chuẩn
 
-Trang này là **bảng tra nhanh**: mỗi loại ảnh trên website nên có kích thước bao nhiêu, nặng tối đa bao nhiêu. Hãy mở trang này mỗi khi chuẩn bị ảnh cho khách sạn, tour, địa điểm hay bài viết.
+Trang này là **bảng tra nhanh**: mỗi loại ảnh trên website nên có kích thước và tỉ lệ thế nào. Hãy mở trang này mỗi khi chuẩn bị ảnh cho khách sạn, tour, địa điểm hay bài viết.
 
-## Vì sao phải chuẩn bị ảnh đúng cỡ?
+## Hệ thống tự nén ảnh khi tải lên
 
-**Hệ thống KHÔNG tự thu nhỏ ảnh.** Bạn tải lên tấm ảnh 6 MB chụp từ điện thoại, thì mỗi khách vào web cũng phải tải về đủ 6 MB — kể cả khi tấm ảnh đó chỉ hiện bé bằng bao diêm trong ô thẻ sản phẩm. Hậu quả:
+Bạn **không cần tự nén ảnh** nữa. Mỗi tấm ảnh tải lên từ máy tính, hệ thống tự làm 3 việc trước khi lưu:
 
-* Trang mở chậm, nhất là trên điện thoại dùng 4G. Khách chờ quá 3 giây là bắt đầu bỏ đi.
-* Google xếp trang chậm thấp hơn trang nhanh — ảnh nặng làm hỏng công sức làm SEO (xem [Đăng bài chuẩn SEO](khoi-noi-dung/tin-tuc.md#dang-bai-chuan-seo)).
+1. **Xoay đúng chiều** — ảnh chụp dọc bằng điện thoại không bị nằm ngang.
+2. **Thu nhỏ** — cạnh dài nhất tối đa **1920 px**. Ảnh nhỏ hơn mức này giữ nguyên kích thước.
+3. **Nén cho nhẹ** — ảnh chụp điện thoại 5–10 MB thường chỉ còn vài trăm KB, mắt thường không thấy khác. Ảnh đã được nén sẵn từ trước thì để nguyên.
 
-Ngoài ra, **mỗi giao diện (theme) cắt khung ảnh theo một kiểu**: giao diện này cắt bớt hai bên, giao diện kia cắt bớt trên dưới. Vì vậy quy tắc chung là: **ảnh ngang, chủ thể nằm giữa ảnh**, đừng để chữ hay mặt người sát mép.
+Hệ thống cũng tự bỏ thông tin vị trí GPS mà điện thoại gắn vào ảnh, nên ảnh đăng lên không lộ nơi chụp.
+
+**Hệ thống KHÔNG tự làm giúp bạn:**
+
+* **Cắt đúng tỉ lệ khung** — ảnh vuông vẫn là ảnh vuông. Mà **mỗi giao diện (theme) cắt khung ảnh theo một kiểu**: giao diện này cắt bớt hai bên, giao diện kia cắt bớt trên dưới. Vì vậy quy tắc chung là **ảnh ngang, chủ thể nằm giữa ảnh**, đừng để chữ hay mặt người sát mép — hoặc tự cắt đúng tỉ lệ trong bảng dưới đây.
+* **Làm nét ảnh quá nhỏ** — ảnh 400 px phóng to ra khổ lớn vẫn mờ. Hãy dùng ảnh ít nhất bằng kích thước trong bảng.
+* **Nén lại ảnh đã tải lên từ trước** khi có tính năng này — những ảnh cũ đó vẫn nặng như cũ. Ảnh nào quan trọng (ảnh đại diện tour, khách sạn bán chạy) thì nên tải lại.
+* **Nén ảnh `.gif` và `.bmp`** — hai định dạng này được giữ nguyên.
 
 ## Bảng kích thước
 
-| Loại ảnh                                | Chọn ở đâu                                                         | Kích thước nên dùng          | Nặng tối đa nên để |
-| --------------------------------------- | ------------------------------------------------------------------ | ---------------------------- | ------------------ |
-| **Ảnh đại diện khách sạn, tour, sản phẩm** | Khung **"Hình ảnh đặc trưng"** ở màn sửa sản phẩm                  | **1200 × 800 px** (ngang 3:2) | 300 KB             |
-| **Bộ sưu tập ảnh** của sản phẩm         | Ô **"Bộ sưu tập ảnh"** ở màn sửa sản phẩm                          | **1920 × 1280 px** (ngang 3:2) | 500 KB / ảnh       |
-| **Ảnh banner** của sản phẩm             | Ô **"Hình ảnh banner"** ở màn sửa khách sạn, tour                   | **1920 × 600 px**            | 400 KB             |
-| **Ảnh đại diện bài viết**               | Khung **"Hình ảnh đặc trưng"** ở màn sửa bài viết                  | **1200 × 630 px**            | 200 KB             |
-| **Ảnh chèn giữa bài viết**              | Nút chèn ảnh trong khung soạn thảo nội dung                        | **Rộng 1200 px**, cao tuỳ ảnh (vd 1200 × 800) | 300 KB |
-| **Ảnh chia sẻ mạng xã hội**             | Khung SEO > **"Hình ảnh nổi bật"**, **"Facebook Image"**            | **1200 × 630 px**            | 300 KB             |
-| **Ảnh đại diện địa điểm**               | Khung **"Hình ảnh đặc trưng"** ở màn sửa địa điểm                  | **1200 × 800 px** (ngang 3:2) | 300 KB             |
-| **Ảnh bìa trang địa điểm**              | Ô **"Hình ảnh banner"** ở màn sửa địa điểm                          | **1920 × 600 px**            | 400 KB             |
+| Loại ảnh                                | Chọn ở đâu                                                         | Kích thước nên dùng          |
+| --------------------------------------- | ------------------------------------------------------------------ | ---------------------------- |
+| **Ảnh đại diện khách sạn, tour, sản phẩm** | Khung **"Hình ảnh đặc trưng"** ở màn sửa sản phẩm                  | **1200 × 800 px** (ngang 3:2) |
+| **Bộ sưu tập ảnh** của sản phẩm         | Ô **"Bộ sưu tập ảnh"** ở màn sửa sản phẩm                          | **1920 × 1280 px** (ngang 3:2) |
+| **Ảnh banner** của sản phẩm             | Ô **"Hình ảnh banner"** ở màn sửa khách sạn, tour                   | **1920 × 600 px**            |
+| **Ảnh đại diện bài viết**               | Khung **"Hình ảnh đặc trưng"** ở màn sửa bài viết                  | **1200 × 630 px**            |
+| **Ảnh chèn giữa bài viết**              | Nút chèn ảnh trong khung soạn thảo nội dung                        | **Rộng 1200 px**, cao tuỳ ảnh (vd 1200 × 800) |
+| **Ảnh chia sẻ mạng xã hội**             | Khung SEO > **"Hình ảnh nổi bật"**, **"Facebook Image"**            | **1200 × 630 px**            |
+| **Ảnh đại diện địa điểm**               | Khung **"Hình ảnh đặc trưng"** ở màn sửa địa điểm                  | **1200 × 800 px** (ngang 3:2) |
+| **Ảnh bìa trang địa điểm**              | Ô **"Hình ảnh banner"** ở màn sửa địa điểm                          | **1920 × 600 px**            |
+
+> **Ảnh to hơn bảng cũng không sao** — ví dụ ảnh 4000 × 3000 chụp từ điện thoại, hệ thống tự thu về 1920 × 1440. Điều quan trọng là **tỉ lệ khung** và **chủ thể nằm giữa**, không phải con số chính xác từng điểm ảnh.
 
 > **Vì sao ảnh đại diện bài viết là 1200 × 630?** Ảnh đại diện bài cũng chính là ảnh hiện ra khi ai đó chia sẻ link bài lên Facebook, Zalo. 1200 × 630 là khung chuẩn của các mạng xã hội — ảnh đúng khung này hiện ra đầy đủ, không bị cắt mất đầu đuôi.
 
@@ -33,17 +43,20 @@ Ngoài ra, **mỗi giao diện (theme) cắt khung ảnh theo một kiểu**: gi
 * **Ảnh chụp** (phong cảnh, phòng, món ăn): dùng **`.jpg`**. Nhẹ hơn `.png` nhiều lần với cùng chất lượng.
 * **Hình đồ hoạ có chữ, logo, ảnh nền trong suốt**: dùng **`.png`**.
 * `.webp` cũng được nhận và còn nhẹ hơn `.jpg`.
+* `.gif` chỉ dùng cho ảnh động nhỏ — hệ thống **không nén** `.gif`, đừng dùng nó cho ảnh chụp.
 * **Không nhận** `.heic` (ảnh iPhone) và `.tif` — đổi sang `.jpg` trước khi tải lên.
 
-Giới hạn cứng của hệ thống: mỗi tệp **tối đa 20 MB** và **6000 × 6000 px**. Nhưng đó chỉ là mức "không bị từ chối" — ảnh đúng cỡ trong bảng trên luôn chỉ vài trăm KB.
+Giới hạn khi tải lên: mỗi tệp **tối đa 20 MB** và **6000 × 6000 px**. Giới hạn này xét **trên ảnh gốc, trước khi nén** — ảnh vượt mức sẽ bị từ chối ngay, hệ thống không kịp nén giúp.
 
-## Cách thu nhỏ và nén ảnh (không cần phần mềm chuyên nghiệp)
+## Khi nào vẫn nên tự xử lý ảnh trước khi tải lên?
 
-1. **Đổi kích thước:** trên Windows, mở ảnh bằng **Photos** (Ảnh) > bấm **"…"** > **"Resize image"** (Đổi kích thước ảnh) > nhập chiều rộng theo bảng trên. Hoặc dùng trang web miễn phí như `iloveimg.com` > **Resize IMAGE**.
-2. **Nén cho nhẹ:** kéo ảnh đã đổi cỡ vào một trang nén ảnh miễn phí (ví dụ `tinypng.com` hoặc `squoosh.app`), tải bản đã nén về. Thường giảm thêm 50–70% mà mắt thường không thấy khác.
-3. **Đặt tên tệp có nghĩa** trước khi tải lên: `khach-san-muong-thanh-da-nang.jpg` thay vì `IMG_2034.jpg` — tên tệp cũng giúp Google hiểu ảnh.
+Hầu hết trường hợp: **cứ tải ảnh gốc lên**, hệ thống lo phần còn lại. Chỉ tự xử lý khi:
 
-> **Mẹo:** Chuẩn bị nhiều ảnh cùng lúc thì đổi cỡ và nén cả loạt một lần — các trang web trên đều cho kéo thả nhiều ảnh.
+1. **Ảnh bị từ chối vì quá 20 MB hoặc quá 6000 × 6000 px** (hay gặp với ảnh máy ảnh chuyên nghiệp, ảnh panorama, ảnh scan): thu nhỏ trước. Trên Windows, mở ảnh bằng **Photos** (Ảnh) > bấm **"…"** > **"Resize image"** (Đổi kích thước ảnh), chọn chiều rộng khoảng 1920 px. Hoặc dùng trang web miễn phí như `iloveimg.com` > **Resize IMAGE**.
+2. **Mạng yếu mà phải tải nhiều ảnh**: ảnh gốc càng nặng, tải lên càng lâu (hệ thống chỉ nén *sau khi* ảnh đã lên tới máy chủ). Thu nhỏ trước sẽ tải lên nhanh hơn.
+3. **Muốn tự quyết phần nào của ảnh được giữ**: tự cắt ảnh đúng tỉ lệ (3:2 cho ảnh sản phẩm, 1200 × 630 cho ảnh đại diện bài viết) thay vì để giao diện tự cắt.
+
+Và luôn nên: **đặt tên tệp có nghĩa** trước khi tải lên — `khach-san-muong-thanh-da-nang.jpg` thay vì `IMG_2034.jpg`. Tên tệp cũng giúp Google hiểu ảnh.
 
 ## Lưu ý & xử lý sự cố
 
@@ -55,6 +68,9 @@ Giới hạn cứng của hệ thống: mỗi tệp **tối đa 20 MB** và **60
 
 **Tải ảnh lên báo lỗi.** Kiểm tra lại: tệp dưới 20 MB, không quá 6000 × 6000 px, đúng định dạng `.jpg`, `.png`, `.webp`, `.gif`, `.bmp`.
 
+**Ảnh sau khi tải lên nhỏ hơn ảnh gốc (ví dụ ảnh 4000 px còn 1920 px), dung lượng giảm hẳn.** Đó là hệ thống tự nén — bình thường, không phải lỗi. 1920 px đủ nét cho mọi chỗ hiển thị trên website.
+
+**Website vẫn chậm, ảnh vẫn nặng dù đã có tính năng tự nén.** Ảnh đó được tải lên **từ trước** khi có tính năng này nên chưa được nén. Tải lại ảnh đó (chọn ảnh mới trong kho Phương tiện rồi gắn lại cho bài/sản phẩm) là được.
 ## Xem thêm
 
 * [2.1. Tin tức](khoi-noi-dung/tin-tuc.md) — ảnh đại diện và ảnh trong bài viết

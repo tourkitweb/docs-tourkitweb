@@ -76,4 +76,6 @@ Mỗi dòng trong bảng là một đơn hàng, gồm các cột:
 * [1.1. Mã giảm giá](ma-giam-gia.md) — tạo mã khuyến mãi để kéo thêm đơn hàng về.
 * [1.2. Quản lý đại lý](quan-ly-dai-ly.md) — quản lý các đối tác bán hàng cho bạn.
 * [1.4. Đánh giá](danh-gia.md) — duyệt các nhận xét khách để lại trên website.
+* [1.6. Tích điểm](tich-diem.md) — cộng điểm và xếp hạng khách quen.
+* [1.7. Cơ sở đại lý](co-so-dai-ly.md) — quản lý đại lý theo từng cơ sở.
 * [Hướng dẫn đăng nhập tài khoản](../huong-dan-dang-nhap-tai-khoan.md) — nếu bạn chưa vào được hệ thống.

@@ -106,5 +106,6 @@ Khác với khu quản trị (menu nằm dọc bên trái), khu nhà cung cấp 
 - [Hướng dẫn đăng nhập tài khoản](../huong-dan-dang-nhap-tai-khoan.md)
 - [Nhập & quản lý khách sạn](khach-san.md)
 - [Nhập & quản lý phòng](phong.md)
+- [Nhập bảng giá phòng từ Excel](nhap-bang-gia-excel.md)
 - [Nhập & quản lý tour](tour.md)
 - [Yêu cầu thanh toán & đối soát tiền về](thanh-toan.md)

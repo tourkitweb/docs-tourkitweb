@@ -18,10 +18,13 @@ Khi nhấn vào **Khách sạn** ở menu bên trái, bạn sẽ thấy các m�
 * **Tất cả khách sạn** — danh sách toàn bộ khách sạn hiện có. Nhìn nhanh được tên, địa điểm, trạng thái hiển thị và điểm đánh giá.
 * **Thêm khách sạn mới** — màn hình nhập một khách sạn mới từ đầu.
 * **Danh mục** — nhóm phân loại khách sạn để khách dễ tìm (ví dụ: Khách sạn 5 sao, Resort nghỉ dưỡng, Homestay giá rẻ).
+* **Thương hiệu** — chuỗi khách sạn (ví dụ: Vinpearl, Mường Thanh).
 * **Thuộc tính** — các tiện ích chung của cả khách sạn (ví dụ: có hồ bơi, bãi đỗ xe, phòng gym).
 * **Thuộc Tính Phòng** — các đặc điểm của riêng từng phòng (ví dụ: hướng biển, có bồn tắm, giường đôi).
+* **Tag phòng** — dòng chữ nhỏ nhấn mạnh ưu điểm của phòng, hiện trong khu đại lý.
 * **Cập nhật giá** — lịch mở bán: ngày nào còn phòng, giá bao nhiêu.
 * **Khôi phục** — thùng rác: nơi chứa những khách sạn đã xóa, vẫn lấy lại được.
+* **Cài đặt khách sạn** — các thiết lập chung cho mọi khách sạn: ẩn giá, tạm dừng nhận đặt phòng, đặt cọc, nhắc hạn hợp đồng…
 
 > **Lưu ý:** Menu hiển thị theo phân quyền. Nếu bạn không thấy một mục nào đó (ví dụ **Thuộc tính**), tài khoản của bạn chưa được cấp quyền cho phần đó — hãy liên hệ quản trị viên.
 
@@ -44,10 +47,13 @@ Khi danh sách đã dài, đây là cách nhanh nhất để tìm đúng khách 
 
 Nhấn nút **"Nâng cao"** để mở thêm các tiêu chí lọc:
 
-* Lọc theo **Nhà cung cấp** (đối tác bán dịch vụ trên website của bạn).
-* Lọc theo **Địa điểm** cụ thể.
-* Lọc theo trạng thái **Nổi bật**.
-* Lọc theo **Nguồn** (ví dụ: Tất cả nguồn, Địa phương) tại menu thả xuống bên cạnh nút tìm kiếm.
+* **Địa điểm** — gồm cả các nơi con. Có sẵn lựa chọn **"Chưa có địa điểm"** để tìm khách sạn bị bỏ sót.
+* **Danh mục** — gồm cả danh mục con, và có lựa chọn **"Chưa gắn danh mục"**.
+* **Nguồn** — khách sạn tự nhập hay lấy từ đối tác.
+* **Trạng thái** và **Hợp đồng** (xem [Hợp đồng khách sạn](#hop-dong-khach-san)).
+* **Ảnh** (đã có / chưa có) và **Phòng** (đã có / chưa có) — cách nhanh nhất để tìm khách sạn còn nhập dở.
+
+Bấm **"Xoá lọc"** để bỏ hết bộ lọc.
 
 ![](../.gitbook/assets/pg070-0.png)
 
@@ -61,7 +67,7 @@ Tích vào các **ô vuông nhỏ ở cột đầu tiên** bên trái của nh�
 
 ### Bước 2: Chọn lệnh
 
-Mở thực đơn thả xuống **"Hành động hàng loạt"** và chọn thao tác mong muốn (thông thường là **"Xóa"**).
+Mở thực đơn thả xuống **"Hành động hàng loạt"** và chọn thao tác mong muốn (**"Xuất bản"**, **"Chuyển đến bản nháp"**, **"Nhân bản"**, **"Xóa"**…).
 
 ### Bước 3: Thực thi
 
@@ -81,7 +87,7 @@ Nhấn nút **"Áp dụng"** ngay bên cạnh.
 
 ![](../.gitbook/assets/pg071-1.png)
 
-**Bước 2:** Màn hình chỉnh sửa hiện ra, chia thành **6 tab ở cột hẹp bên trái** (Chung, Địa điểm, Giá cả, Danh mục, Trạng thái, SEO). Bấm vào tab chứa thứ bạn cần sửa:
+**Bước 2:** Màn hình chỉnh sửa hiện ra, chia thành **các tab ở cột hẹp bên trái** (Chung, Địa điểm, Giá cả, Danh mục, Trạng thái, SEO, Lịch giá & phòng trống…). Bấm vào tab chứa thứ bạn cần sửa:
 
 * Tên, mô tả, ảnh bìa, bộ sưu tập ảnh, hạng sao → tab **Chung**.
 * Địa điểm, địa chỉ, tọa độ bản đồ → tab **Địa điểm**.
@@ -89,7 +95,7 @@ Nhấn nút **"Áp dụng"** ngay bên cạnh.
 
 Bảng đầy đủ tab nào chứa gì xem ở phần [Thêm khách sạn mới](#them-khach-san-moi) bên dưới.
 
-**Bước 3:** Nhấn nút **"Lưu thay đổi"** ở **chân màn hình**. Một lần bấm lưu **tất cả các tab** — không cần lưu từng tab.
+**Bước 3:** Nhấn nút **"Lưu thay đổi"** ở **chân màn hình**. Một lần bấm lưu **tất cả các tab** — không cần lưu từng tab. Riêng tab **"Lịch giá & phòng trống"** và **"Loại giá"** lưu ngay trong hộp thoại của chúng.
 
 > **Lưu ý:** Sửa xong nhớ mở tab **Trạng thái** kiểm tra khung **"Xuất bản"**. Nếu đang chọn **"Bản nháp"**, khách vào website sẽ không nhìn thấy khách sạn này.
 
@@ -97,7 +103,7 @@ Bảng đầy đủ tab nào chứa gì xem ở phần [Thêm khách sạn mới
 
 Đây là bước quan trọng nhất — nơi bạn tạo các loại phòng bên trong khách sạn. Không có phòng thì khách không đặt được.
 
-Trong màn hình chỉnh sửa khách sạn, bạn tìm nút màu vàng **"Quản lý phòng"** ở **góc trên bên phải** — bấm vào sẽ mở danh sách phòng trong **tab trình duyệt mới**. Nút này **chỉ hiện sau khi khách sạn đã được lưu ít nhất một lần**. Tại đây bạn khai báo từng loại phòng:
+Trong màn hình chỉnh sửa khách sạn, bạn tìm nút màu vàng **"Quản lý phòng"** ở **góc trên bên phải** — bấm vào sẽ mở danh sách phòng trong **tab trình duyệt mới**. Tại đây bạn khai báo từng loại phòng:
 
 * **Thêm phòng mới:** nhập tên phòng (ví dụ: Deluxe hướng biển), tải lên ảnh đại diện và bộ sưu tập ảnh riêng của loại phòng đó.
 *   **Cấu hình giá và số lượng:** nhập giá cơ bản, số lượng phòng bạn có ở loại này, và số người tối đa mỗi phòng chứa được (người lớn/trẻ em).
@@ -129,7 +135,7 @@ Sau khi đã có phòng, đây là nơi bạn điều phối việc bán phòng 
 
 {% embed url="https://youtu.be/mtW6_h7HJiU?si=we04T8zD60YMx4Da" %}
 
-Màn hình thêm khách sạn chia thành **6 tab** nằm ở **cột hẹp bên trái**, dưới tiêu đề **"Thông tin khách sạn"** — giống hệt màn hình tour. Bấm tab nào thì nội dung tab đó hiện ra ở khoảng rộng bên phải. Nút **"Lưu thay đổi"** nằm ở **chân màn hình** và lưu **tất cả các tab cùng lúc** — bạn cứ điền lần lượt từng tab rồi bấm lưu một lần.
+Bấm thêm mới là hệ thống **tạo ngay một bản nháp** rồi mở màn sửa, nên bạn có làm dở cũng không mất. Màn hình chia thành **các tab** nằm ở **cột hẹp bên trái**, dưới tiêu đề **"Thông tin khách sạn"** — giống hệt màn hình tour. Bấm tab nào thì nội dung tab đó hiện ra ở khoảng rộng bên phải. Nút **"Lưu thay đổi"** nằm ở **chân màn hình** và lưu **tất cả các tab cùng lúc** — bạn cứ điền lần lượt từng tab rồi bấm lưu một lần.
 
 | Tab            | Trong tab có gì                                                                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -139,8 +145,10 @@ Màn hình thêm khách sạn chia thành **6 tab** nằm ở **cột hẹp bên
 | **Danh mục**   | Tích chọn nhóm phân loại khách sạn                                                                                                                          |
 | **Trạng thái** | Xuất bản / Bản nháp, tác giả, nổi bật, tiện ích (thuộc tính), **ảnh đại diện**                                                                               |
 | **SEO**        | Khung SEO — khách sạn hiện ra thế nào trên Google                                                                                                           |
+| **Lịch giá & phòng trống** | Giá và số phòng theo từng ngày của riêng khách sạn này — giống mục [Cập nhật giá](#cap-nhat-gia) |
+| **Loại giá**   | Chỉ có khi website bật bán theo loại giá — xem [Loại giá](#loai-gia) |
 
-> **Khác tour ở chỗ:** khách sạn không có tab nào bị khoá. Bạn điền tab nào trước cũng được. Riêng nút **"Quản lý phòng"** (tạo phòng) chỉ hiện sau lần lưu đầu tiên.
+> **Khác tour ở chỗ:** khách sạn không có tab nào bị khoá. Bạn điền tab nào trước cũng được.
 
 > 📷 *[Cần chụp màn hình: màn sửa khách sạn — cột tab bên trái (Chung, Địa điểm, Giá cả, Danh mục, Trạng thái, SEO) và nút "Lưu thay đổi" ở chân]*
 
@@ -159,12 +167,13 @@ Vào menu **Khách sạn** > chọn **"Thêm khách sạn mới"**. Hoặc từ 
 * Khung **"Chính sách khách sạn"**:
   * **Xếp hạng sao** — gõ số, ví dụ `5`.
   * **Số điện thoại** và **Hotel Email** — tự lấy từ dòng đầu của danh sách **"Liên hệ của khách sạn"** ngay bên dưới, bạn không cần gõ.
-* **Liên hệ của khách sạn** — số điện thoại, email của lễ tân, kế toán, chủ nhà… Danh sách này **chỉ dùng nội bộ** để gửi thông báo, **không hiện cho khách** trên website. Ở mỗi dòng, tích ô **"Nhận thông báo"** để chọn người đó nhận loại thông báo nào; phải nhập email thì mới tích được.
+* **Liên hệ của khách sạn** — số điện thoại, email của lễ tân, kế toán, chủ nhà… Danh sách này **chỉ dùng nội bộ** để gửi thông báo, **không hiện cho khách** trên website. Ở mỗi dòng, tích ô **"Nhận thông báo"** để chọn người đó nhận loại thông báo nào; phải nhập email thì mới tích được. Hiện có một loại thông báo là **"Khi đơn đổi trạng thái"** (đơn được thanh toán, xác nhận, hoàn tất hoặc bị huỷ).
 * **Chính sách** — các câu hỏi – đáp về quy định (giờ yên tĩnh, thú cưng, hút thuốc…).
+* **Thương hiệu / chuỗi khách sạn** — chọn nếu khách sạn thuộc một chuỗi. Xem [Thương hiệu](#thuong-hieu).
 * **Khách sạn tương tự** — chọn vài khách sạn để gợi ý ở cuối trang chi tiết. Để trống thì hệ thống tự gợi ý khách sạn cùng địa điểm.
 * **Khu vực xung quanh** — các điểm gần đó kèm khoảng cách (bãi biển 200 m, sân bay 5 km).
 
-> **Về ảnh:** ảnh chụp từ điện thoại đời mới thường nặng 5–10 MB, mà hệ thống **không tự thu nhỏ ảnh** — khách vào web phải tải đúng ngần ấy, trang sẽ rất chậm. Ảnh đại diện nên là **1200 × 800 px, dưới 300 KB**; ảnh trong bộ sưu tập **1920 × 1280 px, dưới 500 KB**. Cách đổi cỡ và nén ảnh xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md). Nếu bấm tải ảnh mà quay mãi không xong, gần như chắc chắn là do ảnh quá nặng.
+> **Về ảnh:** cứ tải ảnh gốc lên — hệ thống **tự xoay đúng chiều, thu về cạnh dài tối đa 1920 px và nén** ngay khi tải lên, ảnh điện thoại 5–10 MB chỉ còn vài trăm KB. Việc của bạn là chọn ảnh **ngang, đúng tỉ lệ 3:2** (ảnh đại diện **1200 × 800 px**, bộ sưu tập **1920 × 1280 px**), chủ thể ở giữa. Xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md). Nếu bấm tải ảnh mà quay mãi không xong, thường là ảnh vượt 20 MB hoặc mạng yếu.
 
 ### Bước 3: Tab "Địa điểm" — vị trí
 
@@ -197,7 +206,7 @@ Vào menu **Khách sạn** > chọn **"Thêm khách sạn mới"**. Hoặc từ 
   * **Khách sạn nổi bật** (tích **"Bật nổi bật"**) — được ưu tiên ở các khối "nổi bật" trên trang chủ.
   * **Tiện ích** (các nhóm thuộc tính: Wifi, hồ bơi, bãi đỗ xe…) — tích những gì khách sạn có. Đây là thứ khách dùng để lọc tìm.
   * **Ảnh đại diện** — ảnh khách nhìn thấy đầu tiên trong danh sách. **1200 × 800 px**, chủ thể ở giữa.
-  * Khung **"Mã liên kết"** (Mã Hotelia, Trip Hotel ID) — dành cho kết nối hệ thống, **để trống** nếu đơn vị triển khai không dặn.
+  * Khung **"Mã liên kết"** (Mã Hotelia, Trip Hotel ID) — chỉ hiện ở khách sạn đã nối với hệ thống khác, và chỉ để xem.
 
 ### Bước 6: Tab "SEO"
 
@@ -206,7 +215,7 @@ Vào menu **Khách sạn** > chọn **"Thêm khách sạn mới"**. Hoặc từ 
 ### Bước 7: Lưu, rồi tạo phòng
 
 1. Nhấn **"Lưu thay đổi"** ở **chân màn hình**.
-2. Sau khi lưu, nút vàng **"Quản lý phòng"** hiện ra ở góc trên bên phải — bấm vào để tạo các loại phòng (xem [Hướng dẫn Quản lý phòng](#d-huong-dan-quan-ly-phong)). **Chưa có phòng thì khách không đặt được.**
+2. Bấm nút vàng **"Quản lý phòng"** ở góc trên bên phải để tạo các loại phòng (xem [Hướng dẫn Quản lý phòng](#d-huong-dan-quan-ly-phong)). **Chưa có phòng thì khách không đặt được.**
 
 > **Quan trọng — bước ai cũng quên:** mở tab **Trạng thái** nhìn khung **"Xuất bản"**. Nếu đang chọn **"Bản nháp"** thì khách hàng KHÔNG nhìn thấy khách sạn này trên website, dù bạn đã nhập đầy đủ và bấm lưu. Muốn khách xem được, phải chọn **"Xuất bản"** rồi lưu.
 
@@ -302,6 +311,47 @@ Cách làm hoàn toàn giống mục **Thuộc tính** ở trên: cũng có nhó
 
 Khác biệt duy nhất là **nội dung**: ở đây bạn khai báo những gì thuộc về riêng một phòng — hướng phòng, loại giường, có bồn tắm, có ban công — chứ không phải tiện ích của cả tòa nhà.
 
+## Thương hiệu
+
+**Thương hiệu** là chuỗi mà khách sạn thuộc về, ví dụ Vinpearl hay Mường Thanh. Nhiều khách chọn theo thương hiệu quen trước, rồi mới chọn thành phố. Khai thương hiệu thì đại lý **lọc được khách sạn theo thương hiệu**, và trang chủ có thể hiện "giá chỉ từ" của từng thương hiệu (tuỳ giao diện).
+
+> **Đường dẫn:** Menu bên trái > **Khách sạn** > **Thương hiệu**
+
+**Thêm thương hiệu:**
+
+1. Bấm **"Thêm thương hiệu"**.
+2. Nhập **Tên thương hiệu**. Tên trùng với thương hiệu đã có (kể cả chỉ khác chữ hoa hay dấu) sẽ không lưu được.
+3. Chọn **Logo** — nên dùng ảnh nền trong suốt.
+4. Chọn **"Đang dùng"**, hoặc **"Nháp"** nếu muốn ẩn khỏi ô chọn và bộ lọc.
+5. Bấm **"Lưu"**.
+
+**Gán khách sạn vào thương hiệu:** mở màn sửa khách sạn, ở tab **Chung** chọn ô **"Thương hiệu / chuỗi khách sạn"**. Chưa có trong danh sách thì gõ tên mới vào ô ngay bên dưới, hệ thống tự tạo khi bạn lưu. Mỗi khách sạn thuộc **tối đa một** thương hiệu.
+
+> **Xoá thương hiệu** sẽ gỡ nó khỏi mọi khách sạn đang gán. Khách sạn không bị xoá, nhưng thêm lại thương hiệu thì phải gán lại từng cái. Chỉ muốn tạm ẩn thì chuyển sang **"Nháp"**.
+
+> 📷 *[Cần chụp màn hình: màn Khách sạn > Thương hiệu, bảng có vài thương hiệu kèm logo và số khách sạn]*
+
+## Tag phòng
+
+**Tag phòng** là dòng chữ nhỏ có biểu tượng và màu, dùng để nhấn mạnh ưu điểm của phòng, ví dụ "Giá đã bao gồm bữa sáng". Tag hiện dưới tên phòng và dưới từng dòng loại giá **trong khu đại lý**, giúp đại lý chọn phòng nhanh hơn. Khách lẻ xem website không thấy tag.
+
+> **Đường dẫn:** Menu bên trái > **Khách sạn** > **Tag phòng**
+
+1. Bấm **"Thêm tag"**.
+2. Gõ **Chữ hiển thị**, chọn **Biểu tượng** và **Màu chữ**. Khung **"Xem trước"** cho thấy đúng thứ đại lý sẽ nhìn thấy.
+3. Đặt **Thứ tự** — số nhỏ hiện trước.
+4. Chọn trạng thái **"Đang dùng"** rồi bấm **"Lưu tag"**.
+5. Mở form sửa phòng, tìm khung **"Tag hiển thị"** và tích các tag muốn gắn.
+
+**Hai loại tag:**
+
+* **Chung (admin)** — do quản trị tạo, mọi nhà cung cấp dùng được.
+* **NCC** — do nhà cung cấp tự tạo, chỉ dùng cho khách sạn của chính họ.
+
+> **Xoá tag** sẽ gỡ nó khỏi mọi phòng và loại giá đang gắn. Muốn ẩn tạm thì chuyển sang **"Nháp"**: tag biến mất ở mọi nơi hiển thị nhưng vẫn nhớ đang gắn vào phòng nào.
+
+> 📷 *[Cần chụp màn hình: form Thêm tag phòng với phần chọn biểu tượng, màu chữ và khung Xem trước]*
+
 ## Cập nhật giá
 
 **"Cập nhật giá"** là tên mục trên menu, nhưng thực chất nó làm hai việc cùng lúc: **lịch mở bán** (ngày nào còn phòng, ngày nào đóng) và **giá theo từng ngày**. Đây là nơi bạn kiểm soát việc bán phòng hằng ngày.
@@ -328,6 +378,11 @@ Nhấn trực tiếp vào một ô ngày trên lịch, bạn có thể làm ngay
 
 > **Mẹo tiết kiệm thời gian:** thay vì bấm từng ngày một cho cả tháng, hãy làm theo đợt — ví dụ mỗi đầu tháng bạn mở bán và định giá cho cả tháng sau một lượt.
 
+**Sửa nhiều ngày một lúc:** kéo chuột qua nhiều ngày trên lịch. Trong hộp **"Thông tin ngày"** bạn thêm được nhiều khoảng ngày và chọn thứ áp dụng (ví dụ chỉ cuối tuần).
+
+* Ô để trống = **giữ nguyên** số đang có. Giá nhập `0` = hiện **"Liên hệ"**, khách không đặt trực tuyến được.
+* **"Số phòng đã bán ngoài web"** — số phòng bạn đã bán qua điện thoại, tại quầy hay kênh khác. Khai ở đây để hệ thống trừ đi, tránh bán trùng. Ô này có thể chưa có trên website của bạn.
+
 ![](../.gitbook/assets/pg082-0.png)
 
 ## c, Công cụ tìm kiếm nhanh
@@ -335,6 +390,78 @@ Nhấn trực tiếp vào một ô ngày trên lịch, bạn có thể làm ngay
 Nếu khách sạn của bạn có quá nhiều hạng phòng, cột bên trái sẽ rất dài. Hãy dùng ô **"Tìm kiếm theo tên"** ở phía trên lịch để lọc nhanh đúng loại phòng cần xử lý.
 
 ![](../.gitbook/assets/pg082-1.png)
+
+## d, Xem dạng bảng
+
+Lịch tháng chỉ cho xem từng phòng một. Khi cần nhìn **nhiều phòng cạnh nhau** để so giá hoặc chỉnh nhanh, hãy bấm nút **"Xem dạng bảng"** ở đầu màn lịch. Mỗi cột là một ngày, mỗi phòng là một khối gồm các hàng **Tình trạng phòng**, **Số phòng mở bán**, **Còn lại**, **Đã bán** và giá. Bấm **"Xem theo lịch"** để quay về lịch tháng.
+
+* **Sửa một ô:** bấm vào ô rồi gõ số. Giá gõ đủ số đồng, ví dụ `2500000`. Gõ `0` thì đêm đó hiện **"Liên hệ"**.
+* **Sửa nhiều ngày:** kéo chuột qua nhiều ô cùng hàng, gõ số một lần rồi bấm **"Áp dụng"**.
+* **Mở / đóng bán một ngày:** bấm vào thanh màu ở hàng tình trạng.
+* **Ghi lên web:** bấm **"Lưu thay đổi"**. Trước khi bấm, các ô vừa sửa chỉ được tô vàng và **chưa có tác dụng** trên website. Bấm **"Bỏ thay đổi"** nếu gõ nhầm.
+
+> **"Đã bán" gồm những gì?** Đơn trên web (kể cả đơn đang giữ chỗ), cộng số phòng bạn bán ngoài web, cộng ngày bận theo lịch iCal. **Còn lại = Số phòng mở bán − Đã bán.**
+
+> 📷 *[Cần chụp màn hình: màn Cập nhật giá của khách sạn ở chế độ "Xem dạng bảng", thấy vài phòng và các hàng Số phòng mở bán / Còn lại / Đã bán]*
+
+## e, Nhập bảng giá từ Excel
+
+Mỗi năm khách sạn thường gửi một bảng giá chia theo mùa, cuối tuần, lễ Tết. Gõ từng khoảng ngày cho từng phòng rất lâu và dễ sót, nên bạn có thể điền cả bảng giá của **một khách sạn** vào file Excel rồi tải lên một lần.
+
+**Mở màn nhập:** sửa khách sạn > tab **"Lịch giá & phòng trống"** > link **"Nhập bảng giá từ Excel"**.
+
+1. **Tải file mẫu** — bấm **"Tải file mẫu (.xlsx)"**. File làm riêng cho khách sạn này, đã có sẵn tên các phòng, gói ăn và phụ thu đang dùng.
+2. **Điền giá** — mỗi dòng là một phòng trong một khoảng ngày. **"Đến ngày"** là đêm cuối được áp giá, tính cả đêm đó. Hai dòng trùng ngày thì dòng có khoảng **ngắn hơn** được dùng, nhờ vậy giá Tết đè được giá mùa cao.
+3. **Tải lên và xem trước** — chọn file (`.xlsx` hoặc `.xls`, tối đa 10MB), chọn cách xử lý **"Sau ngày cuối cùng trong file"**, rồi bấm **"Xem trước"**:
+   * **Hiện "Liên hệ"** — khuyên dùng, để web không tự bán bằng giá của hợp đồng cũ.
+   * **Giữ nguyên giá đang có trên web.**
+4. **Đọc kỹ bảng xem trước.** Có **lỗi phải sửa** thì sửa trong Excel rồi tải lên lại. Mục **"Nên kiểm lại"** vẫn ghi được, nhưng nên đọc qua.
+5. Bấm **"Ghi lên web"**. Chỉ tới bước này giá trên website mới thay đổi.
+
+> **Khác với file của nhà cung cấp:** website có bật giá đại lý thì file tải từ khu quản trị có thêm cột **Giá NET** (giá nhập) và **Giá CTV** (giá bán cho đại lý). Đây là số nội bộ — **đừng gửi file này cho nhà cung cấp hay khách**.
+
+> **Không thấy link "Nhập bảng giá từ Excel"?** Khách sạn thuộc một trong ba trường hợp: chưa có phòng nào; lấy phòng và giá trực tiếp từ đối tác; hoặc **chỉ bán theo loại giá** (khi đó giá nhập ở tab "Loại giá").
+
+Cách điền từng cột, ví dụ mẫu và bảng các lỗi hay gặp có trong bài [Nhập bảng giá phòng từ Excel](../nha-cung-cap/nhap-bang-gia-excel.md) — hai khu dùng chung một cách làm.
+
+> 📷 *[Cần chụp màn hình: màn "Nhập bảng giá từ Excel" trong khu quản trị với ba ô 1. Tải file mẫu, 2. Điền giá, 3. Tải lên và xem trước]*
+
+## Phiếu xác nhận đặt phòng
+
+Có khách đặt xong, bạn phải báo khách sạn giữ phòng. Để khỏi gõ tay lại thông tin, hệ thống tự làm một **phiếu đặt phòng (file PDF)** và gửi email cho **nội bộ công ty bạn**.
+
+* **Khi nào có phiếu:** khi đơn khách sạn **thanh toán thành công** — trả bằng ví, qua cổng thanh toán, hoặc khi quản trị xác nhận đã nhận chuyển khoản. Đơn chưa trả tiền thì chưa có phiếu.
+* **Phiếu gửi cho ai:** đơn của đại lý thì gửi nhân viên Sales phụ trách đại lý đó; đơn khách lẻ thì gửi email quản trị.
+* **Trên phiếu có gì:** mã đơn, ngày nhận và trả phòng, từng loại phòng và số lượng, họ tên và quốc tịch khách, yêu cầu đặc biệt. Phiếu **không ghi giá tiền**.
+
+> **Quan trọng: hệ thống KHÔNG tự gửi phiếu cho khách sạn.** Nhân viên của bạn phải **chuyển tiếp** email kèm file PDF cho khách sạn. Quên bước này thì khách tới nơi có thể không có phòng.
+
+Tên công ty, mã số thuế, địa chỉ và email nhận hoá đơn in trên phiếu được khai ở **Cài đặt** > **Đơn hàng & bán hàng** > **Thông báo xác nhận đơn hàng**, khung **"Phiếu xác nhận đặt phòng"**. Khung này cũng có ô bật/tắt gửi bản sao cho email quản trị. Nếu bạn **tắt** ô đó, đơn không có Sales phụ trách sẽ **không có phiếu**.
+
+> **Khách sạn lấy từ đối tác không có phiếu này**, vì phòng do bên đối tác giữ.
+
+## Hợp đồng khách sạn
+
+Nhà cung cấp khai thời hạn hợp đồng ở từng khách sạn của họ. **Hết hạn hợp đồng thì khách sạn tự ngưng nhận đặt phòng.** Quản trị viên xem được tình trạng, không sửa được hợp đồng ở khu quản trị.
+
+* **Xem nhanh:** ở **Tất cả khách sạn**, khách sạn có vấn đề về hợp đồng sẽ có nhãn cạnh trạng thái. Khách sạn đang hiệu lực bình thường không có nhãn.
+* **Lọc:** nhấn **"Nâng cao"**, ở ô **"Hợp đồng"** chọn _Đang hiệu lực_, _Sắp hết hạn_, _Đã hết hạn_, _Chưa tới ngày hiệu lực_ hoặc _Tạm ngưng hợp tác_.
+* **Nhắc hạn qua email:** bật ở **Khách sạn** > **Cài đặt khách sạn**, khung **"Nhắc hạn hợp đồng khách sạn"**. Mặc định nhắc nhà cung cấp khi còn 30, 15, 7 và 1 ngày.
+
+> **"Sắp hết hạn" chỉ là lời nhắc.** Khách sạn vẫn bán bình thường tới hết ngày cuối của hợp đồng.
+
+## Loại giá
+
+Cùng một phòng có thể bán theo nhiều cách: giá phòng thường, giá kèm ăn sáng, giá ưu đãi khi đặt sớm. Mỗi cách bán là một **loại giá**. Mục này chỉ có khi website bật **"Bật loại giá cho khách sạn tự quản"** ở **Cài đặt khách sạn**. Khách sạn lấy từ đối tác không dùng loại giá này.
+
+Mở màn sửa khách sạn > tab **"Loại giá"** > **"Tạo loại giá"**. Bạn chỉ cần điền tên và cách tính giá:
+
+* **Nhập giá trực tiếp** — mỗi phòng một giá riêng.
+* **Dựa theo loại giá khác** — tự tăng hoặc giảm theo một loại giá nền. Khi giá nền đổi, loại giá này đổi theo.
+
+Các mục còn lại không bắt buộc: số đêm tối thiểu và tối đa, số ngày phải đặt trước, quốc tịch khách, bữa ăn, quyền lợi kèm theo. Nhớ chọn **phòng áp dụng** — loại giá chưa gắn phòng nào thì chưa bán được.
+
+> 📷 *[Cần chụp màn hình: tab "Loại giá" của màn sửa khách sạn, có 2–3 thẻ loại giá]*
 
 ## Khôi phục
 
@@ -359,7 +486,13 @@ Cách dùng:
 
 **Khách báo "hết phòng" trong khi bạn còn phòng:** vào **"Cập nhật giá"**, chọn đúng loại phòng, kiểm tra ngày khách muốn đặt xem số lượng có đang là 0 hoặc ngày đó có bị đóng bán không.
 
-**Tải ảnh mãi không lên:** ảnh quá nặng. Hãy đổi cỡ và nén ảnh theo [Kích thước ảnh chuẩn](../kich-thuoc-anh.md) (ảnh đại diện dưới 300 KB) rồi tải lại.
+**Khách sạn đang bán bỗng ngưng nhận đặt phòng:** xem nhãn hợp đồng ở danh sách khách sạn. Hợp đồng **"Đã hết hạn"** thì hệ thống tự ngưng bán; nhà cung cấp cần gia hạn trong khu của họ. Sau đó kiểm tra tiếp **Cài đặt khách sạn** có đang bật **"Tạm dừng đặt phòng (bảo trì)"** không.
+
+**Một đêm hiện "Liên hệ" dù phòng vẫn còn:** đêm đó đang có giá `0` hoặc chưa có giá. Vào **"Cập nhật giá"** nhập lại giá cho đêm đó.
+
+**Khách sạn nói không nhận được thông tin đặt phòng:** đúng như thiết kế — phiếu chỉ gửi về nội bộ công ty bạn, nhân viên phải chuyển tiếp. Xem [Phiếu xác nhận đặt phòng](#phieu-xac-nhan-dat-phong).
+
+**Tải ảnh mãi không lên:** ảnh gốc quá nặng (trên 20 MB) hoặc quá lớn (trên 6000 × 6000 px), hoặc mạng yếu. Thu nhỏ ảnh trước rồi tải lại — cách làm xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md#khi-nao-van-nen-tu-xu-ly-anh-truoc-khi-tai-len).
 
 **Trang `/khach-san/<địa điểm>` không có khách sạn mình vừa thêm.** Kiểm tra khách sạn đã chọn **Địa điểm** chưa và đang **"Publish"** chưa. Nếu địa điểm của khách sạn là con của địa điểm đang xem (ví dụ Hội An nằm trong Đà Nẵng) thì nó vẫn hiện — không hiện nghĩa là ô "Cha" của địa điểm đang chọn sai, xem [3.1. Địa điểm](dia-diem.md).
 
@@ -372,5 +505,7 @@ Cách dùng:
 * [3. Khối SẢN PHẨM](./)
 * [3.1. Địa điểm](dia-diem.md) — 3 trang SEO mà mỗi địa điểm tự sinh ra
 * [3.3. Tour](tour.md)
+* [3.16. Đơn hàng](don-hang.md)
+* [Nhập bảng giá phòng từ Excel](../nha-cung-cap/nhap-bang-gia-excel.md) — hướng dẫn chi tiết từng cột trong file
 * [4.6. Menu](../khoi-he-thong/menu.md) — đưa trang khách sạn theo địa điểm lên menu
 * [Kích thước ảnh chuẩn](../kich-thuoc-anh.md)

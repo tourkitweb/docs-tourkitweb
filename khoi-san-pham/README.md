@@ -53,26 +53,30 @@ Tùy theo gói dịch vụ và cấu hình website, trong nhóm SẢN PHẨM có
 
 | Mục                                      | Dùng để bán gì                                 |
 | ---------------------------------------- | ---------------------------------------------- |
-| [3.5. Sự kiện](su-kien.md)               | Vé sự kiện, lễ hội, show diễn                  |
+| [3.5. Vé nhập tay (Sự kiện)](su-kien.md) | Vé tự nhập: sự kiện, show diễn, khu vui chơi   |
 | [3.6. Vé máy bay BGT](ve-may-bay-bgt.md) | Vé máy bay qua tích hợp bên thứ ba             |
 | [3.7. Thẻ visa](the-visa.md)             | Nhận yêu cầu tư vấn làm visa                   |
 | [3.8. Booking](booking.md)               | Xem chi tiết từng lượt khách đặt dịch vụ       |
 | [3.9. Du thuyền](du-thuyen.md)           | Tàu ngủ đêm, bán theo phòng/cabin              |
-| [3.10. Không gian](khong-gian.md)        | Homestay, villa cho thuê theo không gian       |
 | [3.11. Chuyến bay](chuyen-bay.md)        | Tự quản lý chuyến bay, hãng, sân bay, loại ghế |
-| [3.12. Xe](xe.md)                        | Xe cho thuê, đưa đón sân bay                   |
-| [3.13. Thuyền](thuyen.md)                | Thuê nguyên chiếc theo chuyến, không có phòng  |
-| [3.14. Khóa học](khoa-hoc.md)            | Khóa đào tạo, lớp học                          |
-| [3.15. Tài sản](tai-san.md)              | Bất động sản cho thuê hoặc rao bán             |
+| [3.12. Xe](xe.md)                        | Xe cho thuê do bạn tự nhập                     |
 | [3.16. Đơn hàng](don-hang.md)            | Xử lý đơn và thanh toán của khách              |
+| [3.17. eSIM du lịch](esim.md)            | eSIM data cho khách đi nước ngoài              |
+| [3.18. Vé đối tác](ve-doi-tac.md)        | Vé khu vui chơi lấy tự động từ đối tác         |
+| [3.19. Thị thực](thi-thuc.md)            | Dịch vụ làm visa bạn rao bán                   |
+| [3.20. Yêu cầu huỷ đơn](yeu-cau-huy-don.md) | Duyệt hoặc từ chối yêu cầu huỷ đơn          |
+| [3.21. Tiền về bất thường](tien-ve-bat-thuong.md) | Xử lý tiền về không khớp với đơn      |
+| [3.22. Dịch vụ sân bay](dich-vu-san-bay.md) | Dịch vụ sân bay lấy từ đối tác              |
+| [3.23. Xe đưa đón](xe-dua-don.md)        | Xe đưa đón lấy từ đối tác                      |
 
 > **Lưu ý:** Các tính năng này có thể chưa được bật trên website của bạn. Nếu không thấy mục nào đó trong menu, hãy liên hệ đơn vị triển khai để được bật thêm.
 
-> **Ba cặp mục rất dễ nhầm — đọc kỹ trước khi đăng sản phẩm:**
+> **Các mục rất dễ nhầm — đọc kỹ trước khi đăng sản phẩm:**
 >
-> * **Du thuyền** vs **Thuyền** — bán theo phòng thì dùng Du thuyền; thuê nguyên chiếc theo chuyến thì dùng Thuyền.
-> * **Khách sạn** vs **Không gian** vs **Tài sản** — bán theo phòng/đêm dùng Khách sạn; cho thuê cả căn theo nhóm khách dùng Không gian; bán hoặc cho thuê dài hạn nguyên căn dùng Tài sản.
 > * **Đơn hàng** vs **Booking** — Đơn hàng là tờ hóa đơn tổng (tiền, thanh toán); Booking là từng lượt đặt dịch vụ cụ thể trong đơn đó.
+> * **Vé nhập tay** vs **Vé đối tác** — vé bạn tự khai giá và số lượng thì dùng Vé nhập tay; vé lấy tự động từ đối tác thì nằm ở Vé đối tác.
+> * **Thẻ Visa** vs **Thị thực** — Thẻ Visa là danh sách khách đang hỏi; Thị thực là dịch vụ visa bạn bày bán.
+> * **Xe** vs **Xe đưa đón** — Xe là xe bạn tự nhập; Xe đưa đón lấy giá từ đối tác.
 >
 > Đăng nhầm mục thì sản phẩm vẫn hiện ra, nhưng khách sẽ đặt sai cách và bạn phải nhập lại từ đầu.
 

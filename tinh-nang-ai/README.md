@@ -23,7 +23,16 @@ Bạn hãy đọc phần phù hợp với vai trò của mình:
 
 ## Thứ tự nên làm nếu bạn mới bắt đầu
 
-AI **không tự biết** bạn bán gì. Bạn phải nạp dữ liệu cho nó trước, nếu không trợ lý ảo sẽ trả lời trống rỗng hoặc sai.
+Công cụ AI hiện có hai thế hệ. Trước tiên hãy xem website bạn dùng bản nào ở đầu trang [Tính năng AI cho Admin](ai-cho-admin.md).
+
+**Bản mới** — trợ lý đọc thẳng sản phẩm đang bán trên website, không phải nạp dữ liệu:
+
+1. Đăng đầy đủ sản phẩm và nhớ bấm **"Xuất bản"**.
+2. Khai khoá AI và bật trợ lý theo bài [4.10.8. OpenAI](../khoi-he-thong/tich-hop/openai.md).
+3. Điền thông tin công ty để trợ lý trả lời đúng chính sách của bạn.
+4. Tự vào website hỏi thử vài câu như một khách hàng thật.
+
+**Bản cũ** — trợ lý **không tự biết** bạn bán gì. Bạn phải nạp dữ liệu trước, nếu không trợ lý sẽ trả lời trống rỗng hoặc sai:
 
 1. Đăng đầy đủ tour/khách sạn của bạn và nhớ bấm **"Xuất bản"**.
 2. Vào phần [Tính năng AI cho Admin](ai-cho-admin.md) → **Nạp dữ liệu** vào AI.
@@ -31,6 +40,6 @@ AI **không tự biết** bạn bán gì. Bạn phải nạp dữ liệu cho nó
 4. Thiết lập **System Prompt** để quy định cách trợ lý ảo xưng hô và tư vấn.
 5. Tự vào website thử hỏi vài câu như một khách hàng thật để kiểm tra.
 
-> **Lưu ý quan trọng:** Mỗi khi bạn thêm tour mới hoặc sửa giá, hãy **nạp lại dữ liệu** cho AI. Nếu không, trợ lý ảo vẫn tư vấn theo thông tin cũ và có thể báo sai giá cho khách.
+> **Lưu ý quan trọng (chỉ với bản cũ):** Mỗi khi bạn thêm tour mới hoặc sửa giá, hãy **nạp lại dữ liệu** cho AI. Nếu không, trợ lý ảo vẫn tư vấn theo thông tin cũ và có thể báo sai giá cho khách.
 
 > **Lưu ý:** Tính năng AI có thể chưa được bật trên website của bạn, hoặc bị giới hạn số lượt sử dụng theo gói dịch vụ. Nếu không thấy, hãy liên hệ đơn vị triển khai.

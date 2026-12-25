@@ -86,6 +86,8 @@ Giá bạn nhập ở Bước 5 là **giá gốc**, áp dụng cho mọi ngày. 
 
 > **Mẹo tiết kiệm thời gian:** thay vì bấm từng ngày, hãy làm theo đợt — ví dụ đầu mỗi tháng bôi cả tháng sau một lượt để mở bán và định giá.
 
+> **Có cả bảng giá theo mùa cho nhiều phòng?** Điền vào một file Excel rồi tải lên một lần sẽ nhanh hơn nhiều. Link **"Nhập bảng giá từ Excel"** nằm ngay dưới tiêu đề màn "Giá & phòng trống" — xem bài [Nhập bảng giá phòng từ Excel](nhap-bang-gia-excel.md).
+
 ![](../.gitbook/assets/ncc-phong-lich-gia.webp)
 
 ## Lưu ý & xử lý sự cố
@@ -103,5 +105,6 @@ Giá bạn nhập ở Bước 5 là **giá gốc**, áp dụng cho mọi ngày. 
 ## Xem thêm
 
 * [Nhập & quản lý khách sạn](khach-san.md)
+* [Nhập bảng giá phòng từ Excel](nhap-bang-gia-excel.md)
 * [Khu Nhà cung cấp (tổng quan)](./)
 * [Nhập & quản lý tour](tour.md)

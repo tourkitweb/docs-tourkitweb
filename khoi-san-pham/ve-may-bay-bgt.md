@@ -9,10 +9,11 @@ Mục **Vé máy bay BGT** cho phép website của bạn bán vé máy bay thậ
 
 > **Đường dẫn:** Menu bên trái > **Vé máy bay BGT**
 
-Mục này gồm 4 phần:
+Mục này gồm 5 phần:
 
 * **Cài đặt API** — khai báo thông tin kết nối tới nhà cung cấp dữ liệu vé.
 * **Cấu hình giá** — quy định mức cộng thêm / giảm giá cho từng hãng bay.
+* **Xuất vé theo PNR** — xuất vé cho đơn khách đã trả tiền nhưng chưa có số vé.
 * **API Logs** — nhật ký: bản ghi lại mọi lần website hỏi dữ liệu vé, dùng khi cần tra lỗi.
 * **Hướng dẫn** — tài liệu thao tác chi tiết ngay trong hệ thống.
 
@@ -118,6 +119,42 @@ Hệ thống cho phép bạn cài giá theo 2 cấp, để bạn không phải g
 
 ![](../.gitbook/assets/pg102-0.png)
 
+## Xuất vé theo PNR
+
+**PNR** là mã đặt chỗ của hãng bay, gồm vài chữ và số. Có PNR nghĩa là hãng **đang giữ chỗ**, nhưng khách chỉ bay được khi đã có **số vé**.
+
+Bình thường, khách thanh toán xong là hệ thống tự xuất vé. Đôi khi bước này bị kẹt, ví dụ tài khoản của bạn ở AirData hết tiền. Lúc đó khách đã trả tiền mà chưa có vé, và chỗ giữ có thể hết hạn. Màn này giúp bạn xuất vé ngay.
+
+> **Dùng khi có đủ ba điều:** khách đã thanh toán đủ, đơn đã có PNR, và chưa có số vé.
+
+> **Cần chuẩn bị:** tài khoản của bạn phải bật [bảo mật 2 lớp](../khoi-he-thong/bao-mat-2-lop.md), vì xuất vé là trả tiền thật cho hãng.
+
+**Bước 1:** Vào **Vé máy bay BGT** > **Xuất vé theo PNR**.
+
+**Bước 2:** Nhập mã vào ô **"PNR hoặc mã đơn"** rồi nhấn **"Tìm"**.
+
+**Bước 3:** Đối chiếu tên khách, chặng bay, ngày bay và số tiền **"Đã trả"**.
+
+**Bước 4:** Nhấn **"Xuất vé"**, nhập mã 6 số trên ứng dụng Google Authenticator rồi nhấn **"Xác nhận"**.
+
+**Bước 5:** Đọc thông báo kết quả. Vé khứ hồi hoặc nhiều chặng có thể chỉ xuất được **một phần**. Khi đó màn hình ghi rõ chặng nào còn thiếu. Hãy nạp thêm tiền vào tài khoản AirData rồi xuất lại.
+
+> **Bấm lại có bị trừ tiền hai lần không?** Không. Hệ thống hỏi hãng trước mỗi chặng, chặng nào đã trả tiền hoặc đã xuất thì bỏ qua.
+
+> 📷 *[Cần chụp màn hình: màn Xuất vé theo PNR với một kết quả tìm được và nút "Xuất vé"; che thông tin khách]*
+
+### Không thấy nút "Xuất vé"?
+
+Thay cho nút, màn hình ghi lý do:
+
+| Màn hình ghi | Bạn làm gì |
+| --- | --- |
+| Vé đã xuất xong | Không cần làm gì |
+| Đơn chưa thanh toán đủ | Ghi nhận tiền khách trả ở chi tiết đơn trước, rồi quay lại đây |
+| Đơn trả trước, chưa có PNR | Hệ thống tự đặt lại định kỳ. Cần gấp thì mở chi tiết đơn |
+| Không xuất tự động được | Kiểm tra trạng thái PNR trên AirData trước, rồi xử lý ở chi tiết đơn |
+| Đơn đã huỷ | Không xuất vé được |
+
 ## API Logs
 
 **Logs** nghĩa là **nhật ký** — hệ thống ghi lại mọi lần website của bạn hỏi dữ liệu từ AirData: hỏi lúc nào, hỏi cái gì, đối tác trả lời ra sao.
@@ -156,6 +193,10 @@ Hệ thống có sẵn một trang hướng dẫn thao tác chi tiết dành ri�
 * Nhấn **"Kiểm tra kết nối API"** để xem đường dây còn thông không.
 * Nếu vẫn không được, mở **API Logs** và lọc theo mã lỗi 4xx/5xx để xem đối tác báo lỗi gì.
 
+**Tìm PNR không ra đơn nào:** PNR đặt ngoài hệ thống (trực tiếp với hãng hoặc trên AirData) không xuất ở đây được. Hãy thử tìm bằng mã đơn trên website.
+
+**Có dòng "Ngày bay đã qua":** hãng thường đã huỷ chỗ giữ nên xuất vé sẽ bị từ chối. Hãy liên hệ khách để đặt lại hoặc hoàn tiền.
+
 **Giá trên website vẫn là giá cũ sau khi sửa:** khả năng cao bạn quên nhấn **"Lưu thay đổi"** ở cột bên phải. Nếu chắc chắn đã lưu rồi, hãy tải lại trang bằng **Ctrl + F5** (giữ Ctrl rồi bấm F5) để trình duyệt lấy bản mới nhất.
 
 **Thiếu một hãng bay trong bảng cấu hình giá:** nhấn nút **"Cập nhật danh sách hãng bay"** ở góc trên bên phải để đồng bộ lại.
@@ -167,5 +208,6 @@ Hệ thống có sẵn một trang hướng dẫn thao tác chi tiết dành ri�
 ## Xem thêm
 
 * [3.8. Booking](booking.md) — nơi xem và xử lý các đơn vé máy bay khách đã đặt.
+* [4.12. Bảo mật 2 lớp](../khoi-he-thong/bao-mat-2-lop.md) — cách bật mã xác thực, cần có để xuất vé.
 * [3.11. Chuyến bay](chuyen-bay.md) — module quản lý chuyến bay do bạn **tự khai báo tay**, khác với vé lấy tự động qua API ở trang này.
 * [4.10. Tích hợp](../khoi-he-thong/tich-hop.md) — các kết nối khác với dịch vụ bên ngoài.

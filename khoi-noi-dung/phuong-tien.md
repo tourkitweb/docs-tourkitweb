@@ -64,7 +64,7 @@ Hệ thống có một số giới hạn để bảo vệ tốc độ website:
 
 > **Ảnh chụp từ iPhone không tải lên được?** Ảnh iPhone đời mới thường ở định dạng `.heic` — hệ thống **không nhận** định dạng này. Bạn cần đổi sang `.jpg` trước. Cách đơn giản nhất: vào **Cài đặt > Camera > Định dạng** trên iPhone và chọn **"Tương thích nhất"** thay vì "Hiệu suất cao". Từ đó về sau ảnh chụp ra sẽ là `.jpg` dùng được ngay.
 
-> **Mẹo tiết kiệm dung lượng và tăng tốc website:** Ảnh gốc từ máy ảnh hoặc điện thoại thường nặng 5–10 MB, trong khi website chỉ cần ảnh khoảng **200–500 KB** là đã đẹp rồi. Ảnh càng nặng, khách mở website càng lâu — và khách chờ quá 3 giây thường sẽ thoát ra. Bạn có thể dùng các công cụ nén ảnh miễn phí trên mạng (tìm Google với từ khóa "nén ảnh online") trước khi tải lên.
+> **Hệ thống tự nén ảnh khi tải lên.** Ảnh gốc từ máy ảnh hoặc điện thoại thường nặng 5–10 MB, trong khi website chỉ cần vài trăm KB là đã đẹp. Vì vậy mỗi ảnh `.jpg`, `.png`, `.webp` tải lên được hệ thống **tự xoay đúng chiều, thu về cạnh dài tối đa 1920 px và nén nhẹ** trước khi lưu vào kho — bạn không phải dùng công cụ nén nào. Ảnh trong kho vì thế có thể nhỏ hơn ảnh gốc trên máy bạn; đó là bình thường. Ảnh đã tải lên từ trước khi có tính năng này thì không được nén lại. Chi tiết xem [Kích thước ảnh chuẩn](../kich-thuoc-anh.md).
 
 ## c, Tìm kiếm và Thay đổi hiển thị
 
@@ -90,14 +90,48 @@ Khi bạn nhấn chọn một hoặc nhiều ảnh, một thanh công cụ sẽ 
 
 * **"N tệp đã chọn"** — cho bạn biết đang chọn bao nhiêu ảnh. Hãy nhìn con số này để kiểm tra lại trước khi làm gì.
 * **"Bỏ chọn"** — hủy toàn bộ lựa chọn hiện tại, quay về ban đầu.
-* **"Xóa tệp"** — xóa hẳn các ảnh đã chọn khỏi hệ thống.
+* **"Xóa tệp"** — chuyển các ảnh đã chọn vào **Thùng rác** (xem mục [e, Thùng rác](#e-thung-rac) bên dưới).
 * **"Dùng tệp"** — nút này xuất hiện khi bạn mở kho ảnh **từ bên trong một bài viết hoặc một tour**. Nhấn vào để chèn ảnh đã chọn vào chỗ bạn đang làm việc.
 
-> **Cẩn thận tối đa với nút "Xóa tệp".** Ảnh đã xóa ở đây **không có thùng rác để lấy lại**.
->
-> Nguy hiểm hơn: nếu ảnh đó **đang được dùng ở một bài viết hay một tour nào đó**, xóa ảnh sẽ làm chỗ đó **hiện ra một ô trống hoặc biểu tượng ảnh vỡ** trên website — mà bạn sẽ không biết cho đến khi khách hàng phàn nàn.
->
-> **Nguyên tắc an toàn:** chỉ xóa những ảnh bạn **chắc chắn 100%** là mình vừa tải nhầm lên vài phút trước. Với ảnh cũ, dù trông có vẻ thừa, hãy cứ để đó — ảnh chiếm rất ít chỗ so với rủi ro làm hỏng bài viết.
+> **"Xóa tệp" KHÁC "bỏ chọn ảnh khỏi bài viết/tour".** Khi đang chọn ảnh cho một khách sạn, tour, muốn bỏ một ảnh khỏi khách sạn đó thì bấm dấu **x** trên ảnh ở **màn sửa khách sạn/tour** — đừng mở kho Phương tiện rồi bấm **"Xóa tệp"**. "Xóa tệp" là xoá ảnh khỏi **cả website**: mọi khách sạn, tour, bài viết đang dùng ảnh đó đều mất ảnh.
+
+**Hệ thống tự bảo vệ ảnh đang được dùng.** Bấm **"Xóa tệp"** mà trong số ảnh đã chọn có ảnh **đang được dùng** (ảnh đại diện, ảnh bìa, bộ sưu tập của khách sạn, tour, phòng, bài viết, địa điểm; logo, banner trong Cài đặt; khối trên trang chủ; ảnh chèn trong nội dung bài…), hệ thống **không xoá** những ảnh đó và hiện thông báo cho biết đang dùng ở đâu, ví dụ:
+
+> _Không xoá 1 ảnh vì đang được dùng:_
+> _• 437983312.jpg: **Khách sạn #110504 MAISON DE SAPA**, Phòng khách sạn #58 …_
+
+Bấm vào tên trong thông báo là mở màn sửa chỗ đó. Muốn xoá thật thì gỡ ảnh khỏi những chỗ trên trước (hoặc chọn ảnh khác thay vào), rồi xoá lại. Các ảnh không ai dùng trong lần chọn đó vẫn được chuyển vào Thùng rác bình thường.
+
+> **Ảnh của sản phẩm ĐÃ XOÁ thì xoá được.** Ví dụ khách sạn đã bị xoá nhưng các phòng của nó vẫn còn giữ ảnh — những nơi dùng như vậy **không chặn** việc xoá ảnh. Ảnh vẫn vào Thùng rác 30 ngày như thường, để lỡ khôi phục lại khách sạn thì còn khôi phục được ảnh. Ở trang Thùng rác, các nơi dùng này hiện màu xám kèm ghi chú, ví dụ _"Phòng khách sạn #43370 Deluxe Biển (thuộc khách sạn đã xoá #18428)"_.
+
+> 📷 *[Cần chụp màn hình: thông báo "Không xoá … ảnh vì đang được dùng" sau khi bấm Xóa tệp]*
+
+> **Xoá thư mục cũng theo luật này:** thư mục chứa ảnh đang được dùng thì **không xoá được**. Thư mục xoá được thì mọi ảnh bên trong vào Thùng rác.
+
+## e, Thùng rác
+
+Ảnh bấm **"Xóa tệp"** không mất ngay mà vào **Thùng rác**, **file ảnh vẫn còn nguyên trong 30 ngày**. Trong 30 ngày đó bạn khôi phục được bất cứ lúc nào; **quá 30 ngày hệ thống tự xoá hẳn** (mỗi đêm lúc 4 giờ sáng). Chỉ một trường hợp được giữ lại: ảnh mà một sản phẩm **còn hoạt động** vẫn đang dùng — sản phẩm đó đang hiện ảnh vỡ, ảnh được giữ để bạn còn khôi phục.
+
+> **Đường dẫn:** Menu bên trái > **Phương tiện** > nút **"Thùng rác"** ở góc trên bên phải (cạnh nút **Thêm thư mục**). Con số trong ngoặc là số ảnh đang có trong Thùng rác.
+
+Mỗi dòng trong Thùng rác cho biết:
+
+* **Ảnh** và **Tên file**.
+* **Người tải / Người xoá** — ai tải ảnh lên, ai đã bấm xoá.
+* **Xoá lúc** — và **còn bao nhiêu ngày** trước khi bị xoá hẳn (chữ đỏ khi còn 3 ngày trở xuống).
+* **File** — **"Còn file"** là khôi phục được nguyên vẹn. **"Mất file"** là ảnh bị xoá **trước khi có Thùng rác** (trước 03/10/2026, lúc đó bấm xoá là mất file ngay) — khôi phục cũng không hiện lại ảnh, phải lấy file từ bản sao lưu hoặc tải lại ảnh.
+* **Đang được dùng ở** — khách sạn, tour… vẫn gắn ảnh này. Ảnh nằm trong Thùng rác nhưng vẫn đang được dùng nghĩa là **chỗ đó đang hiện ảnh vỡ** (có dòng chữ vàng "Đang hiện ảnh vỡ — nên Khôi phục") — nên khôi phục ngay. Dòng **màu xám** là nơi dùng thuộc sản phẩm đã xoá, chỉ để tra cứu.
+
+**Cách khôi phục hoặc xoá hẳn:**
+
+1. Tích chọn các ảnh (ô trên cùng để chọn hết trang).
+2. Chọn **"Khôi phục"** hoặc **"Xoá vĩnh viễn"** ở ô phía trên bảng.
+3. Bấm **"Áp dụng cho ảnh đã chọn"**.
+
+* **Khôi phục** — ảnh quay lại Phương tiện và **hiện lại ngay** ở mọi khách sạn, tour, bài viết đang dùng nó. Ảnh thuộc thư mục đã bị xoá thì về thư mục gốc (**Home**).
+* **Xoá vĩnh viễn** — xoá hẳn file, **không lấy lại được nữa**. Hệ thống hỏi lại một lần, và vẫn không xoá ảnh đang được dùng.
+
+> 📷 *[Cần chụp màn hình: trang Thùng rác ảnh — có ảnh "Còn file", ảnh "Mất file", cột "Đang được dùng ở"]*
 
 ## Lưu ý & xử lý sự cố
 
@@ -105,7 +139,7 @@ Khi bạn nhấn chọn một hoặc nhiều ảnh, một thanh công cụ sẽ 
 
 **Ảnh tải lên quay mãi rồi báo lỗi.** Thường do 3 nguyên nhân:
 
-1. **Ảnh quá nặng** — vượt giới hạn khoảng 20 MB. Hãy nén ảnh nhỏ lại.
+1. **Ảnh quá nặng** — vượt giới hạn khoảng 20 MB. Giới hạn này xét trên ảnh gốc, trước khi hệ thống kịp nén, nên bạn cần tự thu nhỏ ảnh trước.
 2. **Ảnh có kích thước quá lớn** — vượt 6000 x 6000 điểm ảnh. Hay gặp với ảnh panorama hoặc ảnh scan độ phân giải cao.
 3. **Mạng yếu** — nếu bạn đang tải 30 ảnh cùng lúc qua wifi chập chờn. Hãy thử tải từng nhóm 5–10 ảnh một.
 
@@ -115,11 +149,15 @@ Cũng có thể bạn **đang bật một ô tìm kiếm** từ lần trước. 
 
 **Tìm mãi không ra một tấm ảnh chắc chắn đã tải lên.** Nhớ rằng hệ thống chỉ tìm theo **tên tệp**. Nếu bạn không nhớ tên, hãy chuyển sang **chế độ danh sách**, sắp xếp theo **Ngày tạo** để tìm ảnh mới tải gần đây nhất. Hoặc mở lần lượt các thư mục ra xem bằng chế độ lưới.
 
-**Ảnh trên website bị hiện ô trống / biểu tượng ảnh vỡ.** Nhiều khả năng ảnh đó đã bị ai đó **xóa khỏi kho Phương tiện**. Hãy tải lại ảnh đó lên và vào bài viết/tour tương ứng chọn lại ảnh mới.
+**Ảnh trên website bị hiện ô trống / biểu tượng ảnh vỡ.** Nhiều khả năng ảnh đó đã bị ai đó **xóa khỏi kho Phương tiện**. Mở **Phương tiện > Thùng rác**, tìm theo tên file hoặc xem cột **"Đang được dùng ở"**: ảnh còn file thì bấm **Khôi phục** là xong. Ảnh **"Mất file"** (bị xoá trước 03/10/2026) thì phải tải lại ảnh lên và chọn lại cho bài viết/tour tương ứng.
+
+**Bấm "Xóa tệp" mà hiện thông báo "Không xoá … ảnh vì đang được dùng".** Đúng như thiết kế — hệ thống không cho xoá ảnh khách sạn, tour, bài viết… đang dùng. Nếu bạn chỉ muốn bỏ ảnh khỏi một khách sạn/tour, hãy làm ở màn sửa khách sạn/tour đó (bấm **x** trên ảnh), không cần xoá trong Phương tiện.
+
+**Không thấy nút "Thùng rác".** Tài khoản chưa có quyền tải/quản lý ảnh. Nhờ quản trị viên cấp quyền. Mỗi tài khoản chỉ thấy ảnh do chính mình tải lên, trừ tài khoản có quyền quản lý ảnh của người khác.
 
 **Ảnh hiện trên web bị mờ hoặc bị vỡ hạt.** Ảnh gốc của bạn quá nhỏ. Ví dụ ảnh chỉ rộng 400 điểm ảnh mà website cần hiển thị ở khổ rộng 1200 điểm ảnh — hệ thống buộc phải phóng to lên và ảnh sẽ mờ. Hãy dùng ảnh gốc có chiều rộng tối thiểu **1200 điểm ảnh** cho ảnh lớn.
 
-**Website mở rất chậm sau khi tải nhiều ảnh.** Ảnh của bạn quá nặng. Hãy nén ảnh xuống khoảng 200–500 KB mỗi tấm trước khi tải lên. Ngoài ra, quản trị viên có thể bật tính năng **tải ảnh chậm (lazy load)** trong phần cài đặt hệ thống — tính năng này chỉ tải ảnh khi khách cuộn xuống đến chỗ đó, giúp trang mở nhanh hơn hẳn.
+**Website mở rất chậm vì ảnh.** Ảnh mới tải lên đã được hệ thống tự nén, nên thủ phạm thường là **ảnh tải lên từ trước** khi có tính năng tự nén — những ảnh đó vẫn nặng như cũ. Tải lại các ảnh hay dùng nhất (ảnh đại diện tour, khách sạn, ảnh trang chủ) là cải thiện rõ. Ngoài ra, quản trị viên có thể bật tính năng **tải ảnh chậm (lazy load)** trong phần cài đặt hệ thống — tính năng này chỉ tải ảnh khi khách cuộn xuống đến chỗ đó, giúp trang mở nhanh hơn hẳn.
 
 ## Xem thêm
 
